@@ -1,0 +1,43 @@
+# raw provider data and derived rasters (not shipped)
+data_raw/
+data_aligned/
+refs/
+*.tif
+*.tiff
+*.nc
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+*.parquet
+
+# figures and manuscript binaries
+figs/
+manuscript/_preview_png/
+*.docx
+*.doc
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.zip
+*.tar
+*.gz
+
+# python / os / venvs
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+
+# credentials
+.env
+**/hosts.yml
+**/*token*
+**/*credential*
+id_rsa*
+*.pem

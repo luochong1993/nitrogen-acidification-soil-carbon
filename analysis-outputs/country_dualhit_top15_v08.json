@@ -1,0 +1,300 @@
+{
+  "version": "v08_extfig6",
+  "mask": "dual_hit SSP5-8.5",
+  "admin_source": "cell_geo_meta.iso + Natural Earth 50m ADMIN (+ short overrides)",
+  "India_rank_dual": 1,
+  "China_rank_dual": 2,
+  "India": {
+    "iso": "IND",
+    "name": "India",
+    "mic_loss_Pg": 0.5435949390768652,
+    "chem_loss_Pg": 0.29954557036780594,
+    "total_loss_Pg": 0.8431405094446711,
+    "area_Mkm2": 2.584664840898616,
+    "n_cells": 8158
+  },
+  "China": {
+    "iso": "CHN",
+    "name": "China",
+    "mic_loss_Pg": 0.11046916356595937,
+    "chem_loss_Pg": 0.14206843252067358,
+    "total_loss_Pg": 0.25253759608663295,
+    "area_Mkm2": 1.3416078506510027,
+    "n_cells": 4940
+  },
+  "top15_dual": [
+    {
+      "iso": "IND",
+      "name": "India",
+      "mic_loss_Pg": 0.5435949390768652,
+      "chem_loss_Pg": 0.29954557036780594,
+      "total_loss_Pg": 0.8431405094446711,
+      "area_Mkm2": 2.584664840898616,
+      "n_cells": 8158
+    },
+    {
+      "iso": "CHN",
+      "name": "China",
+      "mic_loss_Pg": 0.11046916356595937,
+      "chem_loss_Pg": 0.14206843252067358,
+      "total_loss_Pg": 0.25253759608663295,
+      "area_Mkm2": 1.3416078506510027,
+      "n_cells": 4940
+    },
+    {
+      "iso": "PAK",
+      "name": "Pakistan",
+      "mic_loss_Pg": 0.016243104271072305,
+      "chem_loss_Pg": 0.1677623301260549,
+      "total_loss_Pg": 0.18400543439712722,
+      "area_Mkm2": 0.425036821768316,
+      "n_cells": 1413
+    },
+    {
+      "iso": "SDN",
+      "name": "Sudan",
+      "mic_loss_Pg": 0.1366919497749816,
+      "chem_loss_Pg": 0.002105462651830758,
+      "total_loss_Pg": 0.13879741242681237,
+      "area_Mkm2": 0.6666642607815598,
+      "n_cells": 1992
+    },
+    {
+      "iso": "ETH",
+      "name": "Ethiopia",
+      "mic_loss_Pg": 0.0925323776973896,
+      "chem_loss_Pg": 0.001439316881108626,
+      "total_loss_Pg": 0.09397169457849823,
+      "area_Mkm2": 0.4740642990707054,
+      "n_cells": 1398
+    },
+    {
+      "iso": "EGY",
+      "name": "Egypt",
+      "mic_loss_Pg": 0.0009124268896950661,
+      "chem_loss_Pg": 0.07073198486112628,
+      "total_loss_Pg": 0.07164441175082134,
+      "area_Mkm2": 0.06732118768600433,
+      "n_cells": 222
+    },
+    {
+      "iso": "SAU",
+      "name": "Saudi Arabia",
+      "mic_loss_Pg": 0.01107131287121724,
+      "chem_loss_Pg": 0.04650933276075159,
+      "total_loss_Pg": 0.057580645631968824,
+      "area_Mkm2": 0.30398973358440295,
+      "n_cells": 961
+    },
+    {
+      "iso": "TCD",
+      "name": "Chad",
+      "mic_loss_Pg": 0.05356049336529324,
+      "chem_loss_Pg": 8.04543124996862e-05,
+      "total_loss_Pg": 0.05364094767779293,
+      "area_Mkm2": 0.30524194858723863,
+      "n_cells": 906
+    },
+    {
+      "iso": "FRA",
+      "name": "France",
+      "mic_loss_Pg": 0.003273830486026459,
+      "chem_loss_Pg": 0.05011140550023917,
+      "total_loss_Pg": 0.05338523598626563,
+      "area_Mkm2": 0.044589020796903196,
+      "n_cells": 189
+    },
+    {
+      "iso": "KEN",
+      "name": "Kenya",
+      "mic_loss_Pg": 0.05231494596846837,
+      "chem_loss_Pg": 0.0008370510901408866,
+      "total_loss_Pg": 0.053151997058609256,
+      "area_Mkm2": 0.3346506430561286,
+      "n_cells": 973
+    },
+    {
+      "iso": "SDS",
+      "name": "S. Sudan",
+      "mic_loss_Pg": 0.04722213593400522,
+      "chem_loss_Pg": 0.0006454227868078542,
+      "total_loss_Pg": 0.04786755872081307,
+      "area_Mkm2": 0.35208650830963917,
+      "n_cells": 1032
+    },
+    {
+      "iso": "ARG",
+      "name": "Argentina",
+      "mic_loss_Pg": 0.04155276343346905,
+      "chem_loss_Pg": 0.0027583308949434052,
+      "total_loss_Pg": 0.04431109432841246,
+      "area_Mkm2": 0.34381071988912226,
+      "n_cells": 1238
+    },
+    {
+      "iso": "AUS",
+      "name": "Australia",
+      "mic_loss_Pg": 0.04231542634375345,
+      "chem_loss_Pg": 0.0010025898380180106,
+      "total_loss_Pg": 0.04331801618177146,
+      "area_Mkm2": 0.5524479562870589,
+      "n_cells": 1829
+    },
+    {
+      "iso": "NOR",
+      "name": "Norway",
+      "mic_loss_Pg": 0.03647508669257365,
+      "chem_loss_Pg": 0.0003457046455989953,
+      "total_loss_Pg": 0.03682079133817264,
+      "area_Mkm2": 0.10344251962622147,
+      "n_cells": 692
+    },
+    {
+      "iso": "PER",
+      "name": "Peru",
+      "mic_loss_Pg": 0.024111519933544687,
+      "chem_loss_Pg": 0.004424393597248028,
+      "total_loss_Pg": 0.028535913530792715,
+      "area_Mkm2": 0.2720152158618508,
+      "n_cells": 807
+    }
+  ],
+  "top15_headline": [
+    {
+      "iso": "IND",
+      "name": "India",
+      "mic_loss_Pg": 0.5462318162243985,
+      "chem_loss_Pg": 0.29954557036780594,
+      "total_loss_Pg": 0.8457773865922045,
+      "area_Mkm2": 2.5942370265937416,
+      "n_cells": 8189
+    },
+    {
+      "iso": "CHN",
+      "name": "China",
+      "mic_loss_Pg": 0.11072969489376877,
+      "chem_loss_Pg": 0.14206843252067358,
+      "total_loss_Pg": 0.25279812741444235,
+      "area_Mkm2": 1.3439610101663044,
+      "n_cells": 4948
+    },
+    {
+      "iso": "PAK",
+      "name": "Pakistan",
+      "mic_loss_Pg": 0.016254904239365178,
+      "chem_loss_Pg": 0.1677623301260549,
+      "total_loss_Pg": 0.18401723436542008,
+      "area_Mkm2": 0.4253305841149807,
+      "n_cells": 1414
+    },
+    {
+      "iso": "SDN",
+      "name": "Sudan",
+      "mic_loss_Pg": 0.1714239355050017,
+      "chem_loss_Pg": 0.002105462651830758,
+      "total_loss_Pg": 0.17352939815683247,
+      "area_Mkm2": 0.8402553228910481,
+      "n_cells": 2510
+    },
+    {
+      "iso": "ETH",
+      "name": "Ethiopia",
+      "mic_loss_Pg": 0.13492812363413878,
+      "chem_loss_Pg": 0.001439316881108626,
+      "total_loss_Pg": 0.1363674405152474,
+      "area_Mkm2": 0.702563017852973,
+      "n_cells": 2071
+    },
+    {
+      "iso": "TCD",
+      "name": "Chad",
+      "mic_loss_Pg": 0.08881034512427916,
+      "chem_loss_Pg": 8.04543124996862e-05,
+      "total_loss_Pg": 0.08889079943677884,
+      "area_Mkm2": 0.5046387866782621,
+      "n_cells": 1497
+    },
+    {
+      "iso": "AUS",
+      "name": "Australia",
+      "mic_loss_Pg": 0.07541311898147636,
+      "chem_loss_Pg": 0.0010025898380180106,
+      "total_loss_Pg": 0.07641570881949437,
+      "area_Mkm2": 1.1510862842201448,
+      "n_cells": 3709
+    },
+    {
+      "iso": "EGY",
+      "name": "Egypt",
+      "mic_loss_Pg": 0.0009124268896950661,
+      "chem_loss_Pg": 0.07073198486112628,
+      "total_loss_Pg": 0.07164441175082134,
+      "area_Mkm2": 0.06732118768600433,
+      "n_cells": 222
+    },
+    {
+      "iso": "NGA",
+      "name": "Nigeria",
+      "mic_loss_Pg": 0.06140095519219605,
+      "chem_loss_Pg": 1.228319827187899e-05,
+      "total_loss_Pg": 0.06141323839046793,
+      "area_Mkm2": 0.6451509984705814,
+      "n_cells": 1904
+    },
+    {
+      "iso": "KEN",
+      "name": "Kenya",
+      "mic_loss_Pg": 0.06045274513551403,
+      "chem_loss_Pg": 0.0008370510901408866,
+      "total_loss_Pg": 0.06128979622565492,
+      "area_Mkm2": 0.385541157295282,
+      "n_cells": 1121
+    },
+    {
+      "iso": "SAU",
+      "name": "Saudi Arabia",
+      "mic_loss_Pg": 0.01107131287121724,
+      "chem_loss_Pg": 0.04650933276075159,
+      "total_loss_Pg": 0.057580645631968824,
+      "area_Mkm2": 0.30398973358440295,
+      "n_cells": 961
+    },
+    {
+      "iso": "ARG",
+      "name": "Argentina",
+      "mic_loss_Pg": 0.05087409800792368,
+      "chem_loss_Pg": 0.0027583308949434052,
+      "total_loss_Pg": 0.05363242890286709,
+      "area_Mkm2": 0.43787056478252584,
+      "n_cells": 1577
+    },
+    {
+      "iso": "FRA",
+      "name": "France",
+      "mic_loss_Pg": 0.003273904415313771,
+      "chem_loss_Pg": 0.05011140550023917,
+      "total_loss_Pg": 0.05338530991555294,
+      "area_Mkm2": 0.04480990135974413,
+      "n_cells": 190
+    },
+    {
+      "iso": "SDS",
+      "name": "S. Sudan",
+      "mic_loss_Pg": 0.05162504374008903,
+      "chem_loss_Pg": 0.0006454227868078542,
+      "total_loss_Pg": 0.05227046652689688,
+      "area_Mkm2": 0.39742526601063044,
+      "n_cells": 1165
+    },
+    {
+      "iso": "NER",
+      "name": "Niger",
+      "mic_loss_Pg": 0.04111758484490411,
+      "chem_loss_Pg": 0.00022585855110316425,
+      "total_loss_Pg": 0.041343443396007276,
+      "area_Mkm2": 0.29313978494407006,
+      "n_cells": 880
+    }
+  ],
+  "note": "ISO India totals differ from Fig4 India geographic box; country bars use ADM0 ISO."
+}

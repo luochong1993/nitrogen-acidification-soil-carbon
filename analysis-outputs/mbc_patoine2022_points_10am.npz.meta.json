@@ -1,0 +1,9 @@
+{
+  "source": "Patoine et al. 2022 Nat Commun; Zenodo 10.5281/zenodo.6645922",
+  "note": "Point observations binned to 10arcmin cell means; NOT a continuous global map",
+  "n_points_raw": 762,
+  "n_points_on_land": 762,
+  "n_cells_with_points": 509,
+  "mbc_unit": "as in source xlsx (Cmic)",
+  "out": "/workspace/soil_microbe/data_aligned/mbc_patoine2022_points_10am.npz"
+}

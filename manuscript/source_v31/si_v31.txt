@@ -1,0 +1,120 @@
+PNAS Supplementary Information
+
+Soil pH partitions nitrogen-driven cropland carbon loss between carbonate dissolution and microbial pathways
+
+This Supplementary Information includes:
+
+Supplementary Materials and Methods
+
+Supplementary Text S1 to S4
+
+Figs. S1 to S9
+
+Tables S1 to S4
+
+SI References
+
+Supplementary Materials and Methods
+
+Equations (1)–(16) and their symbols are defined in the main text. This section documents implementation details, uncertainty rules and observational diagnostics. All stocks and stock changes refer to the 0–30 cm topsoil layer unless stated otherwise.
+
+Grid, Scenario Forcing, and Inherited Fields.
+
+All computations use the 10′ global land grid (551,218 terrestrial cells). Present-day topsoil pH, SOC and SIC stocks and the nitrogen-driven SIC-change fields of equations (4)–(5) are inherited without refitting from the acidification ensemble of Huang et al. (18, 45). The ΔpH field of equation (3) is computed from IMAGE 3.0 fertilizer rates and cropland fractions for 2020–2050 (47, 49, 50) and is zero outside cropland (f_{crop,j} ≤ 0.01). The same ΔpH field drives the chemical and the microbial pathway. SSP5-8.5 is the default reporting scenario; SSP1-2.6, SSP2-4.5 and SSP3-7.0 are evaluated independently, with SSP2-4.5 fields formed as the average of the SSP1-2.6 and SSP3-7.0 fields following the ensemble convention. Areas are reported both cropland-weighted (cell area × f_{crop}) and gross (cell area of all cells in the mask; equation (6)).
+
+Climate bands used in Fig. S4b and in the China and India regional splits are latitudinal belts assigned from cell-center absolute latitude: Tropical, |lat| < 23.5°; Subtropical, 23.5° ≤ |lat| < 35°; Temperate, 35° ≤ |lat| < 55°; Boreal, |lat| ≥ 55°. They are not Köppen or mean-temperature classes. The 35° cut places the southern North China Plain and the Huang-Huai-Hai in the subtropical belt, which is why China's subtropical chemical total (0.169 Pg C) is not a southern-acid-soil quantity and is even slightly larger than the temperate chemical total (0.161 Pg C). Geographic north–south contrasts for China are therefore reported against the Qinling–Huaihe line, taken as 33°N (Huaihe River ≈ 33–33.5°N; Qinling Mountains ≈ 33–34°N), and against background pH classes.
+
+The inherited loss field is $\Delta\mathrm{SIC}^{\mathrm{loss}}_{N,j}=\frac{1}{10}\sum\limits_{k=1}^{10}\min\!\left(\Delta\mathrm{SIC}^{(k)}_{N,j},0\right)$ and the signed-mean field is $\overline{\Delta\mathrm{SIC}}_{N,j}=\frac{1}{10}\sum\limits_{k=1}^{10}\Delta\mathrm{SIC}^{(k)}_{N,j}$, where k indexes the ten fold-trained models; the minimum is taken against zero within each fold. These are inherited products, not reconstructed archived fold rasters. On the SSP5-8.5 acidifying-cropland mask the integrals are 2.12 Pg C and −2.07 Pg C, respectively. Truncating the mean net field recovers only 2.08 Pg C. Of the 0.050 Pg C gap, 0.005 Pg C is ensemble-mean gain on 6,086 acidifying cells and 0.046 Pg C is the non-commutativity of mean and min across the ten fold models. The same two-field accounting is used for every SSP (Table S1).
+
+Chemical Uncertainty and Depth.
+
+The 10-fold interval for global chemical totals applies the 5th–95th percentile relative width of the ten fold-trained SIC models of the ensemble (18), computed on all-land loss, to the headline integral. Fold rasters were not available for re-summation on the acidifying-cropland mask, and the ΔpH slope is held fixed, so the interval is an approximation that understates total uncertainty. Country, pH-class and regional chemical totals are ensemble-mean point estimates. For context only, the same ensemble gives a 0–200 cm chemical loss of 16.64 Pg C (15.89–17.39 Pg C) on acidifying cropland under SSP5-8.5; it is not combined with the microbial term because CUE is not parameterized below the topsoil.
+
+Alignment of Microbial Products.
+
+The Tao CUE product (27, 53), Yu fungal-proportion map (33, 51) and Patoine MBC compilation (34, 52) were aligned to the 10′ grid. Cells lacking finite CUE or topsoil SOC are excluded from equation (9), and CUE in its denominator is floored at 0.05. MAT in equation (8) is WorldClim 2 bio1 and MAP is bio12 (46).
+
+Point Observations and Spatial Matching.
+
+WoSIS profiles provide paired topsoil pH, SIC and SOC (n = 174,092) (44). The Tao meta-analysis contributes 295 sites (264 with paired pH and CUE) (27, 53), the Yu compilation 3,224 fungal-proportion sites (33, 51) and the Patoine compilation 762 MBC sites (34, 52) (Fig. S1). Nearest-neighbor joins pair Tao sites with WoSIS profiles within 0.5° (n = 169; main Fig. 5d).
+
+Partial Regressions, Spatial Block Bootstrap, and Machine-Learning Diagnostics.
+
+Multivariate partial pH–CUE slopes across cropland cells (f_{crop} > 0.01, SOC > 1 Mg C ha⁻¹; n = 274,258) control linearly for MAT, log MAP and log SOC; leave-one-covariate variants refit after omitting each control (main Fig. 4b). Spatial dependence is addressed with a block bootstrap (59): cells are grouped into 2° (2,791 blocks) or 5° (624 blocks) tiles, tiles are resampled with replacement in 300 replicates, and the regression is refitted with weights equal to tile counts. The 5° standard error is 14.2 times, and the 2° standard error 8.4 times, the independent-sample standard error, giving effective sample sizes of about 1,355 and 3,889 (equation (15)). The 95% intervals of the full model are −0.020 to −0.012 pH⁻¹ (5°) and −0.019 to −0.014 pH⁻¹ (2°). A histogram-gradient-boosting (HGB) partial-dependence curve of cropland CUE against pH (Fig. S2) is used only as a local-slope diagnostic. National pH–CUE slopes on acidifying cropland of China, India and the United States (main Fig. 5b; Fig. S7) use the same spatial block bootstrap on the full national grids, with a 2° block size (China 208 blocks, India 96, United States 253). A 5° tiling is retained for the global cropland partial (Fig. 4b) but is too coarse for India, where it leaves only 23 blocks. For Fig. S8 the global model is refitted within pH < 6.5 and pH ≥ 6.5 using the identical finite-data cropland mask, with no acidification restriction, equal-cell OLS weights, an intercept and controls for MAT, log MAP and log SOC. Each fit uses 300 draws of 5° tiles with replacement; percentile intervals and block counts are shown in the legend. Site OLS slopes remain separate and are not used in this stratification.
+
+National Aggregation and Exclusion of Microbial Necromass.
+
+National totals use Natural Earth ADM0 identifiers intersected with acidifying cropland (equation (16); Figs. S4 and S5a). Fu et al. (40) report spatial associations in which lower pH accompanies higher necromass, a direction opposite to an acidification-driven necromass loss; because no harmonized global necromass raster is available at 10′, necromass is excluded from the ledger and reported literature stocks are shown for context only (Fig. S9) (39, 40).
+
+Supplementary Text
+
+S1. Intercept Alkalinization and Net Cropland Totals.
+
+With ΔpH set to zero outside cropland (equation (3)), all-land totals equal all-cropland totals and acidifying land equals acidifying cropland. The relevant contrast is therefore between cropland with ΔpH < 0 and cropland with ΔpH > 0 (Table S1; Fig. S3). Under SSP5-8.5, 7.97 Mkm² of cropland (44.8% of the 17.78 Mkm² cropland-weighted total) receives less than 1.83 Mg N ha⁻¹ over 2020–2050 and is predicted to alkalinize by up to 0.11 pH units. Under the linear prior these cells would gain 0.33 Pg C of SOC and 0.51 Pg C of net SIC, so that net cropland totals are −0.45 Pg C (microbial) and −1.56 Pg C (chemical net). Because the intercept of the resurvey relation is independent of nitrogen input, this alkalinization is an artifact of the empirical formula and not a nitrogen effect; we therefore report the acidification-mediated penalty on acidifying cropland and give the net totals for transparency.
+
+S2. Scenario Trends, National Rankings, and Unit-Area Outliers.
+
+Carbonate loss increases monotonically from SSP1-2.6 to SSP5-8.5, but microbial loss and acidifying area peak under SSP3-7.0 (Table S2). SSP3-7.0 has the largest cumulative cropland nitrogen input (4,692 Tg N, vs. 3,960, 4,323 and 4,541 Tg N under SSP1-2.6, SSP2-4.5 and SSP5-8.5) and the largest cropland-weighted area (18.27 Mkm²), whereas SSP5-8.5 has the highest cropland-weighted mean input (2.55 Mg N ha⁻¹) and higher per-hectare inputs in China, India and the United States. National rankings are evaluated on acidifying cropland. China ranks first in all scenarios, India rises from fifth to second as its input rises from 2.62 to 3.72 Mg N ha⁻¹, and the United States ranks second or third. Very high unit-area chemical losses in Egypt (44.1 Mg C per cropland hectare, of which 43.6 is chemical) and Saudi Arabia (22.4 Mg C, of which 21.4 is chemical) arise where the mapped SIC–pH relationship is a steep cliff near pH 7.5–8.0. Because equation (4) is a spatial finite difference on that curve, and equation (3) applies one global ΔpH slope without extra buffering in high-carbonate soils, these per-area values can exceed the stoichiometric limit implied by fertilizer-derived protons and should be read with that specific caution rather than as process-validated intensities (Fig. S5a). The same finite difference extrapolates a climate–water-balance spatial steady-state curve and may over- or under-estimate transient leaching over 2020–2050 (18).
+
+S3. Background pH Partition Under Alternative Priors.
+
+Table S3 decomposes the microbial term by background pH class under the linear prior, four unimodal priors (equation (12)), two spatial-slope substitutions (equation (14)) and three linear-ramp realization times (equation (13)). The loss in soils below pH 6.5 (0.42 Pg C) is identical under all unimodal priors because the pH path of these cells stays below both assumed optima. Differences between priors arise entirely in the 6.5–7.5 and > 7.5 classes, where carbonate loss dominates (79% and 89% of the class totals). The chemical term is unaffected by the microbial prior. Spatial-slope substitutions rescale every class uniformly and reverse the sign in all classes. Realized-by-2050 rows use $\phi_{\mathrm{ramp}}(\tau)$ for $\tau\in\{20,50,100\}\,\mathrm{yr}$ (49%, 25% and 14% of the committed microbial term); no millennial carbonate turnover time is applied to the chemical term.
+
+S4. Falsifiable Field Tests.
+
+The microbial pathway can be falsified by (i) paired multi-year measurements of ΔpH, CUE and topsoil SOC and SIC stocks in fertilized plots on either side of the pH 6.5 boundary, for example in southern and northern China and in the Indus–Ganges plains (sometimes called the Indo-Gangetic Plain); (ii) CUE time series under controlled acidification that distinguish a linear from a unimodal pH response; and (iii) necromass resampling along pH-manipulation gradients. A negative temporal CUE response to acidification in acidic croplands would confirm the microbial pathway; a null or positive response would remove it from the penalty and leave the chemical pathway as the dominant nitrogen-acidification loss.
+
+Supplementary Figure Legends
+
+Fig. S1 | Microbial sites on gridded CUE and trait–pH relations.
+
+a, Tao CUE meta-analysis sites (n = 295), Yu fungal-proportion sites (n = 3,224) and Patoine microbial-biomass sites (n = 762) over the 10′ Tao CUE product (518,835 finite land cells). b, Yu fungal proportion versus 10′ baseline pH at the site (n = 3,224), with hexagonal bin counts (color bar, site count) and the OLS line (+0.0086 pH⁻¹). c, log₁₀ Patoine MBC versus 10′ baseline pH (n = 762) with the OLS line (−0.117 pH⁻¹). Fit lines in b and c are drawn in coral with a thin white stroke so they remain visible on the hexes.
+
+Fig. S2 | Nonparametric cropland CUE response to soil pH.
+
+Histogram-gradient-boosting partial-dependence curve of cropland CUE versus soil pH (150,000-cell training sample). The local slope between pH 5.7 and 6.7 (−0.002 pH⁻¹) is shown in main Fig. 4a; the curve is a diagnostic and does not replace β in equation (7).
+
+Fig. S3 | Cropland carbon change on acidifying and alkalinizing cropland under SSP5-8.5.
+
+Signed topsoil (0–30 cm) chemical net ΔSIC and microbial ΔSOC (Pg C; negative = loss) for cropland with ΔpH < 0, cropland with ΔpH > 0 (intercept alkalinization) and all cropland (net). The chemical bars are the signed ensemble-mean net ($\overline{\Delta\mathrm{SIC}}_{N,j}$; −2.07 Pg C on acidifying cropland under SSP5-8.5), which differs by 0.05 Pg C from the headline dissolution loss of 2.12 Pg C in the main text and Table S2 because the headline uses the inherited fold-level truncated field (equation (5); Table S1 note). Bar-end annotations are the Table S1 totals (Pg C). Values match Table S1.
+
+Fig. S4 | Fifteen countries with the largest combined loss on acidifying cropland and climate-band split of the top two (SSP5-8.5).
+
+a, Stacked chemical and microbial losses (Pg C) on Natural Earth ADM0 cells of acidifying cropland (equation (16)). Cropland-weighted acidifying areas for the leading ten countries are given in the Fig. 3 legend; the remaining five continue the same ranking (Italy, Germany, Indonesia, the United Kingdom and Iran). b, Combined loss of China and India by climate band (tropical, subtropical and temperate).
+
+Fig. S5 | Unit-area loss and slope × elasticity matrices for the other scenarios.
+
+a, Combined loss per cropland hectare (Mg C ha⁻¹) under SSP5-8.5 for the ten highest-intensity countries among the fifteen of Fig. S4, with chemical and microbial contributions stacked. b–d, Microbial ΔSOC (Pg C; equation (11)) on the 3 × 3 slope × elasticity grid for SSP1-2.6 (b), SSP2-4.5 (c) and SSP3-7.0 (d); mid cells are −0.66, −0.73 and −0.80 Pg C. The SSP5-8.5 matrix is main Fig. 4d. Axis labels on b–d are the Malik slope β and the elasticity ε; cell values are Pg C.
+
+Fig. S6 | Cell-level chemical versus microbial loss on acidifying cropland (SSP5-8.5).
+
+Hexbin density of chemical SIC loss and microbial SOC loss per cropland hectare (cells with both losses > 0.001 Mg C ha⁻¹; up to 40,000 sampled cells); the color bar is cell count on a logarithmic scale. Open symbols with distinct edge colors mark area-weighted means for the Indus–Ganges, North China Plain, western Europe and US Midwest boxes. All four regional means lie to the right of the dashed 1:1 line (chemical dominance); the high-density core of the hexbin straddles that line.
+
+Fig. S7 | Fertilizer-N splits of pH–CUE slopes on acidifying cropland of China and India.
+
+OLS pH–CUE slopes with 95% intervals from a 2° spatial block bootstrap on acidifying cropland cells split at the national median nitrogen input (China, a: median 7.73 Mg N ha⁻¹, n = 9,391 and 9,387 cells; India, b: median 3.78 Mg N ha⁻¹, n = 4,805 and 4,795 cells). The solid line marks zero and the red dashed line the physiological prior (+0.03 pH⁻¹). Sample sizes are the number of cells in each half.
+
+Fig. S8 | Comparable pH-stratified cropland partial pH–CUE slopes.
+
+Equal-cell OLS coefficients controlling for MAT, log MAP and log SOC on the same global finite-data cropland mask as Fig. 4b (no ΔpH filter). Error bars are percentile 95% intervals from 300 draws of 5° spatial blocks. All cropland: −0.01614 [−0.02041, −0.01200], n = 274,258 cells / 624 blocks; pH < 6.5: −0.01044 [−0.01699, −0.00284], n = 160,437 / 539; pH ≥ 6.5: −0.02198 [−0.03003, −0.01237], n = 113,821 / 451. Strata share some geographic tiles; these are separate descriptive fits, not independent treatment contrasts. The red dashed line is the physiological prior, not a fitted slope. Associations do not establish a causal temporal response to acidification.
+
+Fig. S9 | Reported global stocks of microbial necromass and plant-derived carbon.
+
+Topsoil fungal necromass carbon (FNC; 211 Pg C, range 156–270), bacterial necromass carbon (BNC; 71 Pg C, 59–88) and lignin-phenol carbon (LPC; 168 Pg C, 151–186) reported by Fu et al. (40). These literature stocks provide context only and do not enter any equation; the same study reports higher necromass at lower pH.
+
+
+Supplementary Tables
+
+Table S1. Topsoil (0–30 cm) carbon change on acidifying cropland, alkalinizing cropland and all cropland by SSP (Pg C).
+
+Table S2. Topsoil (0–30 cm) budgets of the two pathways by SSP, with China, India and the United States.
+
+Table S3. Microbial ΔSOC by background pH class under alternative priors, spatial-slope substitution and linear-ramp realization times (SSP5-8.5).
+
+Table S4. Published pH-gradient, liming and acidification studies reporting CUE or a closely related microbial carbon-use response, used to contextualize $\beta_{\mathrm{mid}}$ = +0.03 pH⁻¹ and the interval {0.015, 0.03, 0.05}.
+
+(Table contents are generated directly from numbers_v23 outputs by the Word builder.)
+
+SI References
+
+Reference numbers follow the main text and are repeated here for a self-contained supplement.

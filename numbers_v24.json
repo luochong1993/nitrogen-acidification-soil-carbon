@@ -1,0 +1,5824 @@
+{
+  "version": "v24",
+  "basis": "Huang eq.(3) N-driven ΔpH (fr>0.01) for microbial term and masks; microbial ΔSOC × f_crop; areas gross and cropland-weighted",
+  "elasticity_mid": 1.004885766552873,
+  "malik_slopes": {
+    "low": 0.015,
+    "mid": 0.03,
+    "high": 0.05
+  },
+  "by_SSP": {
+    "126": {
+      "label": "SSP1-2.6",
+      "headline": {
+        "chem_SIC_loss_0_30_Pg": 1.5461470530308188,
+        "chem_SIC_loss_0_200_Pg": 12.527042493962087,
+        "chem_fold_interval": {
+          "0_30": {
+            "central": 1.5461470530308188,
+            "low": 1.5118088524873223,
+            "high": 1.6064728271858313
+          },
+          "0_200": {
+            "central": 12.527042493962087,
+            "low": 11.950481160951789,
+            "high": 12.968727105777374
+          }
+        },
+        "mic_dSOC_0_30_Pg_mid": -0.6647261005964239,
+        "mic_dSOC_0_30_Pg_envelope": [
+          -1.653735485966426,
+          -0.1653735485966426
+        ],
+        "combined_loss_0_30_Pg": 2.210873153627243,
+        "share_chem": 0.6993377482982915,
+        "share_mic": 0.3006622517017084,
+        "dph_mean_headline_areaw": -0.11302457335784927,
+        "dcue_mean": -0.0039918612825499845
+      },
+      "partition": {
+        "dual_chem": 1.5299123501757574,
+        "dual_mic_loss": 0.6436328401727547,
+        "dual_total": 2.173545190348512,
+        "single_chem": 0.016234702855061425,
+        "single_mic_loss": 0.02109326042366924,
+        "single_total": 0.03732796327873067,
+        "dual_share_of_combined": 0.9831161895391921,
+        "dual_share_of_chem": 0.9894998972942208,
+        "dual_share_of_mic": 0.968267741548371
+      },
+      "areas": {
+        "headline_gross_Mkm2": 41.757132141329535,
+        "headline_cropw_Mkm2": 9.23043104825015,
+        "dual_gross_Mkm2": 38.15333749113949,
+        "dual_cropw_Mkm2": 8.742521418459999,
+        "single_gross_Mkm2": 3.6037946501900446,
+        "single_cropw_Mkm2": 0.48790962979014924,
+        "cropland_gross_Mkm2": 75.6597167952488,
+        "cropland_cropw_Mkm2": 16.39877889219486,
+        "alk_gross_Mkm2": 33.90258465391927,
+        "alk_cropw_Mkm2": 7.1683478439447095,
+        "n_headline": 146548,
+        "n_dual": 134731
+      },
+      "tableS1_restructured": {
+        "headline_dph_lt0": {
+          "mic": -0.6647261005964239,
+          "chem_loss": 1.5461470530308188,
+          "chem_net": -1.5093011402096232,
+          "cropw_Mkm2": 9.23043104825015
+        },
+        "alkalinizing_dph_gt0": {
+          "mic": 0.2978478538383911,
+          "chem_loss": 0.04718780130496185,
+          "chem_net": 0.5853718280580023,
+          "cropw_Mkm2": 7.1683478439447095
+        },
+        "all_cropland_net": {
+          "mic": -0.3668782467580329,
+          "chem_net": -0.9239293121516207,
+          "chem_loss": 1.5933348543357808
+        },
+        "all_land_check": {
+          "mic": -0.3668782467580329,
+          "chem_loss": 1.600037345612529,
+          "chem_net": -0.9271986566519073
+        },
+        "note": "With eq.(3) ΔpH=0 off cropland, All land ≡ Cropland and Acidifying ≡ Headline; table restructured as headline (ΔpH<0) vs alkalinizing (ΔpH>0, intercept artefact) vs net cropland."
+      },
+      "sensitivity_grid": {
+        "low_eps_low": {
+          "slope": 0.015,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -0.1653735485966426
+        },
+        "low_eps_mid": {
+          "slope": 0.015,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -0.33236305029821195
+        },
+        "low_eps_high": {
+          "slope": 0.015,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -0.49612064578992776
+        },
+        "mid_eps_low": {
+          "slope": 0.03,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -0.3307470971932852
+        },
+        "mid_eps_mid": {
+          "slope": 0.03,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -0.6647261005964239
+        },
+        "mid_eps_high": {
+          "slope": 0.03,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -0.9922412915798555
+        },
+        "high_eps_low": {
+          "slope": 0.05,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -0.5512451619888087
+        },
+        "high_eps_mid": {
+          "slope": 0.05,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -1.1078768343273733
+        },
+        "high_eps_high": {
+          "slope": 0.05,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -1.653735485966426
+        }
+      },
+      "countries_top15": [
+        {
+          "iso": "CHN",
+          "name": "China",
+          "chem_loss_Pg": 0.2722768958036484,
+          "mic_loss_Pg": 0.1944653172371964,
+          "total_loss_Pg": 0.4667422130408448,
+          "area_gross_Mkm2": 5.26706711739549,
+          "area_cropw_Mkm2": 1.110024212570818,
+          "n_cells": 18995,
+          "intensity_cropw_MgC_ha": {
+            "chem": 2.452891502006561,
+            "mic": 1.751901580478271,
+            "total": 4.204793082484832
+          },
+          "rank": 1
+        },
+        {
+          "iso": "USA",
+          "name": "United States",
+          "chem_loss_Pg": 0.2783582606913143,
+          "mic_loss_Pg": 0.09587997498891083,
+          "total_loss_Pg": 0.37423823568022513,
+          "area_gross_Mkm2": 6.329821615477107,
+          "area_cropw_Mkm2": 1.456708277491873,
+          "n_cells": 23983,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.9108716892210236,
+            "mic": 0.6581961293855952,
+            "total": 2.569067818606619
+          },
+          "rank": 2
+        },
+        {
+          "iso": "EGY",
+          "name": "Egypt",
+          "chem_loss_Pg": 0.18119989171338222,
+          "mic_loss_Pg": 0.002668117212118867,
+          "total_loss_Pg": 0.1838680089255011,
+          "area_gross_Mkm2": 0.1854605191556815,
+          "area_cropw_Mkm2": 0.03478703232606904,
+          "n_cells": 618,
+          "intensity_cropw_MgC_ha": {
+            "chem": 52.08834430455077,
+            "mic": 0.7669861536649125,
+            "total": 52.85533045821569
+          },
+          "rank": 3
+        },
+        {
+          "iso": "FRA",
+          "name": "France",
+          "chem_loss_Pg": 0.13985051506232674,
+          "mic_loss_Pg": 0.030072482743630422,
+          "total_loss_Pg": 0.16992299780595715,
+          "area_gross_Mkm2": 0.5519478306660919,
+          "area_cropw_Mkm2": 0.17909608807652422,
+          "n_cells": 2327,
+          "intensity_cropw_MgC_ha": {
+            "chem": 7.808686195455669,
+            "mic": 1.6791256060702477,
+            "total": 9.487811801525917
+          },
+          "rank": 4
+        },
+        {
+          "iso": "IND",
+          "name": "India",
+          "chem_loss_Pg": 0.12058576456044472,
+          "mic_loss_Pg": 0.03486541369000538,
+          "total_loss_Pg": 0.1554511782504501,
+          "area_gross_Mkm2": 2.8882756660940343,
+          "area_cropw_Mkm2": 1.6495338097655878,
+          "n_cells": 9118,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.7310293602140894,
+            "mic": 0.21136525655669974,
+            "total": 0.9423946167707892
+          },
+          "rank": 5
+        },
+        {
+          "iso": "PAK",
+          "name": "Pakistan",
+          "chem_loss_Pg": 0.14153256332637507,
+          "mic_loss_Pg": 0.010133442671022595,
+          "total_loss_Pg": 0.15166600599739766,
+          "area_gross_Mkm2": 0.7036974260647194,
+          "area_cropw_Mkm2": 0.2302194302641137,
+          "n_cells": 2371,
+          "intensity_cropw_MgC_ha": {
+            "chem": 6.1477245063114445,
+            "mic": 0.440164527355369,
+            "total": 6.587889033666814
+          },
+          "rank": 6
+        },
+        {
+          "iso": "ESP",
+          "name": "Spain",
+          "chem_loss_Pg": 0.07191458940752492,
+          "mic_loss_Pg": 0.006560213648114627,
+          "total_loss_Pg": 0.07847480305563954,
+          "area_gross_Mkm2": 0.49693883790942506,
+          "area_cropw_Mkm2": 0.12478437023701035,
+          "n_cells": 1895,
+          "intensity_cropw_MgC_ha": {
+            "chem": 5.763108734766483,
+            "mic": 0.5257239857567437,
+            "total": 6.288832720523228
+          },
+          "rank": 7
+        },
+        {
+          "iso": "ITA",
+          "name": "Italy",
+          "chem_loss_Pg": 0.045933611143940505,
+          "mic_loss_Pg": 0.007562696621717111,
+          "total_loss_Pg": 0.053496307765657614,
+          "area_gross_Mkm2": 0.3023345207899208,
+          "area_cropw_Mkm2": 0.07843641933031884,
+          "n_cells": 1196,
+          "intensity_cropw_MgC_ha": {
+            "chem": 5.8561585977682835,
+            "mic": 0.9641817775832385,
+            "total": 6.820340375351522
+          },
+          "rank": 8
+        },
+        {
+          "iso": "TUR",
+          "name": "Turkey",
+          "chem_loss_Pg": 0.04159942799809529,
+          "mic_loss_Pg": 0.005146346821007388,
+          "total_loss_Pg": 0.04674577481910268,
+          "area_gross_Mkm2": 0.77925550624789,
+          "area_cropw_Mkm2": 0.24495217399666475,
+          "n_cells": 2917,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.6982673523306515,
+            "mic": 0.2100959847401665,
+            "total": 1.908363337070818
+          },
+          "rank": 9
+        },
+        {
+          "iso": "DEU",
+          "name": "Germany",
+          "chem_loss_Pg": 0.015163276712929458,
+          "mic_loss_Pg": 0.018194220255510003,
+          "total_loss_Pg": 0.03335749696843946,
+          "area_gross_Mkm2": 0.34576191320490135,
+          "area_cropw_Mkm2": 0.09252200789217518,
+          "n_cells": 1599,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.6388832298798235,
+            "mic": 1.9664748604152085,
+            "total": 3.605358090295032
+          },
+          "rank": 10
+        },
+        {
+          "iso": "ARG",
+          "name": "Argentina",
+          "chem_loss_Pg": 0.024156959440710255,
+          "mic_loss_Pg": 0.0087961849525186,
+          "total_loss_Pg": 0.032953144393228856,
+          "area_gross_Mkm2": 1.1865772275438982,
+          "area_cropw_Mkm2": 0.3847590851915735,
+          "n_cells": 4094,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.6278463685576751,
+            "mic": 0.22861539313981205,
+            "total": 0.8564617616974872
+          },
+          "rank": 11
+        },
+        {
+          "iso": "IDN",
+          "name": "Indonesia",
+          "chem_loss_Pg": 0.000448667208312167,
+          "mic_loss_Pg": 0.027942281370639886,
+          "total_loss_Pg": 0.028390948578952052,
+          "area_gross_Mkm2": 1.1702035144756042,
+          "area_cropw_Mkm2": 0.26341861821122686,
+          "n_cells": 3410,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.01703247900087287,
+            "mic": 1.0607557491716046,
+            "total": 1.0777882281724775
+          },
+          "rank": 12
+        },
+        {
+          "iso": "SAU",
+          "name": "Saudi Arabia",
+          "chem_loss_Pg": 0.026381423984214437,
+          "mic_loss_Pg": 0.0015247625820331448,
+          "total_loss_Pg": 0.027906186566247583,
+          "area_gross_Mkm2": 0.3587195150526431,
+          "area_cropw_Mkm2": 0.02708344777699502,
+          "n_cells": 1138,
+          "intensity_cropw_MgC_ha": {
+            "chem": 9.74079231028448,
+            "mic": 0.5629868820941973,
+            "total": 10.303779192378677
+          },
+          "rank": 13
+        },
+        {
+          "iso": "GBR",
+          "name": "United Kingdom",
+          "chem_loss_Pg": 0.015498547802053434,
+          "mic_loss_Pg": 0.012121116358459059,
+          "total_loss_Pg": 0.027619664160512494,
+          "area_gross_Mkm2": 0.190250311272315,
+          "area_cropw_Mkm2": 0.04585269144988557,
+          "n_cells": 922,
+          "intensity_cropw_MgC_ha": {
+            "chem": 3.380073734383178,
+            "mic": 2.6434907036387956,
+            "total": 6.023564438021975
+          },
+          "rank": 14
+        },
+        {
+          "iso": "PER",
+          "name": "Peru",
+          "chem_loss_Pg": 0.008188244116269155,
+          "mic_loss_Pg": 0.011603452327377108,
+          "total_loss_Pg": 0.019791696443646263,
+          "area_gross_Mkm2": 0.6405693557144428,
+          "area_cropw_Mkm2": 0.06666577534957645,
+          "n_cells": 1901,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.2282530388842434,
+            "mic": 1.7405411197172596,
+            "total": 2.9687941586015034
+          },
+          "rank": 15
+        }
+      ],
+      "country_IND": {
+        "iso": "IND",
+        "name": "India",
+        "chem_loss_Pg": 0.12058576456044472,
+        "mic_loss_Pg": 0.03486541369000538,
+        "total_loss_Pg": 0.1554511782504501,
+        "area_gross_Mkm2": 2.8882756660940343,
+        "area_cropw_Mkm2": 1.6495338097655878,
+        "n_cells": 9118,
+        "intensity_cropw_MgC_ha": {
+          "chem": 0.7310293602140894,
+          "mic": 0.21136525655669974,
+          "total": 0.9423946167707892
+        },
+        "rank": 5
+      },
+      "country_CHN": {
+        "iso": "CHN",
+        "name": "China",
+        "chem_loss_Pg": 0.2722768958036484,
+        "mic_loss_Pg": 0.1944653172371964,
+        "total_loss_Pg": 0.4667422130408448,
+        "area_gross_Mkm2": 5.26706711739549,
+        "area_cropw_Mkm2": 1.110024212570818,
+        "n_cells": 18995,
+        "intensity_cropw_MgC_ha": {
+          "chem": 2.452891502006561,
+          "mic": 1.751901580478271,
+          "total": 4.204793082484832
+        },
+        "rank": 1
+      },
+      "climate_x_top2": {
+        "CHN": [
+          {
+            "band": "Tropical",
+            "area_gross_Mkm2": 0.3063176387447431,
+            "mic_loss_Pg": 0.0090066933232127,
+            "chem_loss_Pg": 0.00011900212891491512
+          },
+          {
+            "band": "Subtropical",
+            "area_gross_Mkm2": 2.434355774570673,
+            "mic_loss_Pg": 0.0899941183640813,
+            "chem_loss_Pg": 0.14191374260665765
+          },
+          {
+            "band": "Temperate",
+            "area_gross_Mkm2": 2.5263937040800735,
+            "mic_loss_Pg": 0.09546450554990238,
+            "chem_loss_Pg": 0.1302441510680758
+          },
+          {
+            "band": "Boreal",
+            "area_gross_Mkm2": 0.0,
+            "mic_loss_Pg": -0.0,
+            "chem_loss_Pg": -0.0
+          }
+        ],
+        "USA": [
+          {
+            "band": "Tropical",
+            "area_gross_Mkm2": 0.007118837685348421,
+            "mic_loss_Pg": 3.8048572469987686e-05,
+            "chem_loss_Pg": 1.627166218989943e-06
+          },
+          {
+            "band": "Subtropical",
+            "area_gross_Mkm2": 1.7999580709078389,
+            "mic_loss_Pg": 0.020708936229960163,
+            "chem_loss_Pg": 0.09167934362173259
+          },
+          {
+            "band": "Temperate",
+            "area_gross_Mkm2": 4.47742820749824,
+            "mic_loss_Pg": 0.07496668639286787,
+            "chem_loss_Pg": 0.1866643720697341
+          },
+          {
+            "band": "Boreal",
+            "area_gross_Mkm2": 0.04531649938568146,
+            "mic_loss_Pg": 0.0001663037936128009,
+            "chem_loss_Pg": 1.2917833628581445e-05
+          }
+        ]
+      },
+      "Nin": {
+        "crop_mean_cropw_Mg_ha": 2.415029710250477,
+        "frac_cropw_below_1p83": 0.43712692823467164,
+        "total_N_Tg": 3960.3538236478985,
+        "CHN": {
+          "Nin_cropw": 6.857925417909764,
+          "cropw_Mkm2": 1.1142757823736131,
+          "total_N_Tg": 764.162021050129
+        },
+        "IND": {
+          "Nin_cropw": 2.6167176220524118,
+          "cropw_Mkm2": 1.7196172164981813,
+          "total_N_Tg": 449.9752673595508
+        },
+        "USA": {
+          "Nin_cropw": 3.4079061965128568,
+          "cropw_Mkm2": 1.5026077363659547
+        }
+      }
+    },
+    "245": {
+      "label": "SSP2-4.5",
+      "headline": {
+        "chem_SIC_loss_0_30_Pg": 1.7871839152250573,
+        "chem_SIC_loss_0_200_Pg": 14.305782918423024,
+        "chem_fold_interval": {
+          "0_30": {
+            "central": 1.7871839152250573,
+            "low": 1.7555313131971353,
+            "high": 1.839818870057267
+          },
+          "0_200": {
+            "central": 14.305782918423024,
+            "low": 13.702118056052244,
+            "high": 14.876415714467583
+          }
+        },
+        "mic_dSOC_0_30_Pg_mid": -0.7263407944481164,
+        "mic_dSOC_0_30_Pg_envelope": [
+          -1.8070232921591969,
+          -0.1807023292159197
+        ],
+        "combined_loss_0_30_Pg": 2.513524709673174,
+        "share_chem": 0.711026992631968,
+        "share_mic": 0.28897300736803194,
+        "dph_mean_headline_areaw": -0.1192085109161716,
+        "dcue_mean": -0.004039563363254458
+      },
+      "partition": {
+        "dual_chem": 1.760712978640019,
+        "dual_mic_loss": 0.7045535777373231,
+        "dual_total": 2.465266556377342,
+        "single_chem": 0.026470936585038227,
+        "single_mic_loss": 0.021787216710793214,
+        "single_total": 0.04825815329583144,
+        "dual_share_of_combined": 0.9808006051780145,
+        "dual_share_of_chem": 0.9851884652947401,
+        "dual_share_of_mic": 0.9700041400987982
+      },
+      "areas": {
+        "headline_gross_Mkm2": 43.67223373073683,
+        "headline_cropw_Mkm2": 9.78772314629132,
+        "dual_gross_Mkm2": 40.28840687164754,
+        "dual_cropw_Mkm2": 9.333675058199438,
+        "single_gross_Mkm2": 3.3838268590892864,
+        "single_cropw_Mkm2": 0.4540480880918831,
+        "cropland_gross_Mkm2": 78.93178531580651,
+        "cropland_cropw_Mkm2": 17.330398991070638,
+        "alk_gross_Mkm2": 35.25955158506969,
+        "alk_cropw_Mkm2": 7.5426758447793185,
+        "n_headline": 153279,
+        "n_dual": 142246
+      },
+      "tableS1_restructured": {
+        "headline_dph_lt0": {
+          "mic": -0.7263407944481164,
+          "chem_loss": 1.7871839152250573,
+          "chem_net": -1.7421495336153985,
+          "cropw_Mkm2": 9.78772314629132
+        },
+        "alkalinizing_dph_gt0": {
+          "mic": 0.3083374778837936,
+          "chem_loss": 0.042275422517908286,
+          "chem_net": 0.5473278831817435,
+          "cropw_Mkm2": 7.5426758447793185
+        },
+        "all_cropland_net": {
+          "mic": -0.4180033165643226,
+          "chem_net": -1.194821650433655,
+          "chem_loss": 1.8294593377429653
+        },
+        "all_land_check": {
+          "mic": -0.4180033165643226,
+          "chem_loss": 1.83714039547721,
+          "chem_net": -1.199243575913315
+        },
+        "note": "With eq.(3) ΔpH=0 off cropland, All land ≡ Cropland and Acidifying ≡ Headline; table restructured as headline (ΔpH<0) vs alkalinizing (ΔpH>0, intercept artefact) vs net cropland."
+      },
+      "sensitivity_grid": {
+        "low_eps_low": {
+          "slope": 0.015,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -0.1807023292159197
+        },
+        "low_eps_mid": {
+          "slope": 0.015,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -0.3631703972240582
+        },
+        "low_eps_high": {
+          "slope": 0.015,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -0.542106987647759
+        },
+        "mid_eps_low": {
+          "slope": 0.03,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -0.3614046584318394
+        },
+        "mid_eps_mid": {
+          "slope": 0.03,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -0.7263407944481164
+        },
+        "mid_eps_high": {
+          "slope": 0.03,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -1.084213975295518
+        },
+        "high_eps_low": {
+          "slope": 0.05,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -0.6023410973863991
+        },
+        "high_eps_mid": {
+          "slope": 0.05,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -1.2105679907468605
+        },
+        "high_eps_high": {
+          "slope": 0.05,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -1.8070232921591969
+        }
+      },
+      "countries_top15": [
+        {
+          "iso": "CHN",
+          "name": "China",
+          "chem_loss_Pg": 0.30239508603306414,
+          "mic_loss_Pg": 0.21568832093161758,
+          "total_loss_Pg": 0.5180834069646817,
+          "area_gross_Mkm2": 5.2381815894537604,
+          "area_cropw_Mkm2": 1.1448860765833209,
+          "n_cells": 18851,
+          "intensity_cropw_MgC_ha": {
+            "chem": 2.6412679149308955,
+            "mic": 1.8839282383038092,
+            "total": 4.525196153234704
+          },
+          "rank": 1
+        },
+        {
+          "iso": "USA",
+          "name": "United States",
+          "chem_loss_Pg": 0.27592920054051506,
+          "mic_loss_Pg": 0.0947997390300017,
+          "total_loss_Pg": 0.3707289395705168,
+          "area_gross_Mkm2": 6.352499286759622,
+          "area_cropw_Mkm2": 1.488001333675415,
+          "n_cells": 24076,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.8543612448179758,
+            "mic": 0.6370944493432883,
+            "total": 2.4914556941612642
+          },
+          "rank": 2
+        },
+        {
+          "iso": "IND",
+          "name": "India",
+          "chem_loss_Pg": 0.20442434662686482,
+          "mic_loss_Pg": 0.05874151462755844,
+          "total_loss_Pg": 0.26316586125442326,
+          "area_gross_Mkm2": 2.99552741193805,
+          "area_cropw_Mkm2": 1.756059739826499,
+          "n_cells": 9464,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.1641081564062405,
+            "mic": 0.33450749593155743,
+            "total": 1.498615652337798
+          },
+          "rank": 3
+        },
+        {
+          "iso": "PAK",
+          "name": "Pakistan",
+          "chem_loss_Pg": 0.2100683989556476,
+          "mic_loss_Pg": 0.01470573961553178,
+          "total_loss_Pg": 0.2247741385711794,
+          "area_gross_Mkm2": 0.7054031623261133,
+          "area_cropw_Mkm2": 0.23625471884078653,
+          "n_cells": 2376,
+          "intensity_cropw_MgC_ha": {
+            "chem": 8.89160648245989,
+            "mic": 0.6224527360844829,
+            "total": 9.514059218544373
+          },
+          "rank": 4
+        },
+        {
+          "iso": "FRA",
+          "name": "France",
+          "chem_loss_Pg": 0.13604131174020784,
+          "mic_loss_Pg": 0.02872387636183443,
+          "total_loss_Pg": 0.16476518810204227,
+          "area_gross_Mkm2": 0.55511796140189,
+          "area_cropw_Mkm2": 0.1826307390350234,
+          "n_cells": 2338,
+          "intensity_cropw_MgC_ha": {
+            "chem": 7.448982162532836,
+            "mic": 1.5727843250048945,
+            "total": 9.02176648753773
+          },
+          "rank": 5
+        },
+        {
+          "iso": "EGY",
+          "name": "Egypt",
+          "chem_loss_Pg": 0.1570926198990105,
+          "mic_loss_Pg": 0.0023495822867900125,
+          "total_loss_Pg": 0.15944220218580052,
+          "area_gross_Mkm2": 0.1854605191556815,
+          "area_cropw_Mkm2": 0.039960931814921656,
+          "n_cells": 618,
+          "intensity_cropw_MgC_ha": {
+            "chem": 39.31155074826137,
+            "mic": 0.5879698445652021,
+            "total": 39.89952059282657
+          },
+          "rank": 6
+        },
+        {
+          "iso": "TUR",
+          "name": "Turkey",
+          "chem_loss_Pg": 0.08795654313204808,
+          "mic_loss_Pg": 0.010643214603386584,
+          "total_loss_Pg": 0.09859975773543467,
+          "area_gross_Mkm2": 0.7887798401882606,
+          "area_cropw_Mkm2": 0.2648775732143115,
+          "n_cells": 2952,
+          "intensity_cropw_MgC_ha": {
+            "chem": 3.320648934701722,
+            "mic": 0.4018163740414216,
+            "total": 3.7224653087431436
+          },
+          "rank": 7
+        },
+        {
+          "iso": "ESP",
+          "name": "Spain",
+          "chem_loss_Pg": 0.07425497855022406,
+          "mic_loss_Pg": 0.006586572392463687,
+          "total_loss_Pg": 0.08084155094268775,
+          "area_gross_Mkm2": 0.49693883790942506,
+          "area_cropw_Mkm2": 0.13833902664266548,
+          "n_cells": 1895,
+          "intensity_cropw_MgC_ha": {
+            "chem": 5.367608862973082,
+            "mic": 0.47611816797562356,
+            "total": 5.843727030948705
+          },
+          "rank": 8
+        },
+        {
+          "iso": "ITA",
+          "name": "Italy",
+          "chem_loss_Pg": 0.04292579893381199,
+          "mic_loss_Pg": 0.007074854842656034,
+          "total_loss_Pg": 0.05000065377646802,
+          "area_gross_Mkm2": 0.3094559968176578,
+          "area_cropw_Mkm2": 0.0820582584028639,
+          "n_cells": 1226,
+          "intensity_cropw_MgC_ha": {
+            "chem": 5.231136971378111,
+            "mic": 0.8621746281674819,
+            "total": 6.093311599545592
+          },
+          "rank": 9
+        },
+        {
+          "iso": "SAU",
+          "name": "Saudi Arabia",
+          "chem_loss_Pg": 0.042999445283914285,
+          "mic_loss_Pg": 0.0022799285416715363,
+          "total_loss_Pg": 0.04527937382558582,
+          "area_gross_Mkm2": 0.3593769980013201,
+          "area_cropw_Mkm2": 0.02724044450629209,
+          "n_cells": 1140,
+          "intensity_cropw_MgC_ha": {
+            "chem": 15.78514817332813,
+            "mic": 0.8369645147108046,
+            "total": 16.622112688038932
+          },
+          "rank": 10
+        },
+        {
+          "iso": "DEU",
+          "name": "Germany",
+          "chem_loss_Pg": 0.016586900885490474,
+          "mic_loss_Pg": 0.01986596900389437,
+          "total_loss_Pg": 0.03645286988938484,
+          "area_gross_Mkm2": 0.34576191320490135,
+          "area_cropw_Mkm2": 0.10255470105654493,
+          "n_cells": 1599,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.6173710921691498,
+            "mic": 1.9371095424422327,
+            "total": 3.554480634611382
+          },
+          "rank": 11
+        },
+        {
+          "iso": "IDN",
+          "name": "Indonesia",
+          "chem_loss_Pg": 0.0005197666786490801,
+          "mic_loss_Pg": 0.029565649163792024,
+          "total_loss_Pg": 0.030085415842441104,
+          "area_gross_Mkm2": 1.23035454438369,
+          "area_cropw_Mkm2": 0.29599562202109553,
+          "n_cells": 3585,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.017559944809320067,
+            "mic": 0.9988542723001791,
+            "total": 1.0164142171094992
+          },
+          "rank": 12
+        },
+        {
+          "iso": "CAN",
+          "name": "Canada",
+          "chem_loss_Pg": 0.019131121433188337,
+          "mic_loss_Pg": 0.009852152384575055,
+          "total_loss_Pg": 0.028983273817763392,
+          "area_gross_Mkm2": 1.8408938916932582,
+          "area_cropw_Mkm2": 0.46822669780476794,
+          "n_cells": 8688,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.4085867278154493,
+            "mic": 0.21041415260526247,
+            "total": 0.6190008804207118
+          },
+          "rank": 13
+        },
+        {
+          "iso": "GBR",
+          "name": "United Kingdom",
+          "chem_loss_Pg": 0.016164122062236018,
+          "mic_loss_Pg": 0.012399034767923698,
+          "total_loss_Pg": 0.028563156830159718,
+          "area_gross_Mkm2": 0.19215093459417285,
+          "area_cropw_Mkm2": 0.049705473542346786,
+          "n_cells": 931,
+          "intensity_cropw_MgC_ha": {
+            "chem": 3.2519802971930094,
+            "mic": 2.4945008837628895,
+            "total": 5.746481180955899
+          },
+          "rank": 14
+        },
+        {
+          "iso": "MEX",
+          "name": "Mexico",
+          "chem_loss_Pg": 0.016328179235814196,
+          "mic_loss_Pg": 0.00231448164048592,
+          "total_loss_Pg": 0.018642660876300118,
+          "area_gross_Mkm2": 1.145342409942296,
+          "area_cropw_Mkm2": 0.17059282927722647,
+          "n_cells": 3602,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.9571433515109623,
+            "mic": 0.1356728562561507,
+            "total": 1.092816207767113
+          },
+          "rank": 15
+        }
+      ],
+      "country_IND": {
+        "iso": "IND",
+        "name": "India",
+        "chem_loss_Pg": 0.20442434662686482,
+        "mic_loss_Pg": 0.05874151462755844,
+        "total_loss_Pg": 0.26316586125442326,
+        "area_gross_Mkm2": 2.99552741193805,
+        "area_cropw_Mkm2": 1.756059739826499,
+        "n_cells": 9464,
+        "intensity_cropw_MgC_ha": {
+          "chem": 1.1641081564062405,
+          "mic": 0.33450749593155743,
+          "total": 1.498615652337798
+        },
+        "rank": 3
+      },
+      "country_CHN": {
+        "iso": "CHN",
+        "name": "China",
+        "chem_loss_Pg": 0.30239508603306414,
+        "mic_loss_Pg": 0.21568832093161758,
+        "total_loss_Pg": 0.5180834069646817,
+        "area_gross_Mkm2": 5.2381815894537604,
+        "area_cropw_Mkm2": 1.1448860765833209,
+        "n_cells": 18851,
+        "intensity_cropw_MgC_ha": {
+          "chem": 2.6412679149308955,
+          "mic": 1.8839282383038092,
+          "total": 4.525196153234704
+        },
+        "rank": 1
+      },
+      "climate_x_top2": {
+        "CHN": [
+          {
+            "band": "Tropical",
+            "area_gross_Mkm2": 0.3063176387447431,
+            "mic_loss_Pg": 0.010704003062816983,
+            "chem_loss_Pg": 0.0001311606295978847
+          },
+          {
+            "band": "Subtropical",
+            "area_gross_Mkm2": 2.471155595344217,
+            "mic_loss_Pg": 0.09834880363550148,
+            "chem_loss_Pg": 0.15504709061985192
+          },
+          {
+            "band": "Temperate",
+            "area_gross_Mkm2": 2.4607083553647997,
+            "mic_loss_Pg": 0.10663551423329909,
+            "chem_loss_Pg": 0.14721683478361428
+          },
+          {
+            "band": "Boreal",
+            "area_gross_Mkm2": 0.0,
+            "mic_loss_Pg": -0.0,
+            "chem_loss_Pg": -0.0
+          }
+        ],
+        "USA": [
+          {
+            "band": "Tropical",
+            "area_gross_Mkm2": 0.007118837685348421,
+            "mic_loss_Pg": 4.092761588731621e-05,
+            "chem_loss_Pg": 1.7534750537136228e-06
+          },
+          {
+            "band": "Subtropical",
+            "area_gross_Mkm2": 1.802232854822435,
+            "mic_loss_Pg": 0.01932125548841044,
+            "chem_loss_Pg": 0.08912222336132833
+          },
+          {
+            "band": "Temperate",
+            "area_gross_Mkm2": 4.4964851717886924,
+            "mic_loss_Pg": 0.07526254870793456,
+            "chem_loss_Pg": 0.18679184187293796
+          },
+          {
+            "band": "Boreal",
+            "area_gross_Mkm2": 0.046662422463144816,
+            "mic_loss_Pg": 0.00017500721776938014,
+            "chem_loss_Pg": 1.3381831195072446e-05
+          }
+        ]
+      },
+      "Nin": {
+        "crop_mean_cropw_Mg_ha": 2.494387298652278,
+        "frac_cropw_below_1p83": 0.4352280549724001,
+        "total_N_Tg": 4322.872712390285,
+        "CHN": {
+          "Nin_cropw": 7.223102403401386,
+          "cropw_Mkm2": 1.1494096822366051,
+          "total_N_Tg": 830.2303838256046
+        },
+        "IND": {
+          "Nin_cropw": 3.083182379423598,
+          "cropw_Mkm2": 1.7712364298877084,
+          "total_N_Tg": 546.1044950422944
+        },
+        "USA": {
+          "Nin_cropw": 3.3605707417978246,
+          "cropw_Mkm2": 1.5336768514938313
+        }
+      }
+    },
+    "370": {
+      "label": "SSP3-7.0",
+      "headline": {
+        "chem_SIC_loss_0_30_Pg": 2.0521169131731107,
+        "chem_SIC_loss_0_200_Pg": 16.41821268604926,
+        "chem_fold_interval": {
+          "0_30": {
+            "central": 2.0521169131731107,
+            "low": 1.998589943787054,
+            "high": 2.1111983628990934
+          },
+          "0_200": {
+            "central": 16.41821268604926,
+            "low": 15.712403434249733,
+            "high": 17.129928965128702
+          }
+        },
+        "mic_dSOC_0_30_Pg_mid": -0.8019607592134141,
+        "mic_dSOC_0_30_Pg_envelope": [
+          -1.9951540411514483,
+          -0.1995154041151448
+        ],
+        "combined_loss_0_30_Pg": 2.854077672386525,
+        "share_chem": 0.7190122865356955,
+        "share_mic": 0.28098771346430457,
+        "dph_mean_headline_areaw": -0.12789816182586194,
+        "dcue_mean": -0.004197052914218946
+      },
+      "partition": {
+        "dual_chem": 2.0206747379817296,
+        "dual_mic_loss": 0.7793488478350106,
+        "dual_total": 2.8000235858167404,
+        "single_chem": 0.0314421751913811,
+        "single_mic_loss": 0.022611911378403564,
+        "single_total": 0.054054086569784665,
+        "dual_share_of_combined": 0.9810607513969354,
+        "dual_share_of_chem": 0.9846781755027966,
+        "dual_share_of_mic": 0.9718042172031186
+      },
+      "areas": {
+        "headline_gross_Mkm2": 44.37379220109656,
+        "headline_cropw_Mkm2": 10.277044190461384,
+        "dual_gross_Mkm2": 41.30424038712483,
+        "dual_cropw_Mkm2": 9.81253275096677,
+        "single_gross_Mkm2": 3.069551813971733,
+        "single_cropw_Mkm2": 0.464511439494614,
+        "cropland_gross_Mkm2": 78.77202064123307,
+        "cropland_cropw_Mkm2": 18.268100895115104,
+        "alk_gross_Mkm2": 34.3982284401365,
+        "alk_cropw_Mkm2": 7.99105670465372,
+        "n_headline": 156051,
+        "n_dual": 145981
+      },
+      "tableS1_restructured": {
+        "headline_dph_lt0": {
+          "mic": -0.8019607592134141,
+          "chem_loss": 2.0521169131731107,
+          "chem_net": -1.9975822447570162,
+          "cropw_Mkm2": 10.277044190461384
+        },
+        "alkalinizing_dph_gt0": {
+          "mic": 0.3312790339105324,
+          "chem_loss": 0.03792504278008803,
+          "chem_net": 0.5348225832994912,
+          "cropw_Mkm2": 7.99105670465372
+        },
+        "all_cropland_net": {
+          "mic": -0.4706817253028816,
+          "chem_net": -1.462759661457525,
+          "chem_loss": 2.0900419559531986
+        },
+        "all_land_check": {
+          "mic": -0.47068172530288177,
+          "chem_loss": 2.0997370667957864,
+          "chem_net": -1.469857081438738
+        },
+        "note": "With eq.(3) ΔpH=0 off cropland, All land ≡ Cropland and Acidifying ≡ Headline; table restructured as headline (ΔpH<0) vs alkalinizing (ΔpH>0, intercept artefact) vs net cropland."
+      },
+      "sensitivity_grid": {
+        "low_eps_low": {
+          "slope": 0.015,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -0.1995154041151448
+        },
+        "low_eps_mid": {
+          "slope": 0.015,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -0.400980379606707
+        },
+        "low_eps_high": {
+          "slope": 0.015,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -0.5985462123454345
+        },
+        "mid_eps_low": {
+          "slope": 0.03,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -0.3990308082302896
+        },
+        "mid_eps_mid": {
+          "slope": 0.03,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -0.801960759213414
+        },
+        "mid_eps_high": {
+          "slope": 0.03,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -1.197092424690869
+        },
+        "high_eps_low": {
+          "slope": 0.05,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -0.6650513470504827
+        },
+        "high_eps_mid": {
+          "slope": 0.05,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -1.33660126535569
+        },
+        "high_eps_high": {
+          "slope": 0.05,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -1.9951540411514483
+        }
+      },
+      "countries_top15": [
+        {
+          "iso": "CHN",
+          "name": "China",
+          "chem_loss_Pg": 0.334999721533273,
+          "mic_loss_Pg": 0.23823369872386327,
+          "total_loss_Pg": 0.5732334202571363,
+          "area_gross_Mkm2": 5.25787026982337,
+          "area_cropw_Mkm2": 1.1811434431113195,
+          "n_cells": 18910,
+          "intensity_cropw_MgC_ha": {
+            "chem": 2.8362323262857094,
+            "mic": 2.0169751617662786,
+            "total": 4.853207488051988
+          },
+          "rank": 1
+        },
+        {
+          "iso": "IND",
+          "name": "India",
+          "chem_loss_Pg": 0.29155017102527536,
+          "mic_loss_Pg": 0.08429102824542785,
+          "total_loss_Pg": 0.3758411992707032,
+          "area_gross_Mkm2": 3.036512799743981,
+          "area_cropw_Mkm2": 1.8132693939149893,
+          "n_cells": 9598,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.6078701377945608,
+            "mic": 0.4648566204684952,
+            "total": 2.072726758263056
+          },
+          "rank": 2
+        },
+        {
+          "iso": "USA",
+          "name": "United States",
+          "chem_loss_Pg": 0.2728098725793454,
+          "mic_loss_Pg": 0.09362639834561039,
+          "total_loss_Pg": 0.3664362709249558,
+          "area_gross_Mkm2": 6.336270726102216,
+          "area_cropw_Mkm2": 1.5183969233034975,
+          "n_cells": 24007,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.7966966897285797,
+            "mic": 0.6166134619260969,
+            "total": 2.4133101516546764
+          },
+          "rank": 3
+        },
+        {
+          "iso": "PAK",
+          "name": "Pakistan",
+          "chem_loss_Pg": 0.28333132721423604,
+          "mic_loss_Pg": 0.019603765223840573,
+          "total_loss_Pg": 0.3029350924380766,
+          "area_gross_Mkm2": 0.7037285434645867,
+          "area_cropw_Mkm2": 0.2420097531638323,
+          "n_cells": 2370,
+          "intensity_cropw_MgC_ha": {
+            "chem": 11.707434246355783,
+            "mic": 0.8100402966226529,
+            "total": 12.517474542978437
+          },
+          "rank": 4
+        },
+        {
+          "iso": "FRA",
+          "name": "France",
+          "chem_loss_Pg": 0.13151427259914977,
+          "mic_loss_Pg": 0.027290803488299004,
+          "total_loss_Pg": 0.1588050760874488,
+          "area_gross_Mkm2": 0.5547752723497635,
+          "area_cropw_Mkm2": 0.18612120209642283,
+          "n_cells": 2337,
+          "intensity_cropw_MgC_ha": {
+            "chem": 7.066055404639869,
+            "mic": 1.466292028038837,
+            "total": 8.532347432678707
+          },
+          "rank": 5
+        },
+        {
+          "iso": "TUR",
+          "name": "Turkey",
+          "chem_loss_Pg": 0.1373174720436714,
+          "mic_loss_Pg": 0.01679047044855541,
+          "total_loss_Pg": 0.1541079424922268,
+          "area_gross_Mkm2": 0.7901409085225942,
+          "area_cropw_Mkm2": 0.28146404940944036,
+          "n_cells": 2957,
+          "intensity_cropw_MgC_ha": {
+            "chem": 4.8786860109412515,
+            "mic": 0.5965404990010157,
+            "total": 5.475226509942268
+          },
+          "rank": 6
+        },
+        {
+          "iso": "EGY",
+          "name": "Egypt",
+          "chem_loss_Pg": 0.11140999687008012,
+          "mic_loss_Pg": 0.0018149979354293389,
+          "total_loss_Pg": 0.11322499480550946,
+          "area_gross_Mkm2": 0.1842705993181782,
+          "area_cropw_Mkm2": 0.04504425692421454,
+          "n_cells": 614,
+          "intensity_cropw_MgC_ha": {
+            "chem": 24.733452048620475,
+            "mic": 0.4029365915577233,
+            "total": 25.136388640178197
+          },
+          "rank": 7
+        },
+        {
+          "iso": "ESP",
+          "name": "Spain",
+          "chem_loss_Pg": 0.07450584116397337,
+          "mic_loss_Pg": 0.006504342783253162,
+          "total_loss_Pg": 0.08101018394722653,
+          "area_gross_Mkm2": 0.4964401420016335,
+          "area_cropw_Mkm2": 0.15188892848843852,
+          "n_cells": 1893,
+          "intensity_cropw_MgC_ha": {
+            "chem": 4.905284532943729,
+            "mic": 0.4282302105876176,
+            "total": 5.333514743531348
+          },
+          "rank": 8
+        },
+        {
+          "iso": "SAU",
+          "name": "Saudi Arabia",
+          "chem_loss_Pg": 0.062307321849713264,
+          "mic_loss_Pg": 0.003034655160082357,
+          "total_loss_Pg": 0.06534197700979562,
+          "area_gross_Mkm2": 0.3593769980013201,
+          "area_cropw_Mkm2": 0.027232812160239143,
+          "n_cells": 1140,
+          "intensity_cropw_MgC_ha": {
+            "chem": 22.879503403135182,
+            "mic": 1.1143377856926062,
+            "total": 23.993841188827787
+          },
+          "rank": 9
+        },
+        {
+          "iso": "CAN",
+          "name": "Canada",
+          "chem_loss_Pg": 0.03237320772773491,
+          "mic_loss_Pg": 0.016348887520389495,
+          "total_loss_Pg": 0.0487220952481244,
+          "area_gross_Mkm2": 1.9805667368240356,
+          "area_cropw_Mkm2": 0.5088239410370858,
+          "n_cells": 9297,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.6362359377538679,
+            "mic": 0.3213073560781587,
+            "total": 0.9575432938320265
+          },
+          "rank": 10
+        },
+        {
+          "iso": "ITA",
+          "name": "Italy",
+          "chem_loss_Pg": 0.039553441782707435,
+          "mic_loss_Pg": 0.006513954648418522,
+          "total_loss_Pg": 0.04606739643112596,
+          "area_gross_Mkm2": 0.3086431605938543,
+          "area_cropw_Mkm2": 0.08558455955896614,
+          "n_cells": 1223,
+          "intensity_cropw_MgC_ha": {
+            "chem": 4.621562813027724,
+            "mic": 0.7611132991729109,
+            "total": 5.382676112200635
+          },
+          "rank": 11
+        },
+        {
+          "iso": "DEU",
+          "name": "Germany",
+          "chem_loss_Pg": 0.017969581585069932,
+          "mic_loss_Pg": 0.021483271271253393,
+          "total_loss_Pg": 0.03945285285632333,
+          "area_gross_Mkm2": 0.34576191320490135,
+          "area_cropw_Mkm2": 0.11258739412666009,
+          "n_cells": 1599,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.5960562658421837,
+            "mic": 1.908141798457903,
+            "total": 3.5041980643000867
+          },
+          "rank": 12
+        },
+        {
+          "iso": "IDN",
+          "name": "Indonesia",
+          "chem_loss_Pg": 0.0005941392210423073,
+          "mic_loss_Pg": 0.030940463077563745,
+          "total_loss_Pg": 0.03153460229860605,
+          "area_gross_Mkm2": 1.2802009754875203,
+          "area_cropw_Mkm2": 0.3286309451114279,
+          "n_cells": 3730,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.01807922321012266,
+            "mic": 0.9414957275880655,
+            "total": 0.9595749507981882
+          },
+          "rank": 13
+        },
+        {
+          "iso": "IRN",
+          "name": "Iran",
+          "chem_loss_Pg": 0.02941987074763811,
+          "mic_loss_Pg": 0.002024104886016617,
+          "total_loss_Pg": 0.031443975633654725,
+          "area_gross_Mkm2": 1.0828124484299984,
+          "area_cropw_Mkm2": 0.19702045819347194,
+          "n_cells": 3771,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.4932393832293354,
+            "mic": 0.10273577193841302,
+            "total": 1.5959751551677483
+          },
+          "rank": 14
+        },
+        {
+          "iso": "GBR",
+          "name": "United Kingdom",
+          "chem_loss_Pg": 0.016715782482342668,
+          "mic_loss_Pg": 0.012600364019416326,
+          "total_loss_Pg": 0.029316146501758993,
+          "area_gross_Mkm2": 0.19215093459417285,
+          "area_cropw_Mkm2": 0.053543837791262,
+          "n_cells": 931,
+          "intensity_cropw_MgC_ha": {
+            "chem": 3.121887255730215,
+            "mic": 2.3532799551160717,
+            "total": 5.475167210846287
+          },
+          "rank": 15
+        }
+      ],
+      "country_IND": {
+        "iso": "IND",
+        "name": "India",
+        "chem_loss_Pg": 0.29155017102527536,
+        "mic_loss_Pg": 0.08429102824542785,
+        "total_loss_Pg": 0.3758411992707032,
+        "area_gross_Mkm2": 3.036512799743981,
+        "area_cropw_Mkm2": 1.8132693939149893,
+        "n_cells": 9598,
+        "intensity_cropw_MgC_ha": {
+          "chem": 1.6078701377945608,
+          "mic": 0.4648566204684952,
+          "total": 2.072726758263056
+        },
+        "rank": 2
+      },
+      "country_CHN": {
+        "iso": "CHN",
+        "name": "China",
+        "chem_loss_Pg": 0.334999721533273,
+        "mic_loss_Pg": 0.23823369872386327,
+        "total_loss_Pg": 0.5732334202571363,
+        "area_gross_Mkm2": 5.25787026982337,
+        "area_cropw_Mkm2": 1.1811434431113195,
+        "n_cells": 18910,
+        "intensity_cropw_MgC_ha": {
+          "chem": 2.8362323262857094,
+          "mic": 2.0169751617662786,
+          "total": 4.853207488051988
+        },
+        "rank": 1
+      },
+      "climate_x_top2": {
+        "CHN": [
+          {
+            "band": "Tropical",
+            "area_gross_Mkm2": 0.3060017633581201,
+            "mic_loss_Pg": 0.012602247716224134,
+            "chem_loss_Pg": 0.00014244752320167906
+          },
+          {
+            "band": "Subtropical",
+            "area_gross_Mkm2": 2.5049777259550132,
+            "mic_loss_Pg": 0.10703568586030941,
+            "chem_loss_Pg": 0.16913728915833062
+          },
+          {
+            "band": "Temperate",
+            "area_gross_Mkm2": 2.446890780510237,
+            "mic_loss_Pg": 0.1185957651473297,
+            "chem_loss_Pg": 0.16571998485174072
+          },
+          {
+            "band": "Boreal",
+            "area_gross_Mkm2": 0.0,
+            "mic_loss_Pg": -0.0,
+            "chem_loss_Pg": -0.0
+          }
+        ],
+        "IND": [
+          {
+            "band": "Tropical",
+            "area_gross_Mkm2": 1.6146137850037974,
+            "mic_loss_Pg": 0.055170635699978536,
+            "chem_loss_Pg": 0.1914042384996453
+          },
+          {
+            "band": "Subtropical",
+            "area_gross_Mkm2": 1.4218990147401833,
+            "mic_loss_Pg": 0.02912039254544933,
+            "chem_loss_Pg": 0.10014593252563006
+          },
+          {
+            "band": "Temperate",
+            "area_gross_Mkm2": 0.0,
+            "mic_loss_Pg": -0.0,
+            "chem_loss_Pg": -0.0
+          },
+          {
+            "band": "Boreal",
+            "area_gross_Mkm2": 0.0,
+            "mic_loss_Pg": -0.0,
+            "chem_loss_Pg": -0.0
+          }
+        ]
+      },
+      "Nin": {
+        "crop_mean_cropw_Mg_ha": 2.5683680540097047,
+        "frac_cropw_below_1p83": 0.4374322624192716,
+        "total_N_Tg": 4691.920674643972,
+        "CHN": {
+          "Nin_cropw": 7.593108050151676,
+          "cropw_Mkm2": 1.1856007012702672,
+          "total_N_Tg": 900.2394229080736
+        },
+        "IND": {
+          "Nin_cropw": 3.550568748389509,
+          "cropw_Mkm2": 1.823023071169343,
+          "total_N_Tg": 647.2768744086933
+        },
+        "USA": {
+          "Nin_cropw": 3.313600328467287,
+          "cropw_Mkm2": 1.5645718794484085
+        }
+      }
+    },
+    "585": {
+      "label": "SSP5-8.5",
+      "headline": {
+        "chem_SIC_loss_0_30_Pg": 2.121512836304705,
+        "chem_SIC_loss_0_200_Pg": 16.64052831108189,
+        "chem_fold_interval": {
+          "0_30": {
+            "central": 2.121512836304705,
+            "low": 2.0728819366550355,
+            "high": 2.2055385319420036
+          },
+          "0_200": {
+            "central": 16.64052831108189,
+            "low": 15.891840851026771,
+            "high": 17.387779269213
+          }
+        },
+        "mic_dSOC_0_30_Pg_mid": -0.7803512098875155,
+        "mic_dSOC_0_30_Pg_envelope": [
+          -1.9413928325515215,
+          -0.19413928325515212
+        ],
+        "combined_loss_0_30_Pg": 2.9018640461922205,
+        "share_chem": 0.7310862268301371,
+        "share_mic": 0.268913773169863,
+        "dph_mean_headline_areaw": -0.13122528934424715,
+        "dcue_mean": -0.004193021625778683
+      },
+      "partition": {
+        "dual_chem": 2.0810803076000974,
+        "dual_mic_loss": 0.7595859275531878,
+        "dual_total": 2.840666235153285,
+        "single_chem": 0.04043252870460811,
+        "single_mic_loss": 0.020765282334327718,
+        "single_total": 0.06119781103893583,
+        "dual_share_of_combined": 0.9789108620994018,
+        "dual_share_of_chem": 0.9809416525732487,
+        "dual_share_of_mic": 0.9733898249003535
+      },
+      "areas": {
+        "headline_gross_Mkm2": 42.90412421272682,
+        "headline_cropw_Mkm2": 9.80947663197091,
+        "dual_gross_Mkm2": 39.380851977035796,
+        "dual_cropw_Mkm2": 9.350870527166371,
+        "single_gross_Mkm2": 3.523272235691024,
+        "single_cropw_Mkm2": 0.45860610480453795,
+        "cropland_gross_Mkm2": 78.9087151704996,
+        "cropland_cropw_Mkm2": 17.782988983120877,
+        "alk_gross_Mkm2": 36.00459095777279,
+        "alk_cropw_Mkm2": 7.973512351149968,
+        "n_headline": 152463,
+        "n_dual": 140945
+      },
+      "tableS1_restructured": {
+        "headline_dph_lt0": {
+          "mic": -0.7803512098875155,
+          "chem_loss": 2.121512836304705,
+          "chem_net": -2.0711224419805587,
+          "cropw_Mkm2": 9.80947663197091
+        },
+        "alkalinizing_dph_gt0": {
+          "mic": 0.32902732747485997,
+          "chem_loss": 0.03651791312542608,
+          "chem_net": 0.5083358479836131,
+          "cropw_Mkm2": 7.973512351149968
+        },
+        "all_cropland_net": {
+          "mic": -0.45132388241265564,
+          "chem_net": -1.5627865939969452,
+          "chem_loss": 2.1580307494301314
+        },
+        "all_land_check": {
+          "mic": -0.45132388241265564,
+          "chem_loss": 2.167896606331709,
+          "chem_net": -1.5699514106937242
+        },
+        "note": "With eq.(3) ΔpH=0 off cropland, All land ≡ Cropland and Acidifying ≡ Headline; table restructured as headline (ΔpH<0) vs alkalinizing (ΔpH>0, intercept artefact) vs net cropland."
+      },
+      "sensitivity_grid": {
+        "low_eps_low": {
+          "slope": 0.015,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -0.19413928325515212
+        },
+        "low_eps_mid": {
+          "slope": 0.015,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -0.3901756049437578
+        },
+        "low_eps_high": {
+          "slope": 0.015,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -0.5824178497654564
+        },
+        "mid_eps_low": {
+          "slope": 0.03,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -0.38827856651030423
+        },
+        "mid_eps_mid": {
+          "slope": 0.03,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -0.7803512098875156
+        },
+        "mid_eps_high": {
+          "slope": 0.03,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -1.1648356995309128
+        },
+        "high_eps_low": {
+          "slope": 0.05,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -0.6471309441838404
+        },
+        "high_eps_mid": {
+          "slope": 0.05,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -1.300585349812526
+        },
+        "high_eps_high": {
+          "slope": 0.05,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -1.9413928325515215
+        }
+      },
+      "countries_top15": [
+        {
+          "iso": "CHN",
+          "name": "China",
+          "chem_loss_Pg": 0.3292882953617542,
+          "mic_loss_Pg": 0.23255190463258105,
+          "total_loss_Pg": 0.5618401999943352,
+          "area_gross_Mkm2": 5.211762796061225,
+          "area_cropw_Mkm2": 1.1403245428517141,
+          "n_cells": 18751,
+          "intensity_cropw_MgC_ha": {
+            "chem": 2.8876717371904737,
+            "mic": 2.039348412610827,
+            "total": 4.927020149801301
+          },
+          "rank": 1
+        },
+        {
+          "iso": "IND",
+          "name": "India",
+          "chem_loss_Pg": 0.3105623029711236,
+          "mic_loss_Pg": 0.08962249771536476,
+          "total_loss_Pg": 0.4001848006864883,
+          "area_gross_Mkm2": 3.025681124925813,
+          "area_cropw_Mkm2": 1.7759886786615449,
+          "n_cells": 9562,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.748672762965897,
+            "mic": 0.5046343976860698,
+            "total": 2.2533071606519663
+          },
+          "rank": 2
+        },
+        {
+          "iso": "USA",
+          "name": "United States",
+          "chem_loss_Pg": 0.29404449290132845,
+          "mic_loss_Pg": 0.10274094933663486,
+          "total_loss_Pg": 0.3967854422379633,
+          "area_gross_Mkm2": 6.40542586753288,
+          "area_cropw_Mkm2": 1.4937749286747695,
+          "n_cells": 24279,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.968465846204793,
+            "mic": 0.6877940402158405,
+            "total": 2.6562598864206333
+          },
+          "rank": 3
+        },
+        {
+          "iso": "PAK",
+          "name": "Pakistan",
+          "chem_loss_Pg": 0.2838581029933659,
+          "mic_loss_Pg": 0.01924411569907279,
+          "total_loss_Pg": 0.3031022186924387,
+          "area_gross_Mkm2": 0.7009381561247003,
+          "area_cropw_Mkm2": 0.2387389961193108,
+          "n_cells": 2361,
+          "intensity_cropw_MgC_ha": {
+            "chem": 11.889892627826358,
+            "mic": 0.8060734112099333,
+            "total": 12.695966039036293
+          },
+          "rank": 4
+        },
+        {
+          "iso": "EGY",
+          "name": "Egypt",
+          "chem_loss_Pg": 0.19175772983352182,
+          "mic_loss_Pg": 0.002796379889164054,
+          "total_loss_Pg": 0.1945541097226859,
+          "area_gross_Mkm2": 0.1854605191556815,
+          "area_cropw_Mkm2": 0.04520514419097049,
+          "n_cells": 618,
+          "intensity_cropw_MgC_ha": {
+            "chem": 42.41944877411197,
+            "mic": 0.6185977147535827,
+            "total": 43.038046488865554
+          },
+          "rank": 5
+        },
+        {
+          "iso": "FRA",
+          "name": "France",
+          "chem_loss_Pg": 0.1360093054984743,
+          "mic_loss_Pg": 0.028163618884335655,
+          "total_loss_Pg": 0.16417292438280995,
+          "area_gross_Mkm2": 0.5526483798450996,
+          "area_cropw_Mkm2": 0.18460944710815233,
+          "n_cells": 2329,
+          "intensity_cropw_MgC_ha": {
+            "chem": 7.367407661363834,
+            "mic": 1.5255784211214374,
+            "total": 8.89298608248527
+          },
+          "rank": 6
+        },
+        {
+          "iso": "TUR",
+          "name": "Turkey",
+          "chem_loss_Pg": 0.07878309935409002,
+          "mic_loss_Pg": 0.009353724573455126,
+          "total_loss_Pg": 0.08813682392754514,
+          "area_gross_Mkm2": 0.7901241387916118,
+          "area_cropw_Mkm2": 0.247913086437718,
+          "n_cells": 2957,
+          "intensity_cropw_MgC_ha": {
+            "chem": 3.1778515804119243,
+            "mic": 0.37729854070470853,
+            "total": 3.5551501211166325
+          },
+          "rank": 7
+        },
+        {
+          "iso": "ESP",
+          "name": "Spain",
+          "chem_loss_Pg": 0.07874002859573544,
+          "mic_loss_Pg": 0.006966885502305536,
+          "total_loss_Pg": 0.08570691409804097,
+          "area_gross_Mkm2": 0.4964401420016335,
+          "area_cropw_Mkm2": 0.14569277951243692,
+          "n_cells": 1893,
+          "intensity_cropw_MgC_ha": {
+            "chem": 5.4045251150565,
+            "mic": 0.4781901701388581,
+            "total": 5.882715285195358
+          },
+          "rank": 8
+        },
+        {
+          "iso": "SAU",
+          "name": "Saudi Arabia",
+          "chem_loss_Pg": 0.056697081545727654,
+          "mic_loss_Pg": 0.002823656963186278,
+          "total_loss_Pg": 0.05952073850891393,
+          "area_gross_Mkm2": 0.3593769980013201,
+          "area_cropw_Mkm2": 0.027231915655901315,
+          "n_cells": 1140,
+          "intensity_cropw_MgC_ha": {
+            "chem": 20.820085616503835,
+            "mic": 1.036892519375285,
+            "total": 21.856978135879118
+          },
+          "rank": 9
+        },
+        {
+          "iso": "CAN",
+          "name": "Canada",
+          "chem_loss_Pg": 0.03416187416631362,
+          "mic_loss_Pg": 0.017184762053546614,
+          "total_loss_Pg": 0.05134663621986023,
+          "area_gross_Mkm2": 2.006449449404851,
+          "area_cropw_Mkm2": 0.5051671976873161,
+          "n_cells": 9386,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.6762488602329804,
+            "mic": 0.34017968965957057,
+            "total": 1.016428549892551
+          },
+          "rank": 10
+        },
+        {
+          "iso": "ITA",
+          "name": "Italy",
+          "chem_loss_Pg": 0.04001983564705321,
+          "mic_loss_Pg": 0.006485584170411038,
+          "total_loss_Pg": 0.04650541981746425,
+          "area_gross_Mkm2": 0.306244071380831,
+          "area_cropw_Mkm2": 0.0808043775100891,
+          "n_cells": 1214,
+          "intensity_cropw_MgC_ha": {
+            "chem": 4.952681634365217,
+            "mic": 0.8026278241672313,
+            "total": 5.755309458532448
+          },
+          "rank": 11
+        },
+        {
+          "iso": "DEU",
+          "name": "Germany",
+          "chem_loss_Pg": 0.01731009760977959,
+          "mic_loss_Pg": 0.020562915882356512,
+          "total_loss_Pg": 0.03787301349213611,
+          "area_gross_Mkm2": 0.3455304669487134,
+          "area_cropw_Mkm2": 0.10968839676485292,
+          "n_cells": 1598,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.5781156549209594,
+            "mic": 1.8746664632576173,
+            "total": 3.452782118178577
+          },
+          "rank": 12
+        },
+        {
+          "iso": "IDN",
+          "name": "Indonesia",
+          "chem_loss_Pg": 0.0005629042504280908,
+          "mic_loss_Pg": 0.029387132530621314,
+          "total_loss_Pg": 0.029950036781049405,
+          "area_gross_Mkm2": 1.3008107041376202,
+          "area_cropw_Mkm2": 0.3279374010318123,
+          "n_cells": 3790,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.017164990899390737,
+            "mic": 0.8961201875162312,
+            "total": 0.913285178415622
+          },
+          "rank": 13
+        },
+        {
+          "iso": "GBR",
+          "name": "United Kingdom",
+          "chem_loss_Pg": 0.016409564759285067,
+          "mic_loss_Pg": 0.012471784552076225,
+          "total_loss_Pg": 0.02888134931136129,
+          "area_gross_Mkm2": 0.1925097958216665,
+          "area_cropw_Mkm2": 0.052218502087919436,
+          "n_cells": 933,
+          "intensity_cropw_MgC_ha": {
+            "chem": 3.142480941268011,
+            "mic": 2.388384203567863,
+            "total": 5.530865144835873
+          },
+          "rank": 14
+        },
+        {
+          "iso": "IRN",
+          "name": "Iran",
+          "chem_loss_Pg": 0.025708907486246945,
+          "mic_loss_Pg": 0.0017139753476592668,
+          "total_loss_Pg": 0.02742288283390621,
+          "area_gross_Mkm2": 1.0808186745179134,
+          "area_cropw_Mkm2": 0.1935263458832215,
+          "n_cells": 3764,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.3284448362271215,
+            "mic": 0.08856547876398808,
+            "total": 1.4170103149911095
+          },
+          "rank": 15
+        }
+      ],
+      "country_IND": {
+        "iso": "IND",
+        "name": "India",
+        "chem_loss_Pg": 0.3105623029711236,
+        "mic_loss_Pg": 0.08962249771536476,
+        "total_loss_Pg": 0.4001848006864883,
+        "area_gross_Mkm2": 3.025681124925813,
+        "area_cropw_Mkm2": 1.7759886786615449,
+        "n_cells": 9562,
+        "intensity_cropw_MgC_ha": {
+          "chem": 1.748672762965897,
+          "mic": 0.5046343976860698,
+          "total": 2.2533071606519663
+        },
+        "rank": 2
+      },
+      "country_CHN": {
+        "iso": "CHN",
+        "name": "China",
+        "chem_loss_Pg": 0.3292882953617542,
+        "mic_loss_Pg": 0.23255190463258105,
+        "total_loss_Pg": 0.5618401999943352,
+        "area_gross_Mkm2": 5.211762796061225,
+        "area_cropw_Mkm2": 1.1403245428517141,
+        "n_cells": 18751,
+        "intensity_cropw_MgC_ha": {
+          "chem": 2.8876717371904737,
+          "mic": 2.039348412610827,
+          "total": 4.927020149801301
+        },
+        "rank": 1
+      },
+      "climate_x_top2": {
+        "CHN": [
+          {
+            "band": "Tropical",
+            "area_gross_Mkm2": 0.3060017633581201,
+            "mic_loss_Pg": 0.011690582253215969,
+            "chem_loss_Pg": 0.00013724860378224477
+          },
+          {
+            "band": "Subtropical",
+            "area_gross_Mkm2": 2.463327501996893,
+            "mic_loss_Pg": 0.1062400941552189,
+            "chem_loss_Pg": 0.16852727525998903
+          },
+          {
+            "band": "Temperate",
+            "area_gross_Mkm2": 2.442433530706211,
+            "mic_loss_Pg": 0.11462122822414617,
+            "chem_loss_Pg": 0.16062377149798293
+          },
+          {
+            "band": "Boreal",
+            "area_gross_Mkm2": 0.0,
+            "mic_loss_Pg": -0.0,
+            "chem_loss_Pg": -0.0
+          }
+        ],
+        "IND": [
+          {
+            "band": "Tropical",
+            "area_gross_Mkm2": 1.614951781949525,
+            "mic_loss_Pg": 0.057907022185541696,
+            "chem_loss_Pg": 0.2017262518184937
+          },
+          {
+            "band": "Subtropical",
+            "area_gross_Mkm2": 1.4107293429762882,
+            "mic_loss_Pg": 0.03171547552982306,
+            "chem_loss_Pg": 0.1088360511526299
+          },
+          {
+            "band": "Temperate",
+            "area_gross_Mkm2": 0.0,
+            "mic_loss_Pg": -0.0,
+            "chem_loss_Pg": -0.0
+          },
+          {
+            "band": "Boreal",
+            "area_gross_Mkm2": 0.0,
+            "mic_loss_Pg": -0.0,
+            "chem_loss_Pg": -0.0
+          }
+        ]
+      },
+      "Nin": {
+        "crop_mean_cropw_Mg_ha": 2.553367811466364,
+        "frac_cropw_below_1p83": 0.4483786363877415,
+        "total_N_Tg": 4540.651166116181,
+        "CHN": {
+          "Nin_cropw": 7.672684972451222,
+          "cropw_Mkm2": 1.1445569148868484,
+          "total_N_Tg": 878.1824640967453
+        },
+        "IND": {
+          "Nin_cropw": 3.7178580726733172,
+          "cropw_Mkm2": 1.783959866653039,
+          "total_N_Tg": 663.2509591561214
+        },
+        "USA": {
+          "Nin_cropw": 3.4869321939760303,
+          "cropw_Mkm2": 1.5351983439266925
+        }
+      },
+      "fr_threshold_sensitivity": [
+        {
+          "fr_gt": 0.01,
+          "mic_dSOC_Pg": -0.7803512098875156,
+          "chem_SIC_0_30_Pg": 2.0810803076000974,
+          "headline_cropw_Mkm2": 9.786115897110843,
+          "headline_gross_Mkm2": 42.528271051235926,
+          "dual_mic": -0.7595859275531878,
+          "dual_chem": 2.0810803076000974
+        },
+        {
+          "fr_gt": 0.05,
+          "mic_dSOC_Pg": -0.7556532263396898,
+          "chem_SIC_0_30_Pg": 2.035710311099815,
+          "headline_cropw_Mkm2": 9.543946142145941,
+          "headline_gross_Mkm2": 33.53945520674013,
+          "dual_mic": -0.7373199902657395,
+          "dual_chem": 2.035710311099815
+        },
+        {
+          "fr_gt": 0.1,
+          "mic_dSOC_Pg": -0.7069662079699537,
+          "chem_SIC_0_30_Pg": 1.960308400140314,
+          "headline_cropw_Mkm2": 9.030892333347529,
+          "headline_gross_Mkm2": 26.577213573085643,
+          "dual_mic": -0.6908299634398616,
+          "dual_chem": 1.9603084001403142
+        },
+        {
+          "fr_gt": 0.2,
+          "mic_dSOC_Pg": -0.5927496702681592,
+          "chem_SIC_0_30_Pg": 1.7610433857374654,
+          "headline_cropw_Mkm2": 7.761283461041727,
+          "headline_gross_Mkm2": 17.845455465559183,
+          "dual_mic": -0.5795950530689454,
+          "dual_chem": 1.7610433857374654
+        },
+        {
+          "fr_gt": 0.3,
+          "mic_dSOC_Pg": -0.47571417820898915,
+          "chem_SIC_0_30_Pg": 1.5063745477056976,
+          "headline_cropw_Mkm2": 6.438012171815217,
+          "headline_gross_Mkm2": 12.48635741046117,
+          "dual_mic": -0.4647455920134991,
+          "dual_chem": 1.5063745477056976
+        }
+      ],
+      "parent_dMAOC_Pg_headline": -39.272535747531876,
+      "parent_dPOC_Pg_headline": -11.571354723873752
+    }
+  },
+  "piecewise_prior_585": {
+    "linear_beta+0.03": {
+      "mic_dSOC_Pg": -0.7803512098875155,
+      "dual_cropw_Mkm2": 9.350870527166371,
+      "dual_gross_Mkm2": 39.380851977035796,
+      "by_pH_class": {
+        "pH<6.5": {
+          "mic_dSOC_Pg": -0.41775503010718384,
+          "chem_loss_Pg": 0.09101325147286687,
+          "cropw_Mkm2": 4.686661540617347,
+          "dual_cropw_Mkm2": 4.27807506844063,
+          "dual_mic_Pg": -0.39717875355172183,
+          "dual_chem_Pg": 0.09095467983376437
+        },
+        "6.5–7.5": {
+          "mic_dSOC_Pg": -0.20249430342188202,
+          "chem_loss_Pg": 0.7500674815213397,
+          "cropw_Mkm2": 2.721966829946828,
+          "dual_cropw_Mkm2": 2.703168963713004,
+          "dual_mic_Pg": -0.20247704759691912,
+          "dual_chem_Pg": 0.7494737232166027
+        },
+        "pH>7.5": {
+          "mic_dSOC_Pg": -0.16010187635844975,
+          "chem_loss_Pg": 1.2804321033104988,
+          "cropw_Mkm2": 2.4008482614067344,
+          "dual_cropw_Mkm2": 2.369626495012737,
+          "dual_mic_Pg": -0.15993012640454685,
+          "dual_chem_Pg": 1.2406519045497304
+        }
+      }
+    },
+    "pHopt6.5_beta_above+0.00": {
+      "mic_dSOC_Pg": -0.4432863764252495,
+      "mic_loss_cells_Pg": -0.4432863764252495,
+      "mic_gain_cells_Pg": 0.0,
+      "dual_cropw_Mkm2": 4.621359435097319,
+      "dual_gross_Mkm2": 23.50800154744316,
+      "dual_chem_Pg": 0.14486847067109349,
+      "by_pH_class": {
+        "pH<6.5": {
+          "mic_dSOC_Pg": -0.41775503010718384,
+          "chem_loss_Pg": 0.09101325147286687,
+          "cropw_Mkm2": 4.686661540617347,
+          "dual_cropw_Mkm2": 4.27807506844063,
+          "dual_mic_Pg": -0.39717875355172183,
+          "dual_chem_Pg": 0.09095467983376437
+        },
+        "6.5–7.5": {
+          "mic_dSOC_Pg": -0.02553134631806566,
+          "chem_loss_Pg": 0.7500674815213397,
+          "cropw_Mkm2": 2.721966829946828,
+          "dual_cropw_Mkm2": 0.34328436665668816,
+          "dual_mic_Pg": -0.025531193755317136,
+          "dual_chem_Pg": 0.05391379083732906
+        },
+        "pH>7.5": {
+          "mic_dSOC_Pg": 0.0,
+          "chem_loss_Pg": 1.2804321033104988,
+          "cropw_Mkm2": 2.4008482614067344,
+          "dual_cropw_Mkm2": 0.0,
+          "dual_mic_Pg": 0.0,
+          "dual_chem_Pg": -0.0
+        }
+      }
+    },
+    "pHopt6.5_beta_above-0.03": {
+      "mic_dSOC_Pg": -0.10622154296298338,
+      "mic_loss_cells_Pg": -0.4308868721570957,
+      "mic_gain_cells_Pg": 0.32466532919411234,
+      "dual_cropw_Mkm2": 4.452264378319204,
+      "dual_gross_Mkm2": 22.94550443568223,
+      "dual_chem_Pg": 0.11481080851164419,
+      "by_pH_class": {
+        "pH<6.5": {
+          "mic_dSOC_Pg": -0.41775503010718384,
+          "chem_loss_Pg": 0.09101325147286687,
+          "cropw_Mkm2": 4.686661540617347,
+          "dual_cropw_Mkm2": 4.27807506844063,
+          "dual_mic_Pg": -0.39717875355172183,
+          "dual_chem_Pg": 0.09095467983376437
+        },
+        "6.5–7.5": {
+          "mic_dSOC_Pg": 0.1514316107857507,
+          "chem_loss_Pg": 0.7500674815213397,
+          "cropw_Mkm2": 2.721966829946828,
+          "dual_cropw_Mkm2": 0.17418930987857342,
+          "dual_mic_Pg": -0.013131842049911935,
+          "dual_chem_Pg": 0.023856128677879826
+        },
+        "pH>7.5": {
+          "mic_dSOC_Pg": 0.16010187635844975,
+          "chem_loss_Pg": 1.2804321033104988,
+          "cropw_Mkm2": 2.4008482614067344,
+          "dual_cropw_Mkm2": 0.0,
+          "dual_mic_Pg": 0.0,
+          "dual_chem_Pg": -0.0
+        }
+      }
+    },
+    "pHopt7.0_beta_above+0.00": {
+      "mic_dSOC_Pg": -0.5457149712272382,
+      "mic_loss_cells_Pg": -0.5457149712272382,
+      "mic_gain_cells_Pg": 0.0,
+      "dual_cropw_Mkm2": 5.860285252907918,
+      "dual_gross_Mkm2": 27.406923243928958,
+      "dual_chem_Pg": 0.4508334743690226,
+      "by_pH_class": {
+        "pH<6.5": {
+          "mic_dSOC_Pg": -0.41775503010718384,
+          "chem_loss_Pg": 0.09101325147286687,
+          "cropw_Mkm2": 4.686661540617347,
+          "dual_cropw_Mkm2": 4.27807506844063,
+          "dual_mic_Pg": -0.39717875355172183,
+          "dual_chem_Pg": 0.09095467983376437
+        },
+        "6.5–7.5": {
+          "mic_dSOC_Pg": -0.12795922889841613,
+          "chem_loss_Pg": 0.7500674815213397,
+          "cropw_Mkm2": 2.721966829946828,
+          "dual_cropw_Mkm2": 1.5821643688002343,
+          "dual_mic_Pg": -0.12794957914511576,
+          "dual_chem_Pg": 0.35985331714872515
+        },
+        "pH>7.5": {
+          "mic_dSOC_Pg": -7.122216382386858e-07,
+          "chem_loss_Pg": 1.2804321033104988,
+          "cropw_Mkm2": 2.4008482614067344,
+          "dual_cropw_Mkm2": 4.5815667054007246e-05,
+          "dual_mic_Pg": -7.122216382386858e-07,
+          "dual_chem_Pg": 2.5477386533066063e-05
+        }
+      }
+    },
+    "pHopt7.0_beta_above-0.03": {
+      "mic_dSOC_Pg": -0.3110787325669607,
+      "mic_loss_cells_Pg": -0.5365486042613785,
+      "mic_gain_cells_Pg": 0.22546987169441773,
+      "dual_cropw_Mkm2": 5.714273135384899,
+      "dual_gross_Mkm2": 26.948996574329104,
+      "dual_chem_Pg": 0.3789668927937356,
+      "by_pH_class": {
+        "pH<6.5": {
+          "mic_dSOC_Pg": -0.41775503010718384,
+          "chem_loss_Pg": 0.09101325147286687,
+          "cropw_Mkm2": 4.686661540617347,
+          "dual_cropw_Mkm2": 4.27807506844063,
+          "dual_mic_Pg": -0.39717875355172183,
+          "dual_chem_Pg": 0.09095467983376437
+        },
+        "6.5–7.5": {
+          "mic_dSOC_Pg": -0.053424154374950204,
+          "chem_loss_Pg": 0.7500674815213397,
+          "cropw_Mkm2": 2.721966829946828,
+          "dual_cropw_Mkm2": 1.4361980669442693,
+          "dual_mic_Pg": -0.1187839278621849,
+          "dual_chem_Pg": 0.2880122129599712
+        },
+        "pH>7.5": {
+          "mic_dSOC_Pg": 0.16010045191517325,
+          "chem_loss_Pg": 1.2804321033104988,
+          "cropw_Mkm2": 2.4008482614067344,
+          "dual_cropw_Mkm2": 0.0,
+          "dual_mic_Pg": 0.0,
+          "dual_chem_Pg": -0.0
+        }
+      }
+    },
+    "headline_pH_class_share_cropw": {
+      "pH<6.5": 0.47776876549587216,
+      "6.5–7.5": 0.2774833899981403,
+      "pH>7.5": 0.24474784450598752
+    },
+    "note": "ΔCUE integrated piecewise from background pH0 (ensemble 0–30 cm) to pH0+ΔpH: β=+0.03 below pH_opt, β_above above. Dual-hit = headline ∩ microbial loss ∩ chemical loss."
+  },
+  "transient_585": {
+    "T_yr": 31.0,
+    "committed_mic_loss_Pg": 0.7803512098875155,
+    "20": {
+      "phi_step": 0.7877520261732569,
+      "phi_ramp": 0.4917728863398343,
+      "mic_loss_step_Pg": 0.6147232467156428,
+      "mic_loss_ramp_Pg": 0.3837555668451653,
+      "mic_loss_step_env_Pg": [
+        0.1529336137440699,
+        1.5293361374406995
+      ],
+      "mic_loss_ramp_env_Pg": [
+        0.09547243567833281,
+        0.9547243567833283
+      ]
+    },
+    "50": {
+      "phi_step": 0.4620555624053255,
+      "phi_ramp": 0.2547490928946363,
+      "mic_loss_step_Pg": 0.3605656171582522,
+      "mic_loss_ramp_Pg": 0.19879376285807654,
+      "mic_loss_step_env_Pg": [
+        0.0897031357094261,
+        0.8970313570942612
+      ],
+      "mic_loss_ramp_env_Pg": [
+        0.04945680630446486,
+        0.4945680630446487
+      ]
+    },
+    "100": {
+      "phi_step": 0.26655304377571076,
+      "phi_ramp": 0.14015147169125564,
+      "mic_loss_step_Pg": 0.20800499020957577,
+      "mic_loss_ramp_Pg": 0.10936737050178721,
+      "mic_loss_step_env_Pg": [
+        0.05174841686809568,
+        0.5174841686809568
+      ],
+      "mic_loss_ramp_env_Pg": [
+        0.027208906261295112,
+        0.2720890626129512
+      ]
+    },
+    "source_note": "τ ∈ {20, 50, 100} yr is the topsoil SOC turnover range assumed in the parent ensemble (soil_global/scripts/52_v10_aggregate.py:38, log-uniform 20–100 yr). It is an assumption, not a fitted value. Default realisation uses the linear-ramp solution for gradually accumulating 2020–2050 forcing; the step-forcing φ=1−exp(−T/τ) is retained only as an upper bound in Fig. 4f. No carbonate turnover time is applied: dissolution under fertilizer-derived protons occurs on days-to-decades scales, whereas pedogenic re-precipitation after dissolution is millennial and is not used to scale the chemical term."
+  },
+  "block_bootstrap_cropland_partial": {
+    "n_cells": 274258,
+    "none": {
+      "partial_pH_slope": -0.016142145233300022,
+      "se_iid": 0.00015789289635094296,
+      "ci95_iid": [
+        -0.01645161531014787,
+        -0.015832675156452175
+      ],
+      "block2deg": {
+        "n_blocks": 2791,
+        "se": 0.0013259546659318078,
+        "ci95_pct": [
+          -0.018904978546886334,
+          -0.013512152602315045
+        ],
+        "n_eff": 3888.903222734859,
+        "se_inflation": 8.397810772846015
+      },
+      "block5deg": {
+        "n_blocks": 624,
+        "se": 0.002246704584620533,
+        "ci95_pct": [
+          -0.020412130311504764,
+          -0.01200354548383089
+        ],
+        "n_eff": 1354.5422143935941,
+        "se_inflation": 14.229294898909588
+      }
+    },
+    "MAT": {
+      "partial_pH_slope": -0.017706253469791315,
+      "se_iid": 0.00015623182006942304,
+      "ci95_iid": [
+        -0.018012467837127386,
+        -0.017400039102455245
+      ],
+      "block2deg": {
+        "n_blocks": 2791,
+        "se": 0.0012590760912202007,
+        "ci95_pct": [
+          -0.02038807126964621,
+          -0.01544636572054242
+        ],
+        "n_eff": 4222.739929241451,
+        "se_inflation": 8.059024663866289
+      },
+      "block5deg": {
+        "n_blocks": 624,
+        "se": 0.0022100718626513567,
+        "ci95_pct": [
+          -0.021647199321993205,
+          -0.013175762448912744
+        ],
+        "n_eff": 1370.5203808256626,
+        "se_inflation": 14.146105842390437
+      }
+    },
+    "logMAP": {
+      "partial_pH_slope": -0.008540679485382292,
+      "se_iid": 0.0001221317348943706,
+      "ci95_iid": [
+        -0.008780057685775259,
+        -0.008301301284989326
+      ],
+      "block2deg": {
+        "n_blocks": 2791,
+        "se": 0.0010401202035963412,
+        "ci95_pct": [
+          -0.010809734795921995,
+          -0.006634659479869483
+        ],
+        "n_eff": 3781.3710303131734,
+        "se_inflation": 8.516379501985469
+      },
+      "block5deg": {
+        "n_blocks": 624,
+        "se": 0.0016950762551432696,
+        "ci95_pct": [
+          -0.011866950174250861,
+          -0.005311807864526513
+        ],
+        "n_eff": 1423.7635712810193,
+        "se_inflation": 13.879081113596794
+      }
+    },
+    "logSOC": {
+      "partial_pH_slope": -0.0180647800046241,
+      "se_iid": 0.00016415436499714388,
+      "ci95_iid": [
+        -0.0183865225600185,
+        -0.0177430374492297
+      ],
+      "block2deg": {
+        "n_blocks": 2791,
+        "se": 0.0014946640348021563,
+        "ci95_pct": [
+          -0.020702634218116116,
+          -0.01516741572657767
+        ],
+        "n_eff": 3308.087639609058,
+        "se_inflation": 9.105234788171256
+      },
+      "block5deg": {
+        "n_blocks": 624,
+        "se": 0.002712161501757335,
+        "ci95_pct": [
+          -0.023490876227712117,
+          -0.012837104203556231
+        ],
+        "n_eff": 1004.6923178529163,
+        "se_inflation": 16.522018782775127
+      }
+    }
+  },
+  "intercept_artifact": {
+    "126": {
+      "alk_cropw_Mkm2": 7.1683478439447095,
+      "alk_share_of_cropland_cropw": 0.4371269282346716,
+      "alk_mic_gain_Pg": 0.2978478538383911,
+      "alk_chem_net_Pg": 0.5853718280580023,
+      "headline_mic": -0.6647261005964239,
+      "headline_chem_loss": 1.5461470530308188,
+      "net_cropland_mic": -0.3668782467580329,
+      "net_cropland_chem": -0.9239293121516207,
+      "max_intercept_dph": 0.11,
+      "Nin_threshold_Mg_ha": 1.8333333333333335
+    },
+    "245": {
+      "alk_cropw_Mkm2": 7.5426758447793185,
+      "alk_share_of_cropland_cropw": 0.4352280549724001,
+      "alk_mic_gain_Pg": 0.3083374778837936,
+      "alk_chem_net_Pg": 0.5473278831817435,
+      "headline_mic": -0.7263407944481164,
+      "headline_chem_loss": 1.7871839152250573,
+      "net_cropland_mic": -0.4180033165643226,
+      "net_cropland_chem": -1.194821650433655,
+      "max_intercept_dph": 0.11,
+      "Nin_threshold_Mg_ha": 1.8333333333333335
+    },
+    "370": {
+      "alk_cropw_Mkm2": 7.99105670465372,
+      "alk_share_of_cropland_cropw": 0.4374322624192715,
+      "alk_mic_gain_Pg": 0.3312790339105324,
+      "alk_chem_net_Pg": 0.5348225832994912,
+      "headline_mic": -0.8019607592134141,
+      "headline_chem_loss": 2.0521169131731107,
+      "net_cropland_mic": -0.4706817253028816,
+      "net_cropland_chem": -1.462759661457525,
+      "max_intercept_dph": 0.11,
+      "Nin_threshold_Mg_ha": 1.8333333333333335
+    },
+    "585": {
+      "alk_cropw_Mkm2": 7.973512351149968,
+      "alk_share_of_cropland_cropw": 0.4483786363877415,
+      "alk_mic_gain_Pg": 0.32902732747485997,
+      "alk_chem_net_Pg": 0.5083358479836131,
+      "headline_mic": -0.7803512098875155,
+      "headline_chem_loss": 2.121512836304705,
+      "net_cropland_mic": -0.45132388241265564,
+      "net_cropland_chem": -1.5627865939969452,
+      "max_intercept_dph": 0.11,
+      "Nin_threshold_Mg_ha": 1.8333333333333335
+    }
+  },
+  "prior_vs_observed_585": {
+    "headline_mid_prior_Pg": -0.7803512098875155,
+    "tao_site_slope": -0.08166005675790892,
+    "site_ratio": -2.7220018919302977,
+    "site_rescaled_Pg": 2.124117469683914,
+    "cropland_partial_slope": -0.016142145233300008,
+    "partial_ratio": -0.5380715077766669,
+    "partial_rescaled_Pg": 0.4198847520995217,
+    "combined_with_site_slope_Pg": -0.0026046333792089094,
+    "combined_with_partial_slope_Pg": 1.7016280842051834
+  },
+  "grid_regional_diagnostics_585": {
+    "ISO_CHN_dualhit_pH_CUE": {
+      "n": 8000,
+      "slope": -0.025232328237555286,
+      "r": -0.5079717909166969,
+      "ci95": [
+        -0.02623428768432951,
+        -0.02420138612170927
+      ]
+    },
+    "ISO_CHN_dualhit_Nin_ge_med_pH_CUE": {
+      "n": 6000,
+      "slope": -0.02127527631847505,
+      "r": -0.44718091799931536,
+      "ci95": [
+        -0.02243433167292603,
+        -0.020135267588643556
+      ]
+    },
+    "ISO_CHN_dualhit_Nin_ge_med_medianN": 7.730641841888428,
+    "ISO_CHN_dualhit_Nin_lt_med_pH_CUE": {
+      "n": 6000,
+      "slope": -0.030406014319915024,
+      "r": -0.5756290957331296,
+      "ci95": [
+        -0.03145962089437257,
+        -0.029234828059474416
+      ]
+    },
+    "ISO_CHN_dualhit_Nin_lt_med_medianN": 7.730641841888428,
+    "ISO_IND_dualhit_pH_CUE": {
+      "n": 8000,
+      "slope": -0.034332906368096876,
+      "r": -0.6169660954743322,
+      "ci95": [
+        -0.03529130941845391,
+        -0.03332890498437775
+      ]
+    },
+    "ISO_IND_dualhit_Nin_ge_med_pH_CUE": {
+      "n": 4789,
+      "slope": -0.026004029435569197,
+      "r": -0.5607192369073346,
+      "ci95": [
+        -0.02703239954605463,
+        -0.02501236974101943
+      ]
+    },
+    "ISO_IND_dualhit_Nin_ge_med_medianN": 3.7804388999938965,
+    "ISO_IND_dualhit_Nin_lt_med_pH_CUE": {
+      "n": 4773,
+      "slope": -0.04034660345673348,
+      "r": -0.598830329553014,
+      "ci95": [
+        -0.042132196278396414,
+        -0.03852855562002151
+      ]
+    },
+    "ISO_IND_dualhit_Nin_lt_med_medianN": 3.7804388999938965,
+    "ISO_USA_dualhit_pH_CUE": {
+      "n": 8000,
+      "slope": -0.01963338651332745,
+      "r": -0.2982583122968946,
+      "ci95": [
+        -0.020913513191965175,
+        -0.01822274349589671
+      ]
+    },
+    "ISO_USA_dualhit_Nin_ge_med_pH_CUE": {
+      "n": 6000,
+      "slope": -0.03826327311661244,
+      "r": -0.5544785391347395,
+      "ci95": [
+        -0.0397665381023131,
+        -0.03677052279813273
+      ]
+    },
+    "ISO_USA_dualhit_Nin_ge_med_medianN": 3.4307548999786377,
+    "ISO_USA_dualhit_Nin_lt_med_pH_CUE": {
+      "n": 6000,
+      "slope": -0.007764514895459195,
+      "r": -0.12248884330863621,
+      "ci95": [
+        -0.009521234151410507,
+        -0.006124861376308382
+      ]
+    },
+    "ISO_USA_dualhit_Nin_lt_med_medianN": 3.4307548999786377
+  },
+  "regional_diag_585": {
+    "Sahel": {
+      "Nin_cropw": 0.6363684981089757,
+      "frac_acid_cropw": 0.03636185659236879,
+      "dph_mean_cropw": 0.07181789001161361,
+      "chem_loss_Pg": 0.001954717607598661,
+      "mic_loss_Pg": 0.0013913073076365615,
+      "mean_pH": 6.492415112304283,
+      "chem_intensity_MgC_ha_crop": 0.32660407285430837,
+      "mic_intensity_MgC_ha_crop": 0.23246663942639484
+    },
+    "US_Midwest": {
+      "Nin_cropw": 3.4662589499168925,
+      "frac_acid_cropw": 0.9994753370208082,
+      "dph_mean_cropw": -0.09797553696596294,
+      "chem_loss_Pg": 0.10224489364723426,
+      "mic_loss_Pg": 0.05728577960281866,
+      "mean_pH": 6.351736180122628,
+      "chem_intensity_MgC_ha_crop": 1.340647887589241,
+      "mic_intensity_MgC_ha_crop": 0.7511383373178276
+    },
+    "W_Europe": {
+      "Nin_cropw": 5.3440839317557085,
+      "frac_acid_cropw": 0.9997166026326776,
+      "dph_mean_cropw": -0.2106450362259864,
+      "chem_loss_Pg": 0.19989578986898585,
+      "mic_loss_Pg": 0.07835636728606672,
+      "mean_pH": 6.343562607048576,
+      "chem_intensity_MgC_ha_crop": 4.565401806146705,
+      "mic_intensity_MgC_ha_crop": 1.789573962339893
+    },
+    "N_China_Plain": {
+      "Nin_cropw": 7.803704024472103,
+      "frac_acid_cropw": 0.9999306800049595,
+      "dph_mean_cropw": -0.3582222407964682,
+      "chem_loss_Pg": 0.17304872766534263,
+      "mic_loss_Pg": 0.06289015912679023,
+      "mean_pH": 7.727953292032302,
+      "chem_intensity_MgC_ha_crop": 4.664134016026248,
+      "mic_intensity_MgC_ha_crop": 1.6950608907326412
+    },
+    "India": {
+      "Nin_cropw": 3.9688999052184712,
+      "frac_acid_cropw": 0.9781623514469273,
+      "dph_mean_cropw": -0.12813399441956672,
+      "chem_loss_Pg": 0.5696248320459867,
+      "mic_loss_Pg": 0.11157307573158735,
+      "mean_pH": 7.3397893162719345,
+      "chem_intensity_MgC_ha_crop": 2.775797760883685,
+      "mic_intensity_MgC_ha_crop": 0.5436987230318693
+    }
+  },
+  "eq12_check": {
+    "found_in_v21_figs": false,
+    "note": "Δf_j = β_F·ΔpH_j map existed only in early v02 SI (figs/v02, script 02 FigS5 ΔF:B vs ΔMAOC scatter); v21 Figs/SI contain no Δf map or Pg from it (39_v21 has no dfung usage). Recommend dropping eq.12 or stating it is not used."
+  },
+  "inputs": {
+    "dph": "out/v22/dph_N_huang_eq3_v22.npz",
+    "chem": "soil_global/out/v10/ens_maps.npz N_loss_*",
+    "soc": "ens_maps p_soc_0_30",
+    "cue": "Tao 2023 10′",
+    "fold_widths": "Global_Soil_Carbon_v14_package/numbers/out_v10/ensemble_v10.json N.{s}.loss_*"
+  },
+  "dual_hit_threshold_sensitivity_585": {
+    "0.1": {
+      "dual_cropw_Mkm2": 5.97314010162725,
+      "chem_only_cropw_Mkm2": 0.3901007208299984,
+      "mic_only_cropw_Mkm2": 2.8463576294462984,
+      "dual_chem_Pg": 2.0330679524947723,
+      "dual_mic_Pg": 0.5047513142595108,
+      "dual_share_of_combined": 0.8745479548309103,
+      "dual_pH_class_cropw_share": {
+        "<6.5": 0.2374939847095631,
+        "6.5-7.5": 0.41743033790407014,
+        ">7.5": 0.34507567738636674
+      }
+    },
+    "0.5": {
+      "dual_cropw_Mkm2": 2.7728208594654333,
+      "chem_only_cropw_Mkm2": 2.1305002948994183,
+      "mic_only_cropw_Mkm2": 2.3922749230246168,
+      "dual_chem_Pg": 1.4711144598227361,
+      "dual_mic_Pg": 0.3352468846066691,
+      "dual_share_of_combined": 0.6224831059292704,
+      "dual_pH_class_cropw_share": {
+        "<6.5": 0.16010130394266134,
+        "6.5-7.5": 0.475222342458191,
+        ">7.5": 0.3646763535991477
+      }
+    },
+    "1.0": {
+      "dual_cropw_Mkm2": 1.113539211829947,
+      "chem_only_cropw_Mkm2": 2.748480270454645,
+      "mic_only_cropw_Mkm2": 1.404579615049435,
+      "dual_chem_Pg": 0.7146708327034402,
+      "dual_mic_Pg": 0.19678911030548854,
+      "dual_share_of_combined": 0.314094640036451,
+      "dual_pH_class_cropw_share": {
+        "<6.5": 0.08947927944326424,
+        "6.5-7.5": 0.46528357549483307,
+        ">7.5": 0.4452371450619027
+      }
+    }
+  },
+  "dual_hit_threshold_sensitivity_585_note": "v22: dual-hit definition sensitivity. Default dual-hit = headline ∩ (mic loss>0) ∩ (chem loss>0) is nearly\nthe whole headline because the chemical raster is >0 almost everywhere ΔpH<0. Here both losses must exceed\nx Mg C per cropland ha (diagnostic thresholds 0.1 / 0.5 / 1.0, analyst choice, not literature).",
+  "headline_mask_v22": {
+    "126": {
+      "countries_top15": [
+        {
+          "iso": "CHN",
+          "name": "China",
+          "chem_loss_Pg": 0.272316042538701,
+          "mic_loss_Pg": 0.19466553387147362,
+          "total_loss_Pg": 0.4669815764101746,
+          "area_cropw_Mkm2": 1.1109291544739441,
+          "area_gross_Mkm2": 5.280883016385252,
+          "n_cells": 19042,
+          "intensity_cropw_MgC_ha": {
+            "chem": 2.451245801246887,
+            "mic": 1.7522767593911348,
+            "total": 4.203522560638022
+          },
+          "rank": 1
+        },
+        {
+          "iso": "USA",
+          "name": "United States",
+          "chem_loss_Pg": 0.2783587588883136,
+          "mic_loss_Pg": 0.09644191473510816,
+          "total_loss_Pg": 0.37480067362342173,
+          "area_cropw_Mkm2": 1.4644905056019142,
+          "area_gross_Mkm2": 6.460777785859157,
+          "n_cells": 24500,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.9007208160349698,
+            "mic": 0.6585356092525159,
+            "total": 2.5592564252874856
+          },
+          "rank": 2
+        },
+        {
+          "iso": "EGY",
+          "name": "Egypt",
+          "chem_loss_Pg": 0.19277675380625578,
+          "mic_loss_Pg": 0.002668117212118867,
+          "total_loss_Pg": 0.19544487101837466,
+          "area_cropw_Mkm2": 0.03709088287019574,
+          "area_gross_Mkm2": 0.22203564981939786,
+          "n_cells": 738,
+          "intensity_cropw_MgC_ha": {
+            "chem": 51.974161542852066,
+            "mic": 0.719345835324622,
+            "total": 52.69350737817668
+          },
+          "rank": 3
+        },
+        {
+          "iso": "FRA",
+          "name": "France",
+          "chem_loss_Pg": 0.1398505150623267,
+          "mic_loss_Pg": 0.03011750894304004,
+          "total_loss_Pg": 0.16996802400536676,
+          "area_cropw_Mkm2": 0.17933893528896644,
+          "area_gross_Mkm2": 0.5597254238581748,
+          "n_cells": 2351,
+          "intensity_cropw_MgC_ha": {
+            "chem": 7.7981122636301725,
+            "mic": 1.6793625374496677,
+            "total": 9.47747480107984
+          },
+          "rank": 4
+        },
+        {
+          "iso": "IND",
+          "name": "India",
+          "chem_loss_Pg": 0.12058699251245988,
+          "mic_loss_Pg": 0.03499651805140848,
+          "total_loss_Pg": 0.15558351056386838,
+          "area_cropw_Mkm2": 1.6774946465053522,
+          "area_gross_Mkm2": 2.932374528247149,
+          "n_cells": 9259,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.7188517278649637,
+            "mic": 0.2086237242206115,
+            "total": 0.9274754520855752
+          },
+          "rank": 5
+        },
+        {
+          "iso": "PAK",
+          "name": "Pakistan",
+          "chem_loss_Pg": 0.14205754532554074,
+          "mic_loss_Pg": 0.010133442671022595,
+          "total_loss_Pg": 0.15219098799656333,
+          "area_cropw_Mkm2": 0.23109336042241824,
+          "area_gross_Mkm2": 0.7417651257185714,
+          "n_cells": 2496,
+          "intensity_cropw_MgC_ha": {
+            "chem": 6.1471928516627266,
+            "mic": 0.4384999487869127,
+            "total": 6.585692800449639
+          },
+          "rank": 6
+        },
+        {
+          "iso": "ESP",
+          "name": "Spain",
+          "chem_loss_Pg": 0.07191458940752492,
+          "mic_loss_Pg": 0.006560213648114627,
+          "total_loss_Pg": 0.07847480305563954,
+          "area_cropw_Mkm2": 0.12478437023701035,
+          "area_gross_Mkm2": 0.49693883790942506,
+          "n_cells": 1895,
+          "intensity_cropw_MgC_ha": {
+            "chem": 5.763108734766483,
+            "mic": 0.5257239857567437,
+            "total": 6.288832720523228
+          },
+          "rank": 7
+        },
+        {
+          "iso": "ITA",
+          "name": "Italy",
+          "chem_loss_Pg": 0.045933611143940505,
+          "mic_loss_Pg": 0.007562696621717112,
+          "total_loss_Pg": 0.053496307765657614,
+          "area_cropw_Mkm2": 0.07843641933031884,
+          "area_gross_Mkm2": 0.3023345207899208,
+          "n_cells": 1196,
+          "intensity_cropw_MgC_ha": {
+            "chem": 5.8561585977682835,
+            "mic": 0.9641817775832386,
+            "total": 6.820340375351522
+          },
+          "rank": 8
+        },
+        {
+          "iso": "TUR",
+          "name": "Turkey",
+          "chem_loss_Pg": 0.04159942799809529,
+          "mic_loss_Pg": 0.005151176135133408,
+          "total_loss_Pg": 0.04675060413322869,
+          "area_cropw_Mkm2": 0.2479192531281612,
+          "area_gross_Mkm2": 0.7860364093080888,
+          "n_cells": 2942,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.6779426153155832,
+            "mic": 0.2077763654955237,
+            "total": 1.8857189808111066
+          },
+          "rank": 9
+        },
+        {
+          "iso": "IDN",
+          "name": "Indonesia",
+          "chem_loss_Pg": 0.00045260324358483036,
+          "mic_loss_Pg": 0.03463163455525561,
+          "total_loss_Pg": 0.035084237798840436,
+          "area_cropw_Mkm2": 0.39791518477889953,
+          "area_gross_Mkm2": 1.5822875054738543,
+          "n_cells": 4608,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.011374364711322039,
+            "mic": 0.8703270415402363,
+            "total": 0.8817014062515582
+          },
+          "rank": 10
+        },
+        {
+          "iso": "DEU",
+          "name": "Germany",
+          "chem_loss_Pg": 0.015163276712929458,
+          "mic_loss_Pg": 0.019818000660111093,
+          "total_loss_Pg": 0.03498127737304055,
+          "area_cropw_Mkm2": 0.0966970982475118,
+          "area_gross_Mkm2": 0.35776904640196167,
+          "n_cells": 1657,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.5681211729970024,
+            "mic": 2.04949279960643,
+            "total": 3.617613972603432
+          },
+          "rank": 11
+        },
+        {
+          "iso": "ARG",
+          "name": "Argentina",
+          "chem_loss_Pg": 0.024156959440710255,
+          "mic_loss_Pg": 0.008807243806555376,
+          "total_loss_Pg": 0.03296420324726563,
+          "area_cropw_Mkm2": 0.3932927107145147,
+          "area_gross_Mkm2": 1.2060694190140426,
+          "n_cells": 4160,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.6142234214517499,
+            "mic": 0.22393610577106327,
+            "total": 0.8381595272228132
+          },
+          "rank": 12
+        },
+        {
+          "iso": "SAU",
+          "name": "Saudi Arabia",
+          "chem_loss_Pg": 0.02892345034594225,
+          "mic_loss_Pg": 0.001524899040119053,
+          "total_loss_Pg": 0.030448349386061304,
+          "area_cropw_Mkm2": 0.03000203955072156,
+          "area_gross_Mkm2": 0.4493753484681911,
+          "n_cells": 1428,
+          "intensity_cropw_MgC_ha": {
+            "chem": 9.640494706049619,
+            "mic": 0.508265125622894,
+            "total": 10.148759831672514
+          },
+          "rank": 13
+        },
+        {
+          "iso": "GBR",
+          "name": "United Kingdom",
+          "chem_loss_Pg": 0.015498547802053434,
+          "mic_loss_Pg": 0.012874159762697618,
+          "total_loss_Pg": 0.028372707564751052,
+          "area_cropw_Mkm2": 0.04812233004060161,
+          "area_gross_Mkm2": 0.23427830605121705,
+          "n_cells": 1154,
+          "intensity_cropw_MgC_ha": {
+            "chem": 3.220656146320648,
+            "mic": 2.675298505254312,
+            "total": 5.895954651574961
+          },
+          "rank": 14
+        },
+        {
+          "iso": "PER",
+          "name": "Peru",
+          "chem_loss_Pg": 0.008188244116269157,
+          "mic_loss_Pg": 0.011722825479246942,
+          "total_loss_Pg": 0.019911069595516098,
+          "area_cropw_Mkm2": 0.06743967322714794,
+          "area_gross_Mkm2": 0.6617992048396953,
+          "n_cells": 1963,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.214158332097755,
+            "mic": 1.7382684284015628,
+            "total": 2.9524267604993177
+          },
+          "rank": 15
+        }
+      ],
+      "n_countries": 133,
+      "by_iso": {
+        "CHN": {
+          "iso": "CHN",
+          "name": "China",
+          "chem_loss_Pg": 0.272316042538701,
+          "mic_loss_Pg": 0.19466553387147362,
+          "total_loss_Pg": 0.4669815764101746,
+          "area_cropw_Mkm2": 1.1109291544739441,
+          "area_gross_Mkm2": 5.280883016385252,
+          "n_cells": 19042,
+          "intensity_cropw_MgC_ha": {
+            "chem": 2.451245801246887,
+            "mic": 1.7522767593911348,
+            "total": 4.203522560638022
+          },
+          "rank": 1
+        },
+        "IND": {
+          "iso": "IND",
+          "name": "India",
+          "chem_loss_Pg": 0.12058699251245988,
+          "mic_loss_Pg": 0.03499651805140848,
+          "total_loss_Pg": 0.15558351056386838,
+          "area_cropw_Mkm2": 1.6774946465053522,
+          "area_gross_Mkm2": 2.932374528247149,
+          "n_cells": 9259,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.7188517278649637,
+            "mic": 0.2086237242206115,
+            "total": 0.9274754520855752
+          },
+          "rank": 5
+        },
+        "USA": {
+          "iso": "USA",
+          "name": "United States",
+          "chem_loss_Pg": 0.2783587588883136,
+          "mic_loss_Pg": 0.09644191473510816,
+          "total_loss_Pg": 0.37480067362342173,
+          "area_cropw_Mkm2": 1.4644905056019142,
+          "area_gross_Mkm2": 6.460777785859157,
+          "n_cells": 24500,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.9007208160349698,
+            "mic": 0.6585356092525159,
+            "total": 2.5592564252874856
+          },
+          "rank": 2
+        },
+        "PAK": {
+          "iso": "PAK",
+          "name": "Pakistan",
+          "chem_loss_Pg": 0.14205754532554074,
+          "mic_loss_Pg": 0.010133442671022595,
+          "total_loss_Pg": 0.15219098799656333,
+          "area_cropw_Mkm2": 0.23109336042241824,
+          "area_gross_Mkm2": 0.7417651257185714,
+          "n_cells": 2496,
+          "intensity_cropw_MgC_ha": {
+            "chem": 6.1471928516627266,
+            "mic": 0.4384999487869127,
+            "total": 6.585692800449639
+          },
+          "rank": 6
+        },
+        "EGY": {
+          "iso": "EGY",
+          "name": "Egypt",
+          "chem_loss_Pg": 0.19277675380625578,
+          "mic_loss_Pg": 0.002668117212118867,
+          "total_loss_Pg": 0.19544487101837466,
+          "area_cropw_Mkm2": 0.03709088287019574,
+          "area_gross_Mkm2": 0.22203564981939786,
+          "n_cells": 738,
+          "intensity_cropw_MgC_ha": {
+            "chem": 51.974161542852066,
+            "mic": 0.719345835324622,
+            "total": 52.69350737817668
+          },
+          "rank": 3
+        },
+        "SAU": {
+          "iso": "SAU",
+          "name": "Saudi Arabia",
+          "chem_loss_Pg": 0.02892345034594225,
+          "mic_loss_Pg": 0.001524899040119053,
+          "total_loss_Pg": 0.030448349386061304,
+          "area_cropw_Mkm2": 0.03000203955072156,
+          "area_gross_Mkm2": 0.4493753484681911,
+          "n_cells": 1428,
+          "intensity_cropw_MgC_ha": {
+            "chem": 9.640494706049619,
+            "mic": 0.508265125622894,
+            "total": 10.148759831672514
+          },
+          "rank": 13
+        }
+      },
+      "top3_share": 0.4769295575913306,
+      "pH_class": {
+        "pH<6.5": {
+          "chem_loss_Pg": 0.08126462966846813,
+          "mic_loss_Pg": 0.38943058937385344,
+          "cropw_Mkm2": 4.486677615172024,
+          "chem_share_of_chem": 0.052559444141597,
+          "mic_share_of_mic": 0.5858512085269975
+        },
+        "6.5–7.5": {
+          "chem_loss_Pg": 0.6201994589724019,
+          "mic_loss_Pg": 0.16546972659092768,
+          "cropw_Mkm2": 2.7267511463676013,
+          "chem_share_of_chem": 0.4011257905621993,
+          "mic_share_of_mic": 0.24892918518237866
+        },
+        "pH>7.5": {
+          "chem_loss_Pg": 0.8446829643899489,
+          "mic_loss_Pg": 0.10982578463164283,
+          "cropw_Mkm2": 2.0170022867105244,
+          "chem_share_of_chem": 0.5463147652962038,
+          "mic_share_of_mic": 0.16521960629062393
+        }
+      },
+      "unclassified_pH_cropw_Mkm2": 0.0
+    },
+    "245": {
+      "countries_top15": [
+        {
+          "iso": "CHN",
+          "name": "China",
+          "chem_loss_Pg": 0.3024398584510291,
+          "mic_loss_Pg": 0.2159150532730644,
+          "total_loss_Pg": 0.5183549117240935,
+          "area_cropw_Mkm2": 1.1459322767887468,
+          "area_gross_Mkm2": 5.251999719835024,
+          "n_cells": 18899,
+          "intensity_cropw_MgC_ha": {
+            "chem": 2.639247227581007,
+            "mic": 1.8841868550742327,
+            "total": 4.52343408265524
+          },
+          "rank": 1
+        },
+        {
+          "iso": "USA",
+          "name": "United States",
+          "chem_loss_Pg": 0.2759298365973618,
+          "mic_loss_Pg": 0.09538898017701876,
+          "total_loss_Pg": 0.37131881677438056,
+          "area_cropw_Mkm2": 1.4960603350203598,
+          "area_gross_Mkm2": 6.487093256905944,
+          "n_cells": 24605,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.844376394041666,
+            "mic": 0.6376011578150731,
+            "total": 2.481977551856739
+          },
+          "rank": 2
+        },
+        {
+          "iso": "IND",
+          "name": "India",
+          "chem_loss_Pg": 0.2044257705832781,
+          "mic_loss_Pg": 0.05887856628006532,
+          "total_loss_Pg": 0.2633043368633434,
+          "area_cropw_Mkm2": 1.763427974510865,
+          "area_gross_Mkm2": 3.008402049202483,
+          "n_cells": 9506,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.159252169853896,
+            "mic": 0.33388699244377645,
+            "total": 1.4931391622976724
+          },
+          "rank": 3
+        },
+        {
+          "iso": "PAK",
+          "name": "Pakistan",
+          "chem_loss_Pg": 0.2107679643678223,
+          "mic_loss_Pg": 0.01470573961553178,
+          "total_loss_Pg": 0.2254737039833541,
+          "area_cropw_Mkm2": 0.23712860168314048,
+          "area_gross_Mkm2": 0.7434708619799653,
+          "n_cells": 2501,
+          "intensity_cropw_MgC_ha": {
+            "chem": 8.888340034554659,
+            "mic": 0.6201588298986431,
+            "total": 9.508498864453303
+          },
+          "rank": 4
+        },
+        {
+          "iso": "EGY",
+          "name": "Egypt",
+          "chem_loss_Pg": 0.17531333558362056,
+          "mic_loss_Pg": 0.0023495822867900125,
+          "total_loss_Pg": 0.17766291787041058,
+          "area_cropw_Mkm2": 0.043751264871777974,
+          "area_gross_Mkm2": 0.22203564981939786,
+          "n_cells": 738,
+          "intensity_cropw_MgC_ha": {
+            "chem": 40.070461070648385,
+            "mic": 0.537031853519194,
+            "total": 40.60749292416758
+          },
+          "rank": 5
+        },
+        {
+          "iso": "FRA",
+          "name": "France",
+          "chem_loss_Pg": 0.1360413117402078,
+          "mic_loss_Pg": 0.028786466362163397,
+          "total_loss_Pg": 0.1648277781023712,
+          "area_cropw_Mkm2": 0.18334438266069855,
+          "area_gross_Mkm2": 0.5769714983066075,
+          "n_cells": 2403,
+          "intensity_cropw_MgC_ha": {
+            "chem": 7.41998799014034,
+            "mic": 1.5700762654635736,
+            "total": 8.990064255603913
+          },
+          "rank": 6
+        },
+        {
+          "iso": "TUR",
+          "name": "Turkey",
+          "chem_loss_Pg": 0.08795654313204809,
+          "mic_loss_Pg": 0.010645186903351011,
+          "total_loss_Pg": 0.0986017300353991,
+          "area_cropw_Mkm2": 0.2652899726058927,
+          "area_gross_Mkm2": 0.7896014118991893,
+          "n_cells": 2955,
+          "intensity_cropw_MgC_ha": {
+            "chem": 3.315486909213634,
+            "mic": 0.4012660862672409,
+            "total": 3.7167529954808747
+          },
+          "rank": 7
+        },
+        {
+          "iso": "ESP",
+          "name": "Spain",
+          "chem_loss_Pg": 0.07425497855022406,
+          "mic_loss_Pg": 0.006586572392463687,
+          "total_loss_Pg": 0.08084155094268775,
+          "area_cropw_Mkm2": 0.13833902664266548,
+          "area_gross_Mkm2": 0.49693883790942506,
+          "n_cells": 1895,
+          "intensity_cropw_MgC_ha": {
+            "chem": 5.367608862973082,
+            "mic": 0.47611816797562356,
+            "total": 5.843727030948705
+          },
+          "rank": 8
+        },
+        {
+          "iso": "SAU",
+          "name": "Saudi Arabia",
+          "chem_loss_Pg": 0.04806197592897086,
+          "mic_loss_Pg": 0.0022799285416715363,
+          "total_loss_Pg": 0.05034190447064239,
+          "area_cropw_Mkm2": 0.029992847367217853,
+          "area_gross_Mkm2": 0.4493753484681911,
+          "n_cells": 1428,
+          "intensity_cropw_MgC_ha": {
+            "chem": 16.024479216835726,
+            "mic": 0.7601574181194598,
+            "total": 16.784636634955184
+          },
+          "rank": 9
+        },
+        {
+          "iso": "ITA",
+          "name": "Italy",
+          "chem_loss_Pg": 0.04292579893381199,
+          "mic_loss_Pg": 0.007074854842656034,
+          "total_loss_Pg": 0.05000065377646802,
+          "area_cropw_Mkm2": 0.0820582584028639,
+          "area_gross_Mkm2": 0.3094559968176578,
+          "n_cells": 1226,
+          "intensity_cropw_MgC_ha": {
+            "chem": 5.231136971378111,
+            "mic": 0.8621746281674819,
+            "total": 6.093311599545592
+          },
+          "rank": 10
+        },
+        {
+          "iso": "DEU",
+          "name": "Germany",
+          "chem_loss_Pg": 0.016586900885490474,
+          "mic_loss_Pg": 0.021624047658198312,
+          "total_loss_Pg": 0.03821094854368878,
+          "area_cropw_Mkm2": 0.1071081299713707,
+          "area_gross_Mkm2": 0.35776904640196167,
+          "n_cells": 1657,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.548612686070053,
+            "mic": 2.0188988141216058,
+            "total": 3.5675115001916584
+          },
+          "rank": 11
+        },
+        {
+          "iso": "IDN",
+          "name": "Indonesia",
+          "chem_loss_Pg": 0.0005256835158572699,
+          "mic_loss_Pg": 0.036745285147834476,
+          "total_loss_Pg": 0.03727096866369175,
+          "area_cropw_Mkm2": 0.44235484750456944,
+          "area_gross_Mkm2": 1.6479441072735244,
+          "n_cells": 4799,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.011883751671825857,
+            "mic": 0.8306744089077696,
+            "total": 0.8425581605795955
+          },
+          "rank": 12
+        },
+        {
+          "iso": "GBR",
+          "name": "United Kingdom",
+          "chem_loss_Pg": 0.016164122062236018,
+          "mic_loss_Pg": 0.01324629505084538,
+          "total_loss_Pg": 0.0294104171130814,
+          "area_cropw_Mkm2": 0.05240538332728198,
+          "area_gross_Mkm2": 0.2367206347275783,
+          "n_cells": 1166,
+          "intensity_cropw_MgC_ha": {
+            "chem": 3.0844392381003836,
+            "mic": 2.5276592231221073,
+            "total": 5.612098461222491
+          },
+          "rank": 13
+        },
+        {
+          "iso": "CAN",
+          "name": "Canada",
+          "chem_loss_Pg": 0.01913112143318833,
+          "mic_loss_Pg": 0.0100015288770963,
+          "total_loss_Pg": 0.029132650310284627,
+          "area_cropw_Mkm2": 0.4785822749642459,
+          "area_gross_Mkm2": 1.966486735678638,
+          "n_cells": 9239,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.3997457163372293,
+            "mic": 0.20898243416648676,
+            "total": 0.608728150503716
+          },
+          "rank": 14
+        },
+        {
+          "iso": "MEX",
+          "name": "Mexico",
+          "chem_loss_Pg": 0.016328179235814196,
+          "mic_loss_Pg": 0.002325554646120484,
+          "total_loss_Pg": 0.01865373388193468,
+          "area_cropw_Mkm2": 0.17837993153707796,
+          "area_gross_Mkm2": 1.1972421778925824,
+          "n_cells": 3767,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.9153596536962584,
+            "mic": 0.13037086773615536,
+            "total": 1.0457305214324137
+          },
+          "rank": 15
+        }
+      ],
+      "n_countries": 132,
+      "by_iso": {
+        "CHN": {
+          "iso": "CHN",
+          "name": "China",
+          "chem_loss_Pg": 0.3024398584510291,
+          "mic_loss_Pg": 0.2159150532730644,
+          "total_loss_Pg": 0.5183549117240935,
+          "area_cropw_Mkm2": 1.1459322767887468,
+          "area_gross_Mkm2": 5.251999719835024,
+          "n_cells": 18899,
+          "intensity_cropw_MgC_ha": {
+            "chem": 2.639247227581007,
+            "mic": 1.8841868550742327,
+            "total": 4.52343408265524
+          },
+          "rank": 1
+        },
+        "IND": {
+          "iso": "IND",
+          "name": "India",
+          "chem_loss_Pg": 0.2044257705832781,
+          "mic_loss_Pg": 0.05887856628006532,
+          "total_loss_Pg": 0.2633043368633434,
+          "area_cropw_Mkm2": 1.763427974510865,
+          "area_gross_Mkm2": 3.008402049202483,
+          "n_cells": 9506,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.159252169853896,
+            "mic": 0.33388699244377645,
+            "total": 1.4931391622976724
+          },
+          "rank": 3
+        },
+        "USA": {
+          "iso": "USA",
+          "name": "United States",
+          "chem_loss_Pg": 0.2759298365973618,
+          "mic_loss_Pg": 0.09538898017701876,
+          "total_loss_Pg": 0.37131881677438056,
+          "area_cropw_Mkm2": 1.4960603350203598,
+          "area_gross_Mkm2": 6.487093256905944,
+          "n_cells": 24605,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.844376394041666,
+            "mic": 0.6376011578150731,
+            "total": 2.481977551856739
+          },
+          "rank": 2
+        },
+        "PAK": {
+          "iso": "PAK",
+          "name": "Pakistan",
+          "chem_loss_Pg": 0.2107679643678223,
+          "mic_loss_Pg": 0.01470573961553178,
+          "total_loss_Pg": 0.2254737039833541,
+          "area_cropw_Mkm2": 0.23712860168314048,
+          "area_gross_Mkm2": 0.7434708619799653,
+          "n_cells": 2501,
+          "intensity_cropw_MgC_ha": {
+            "chem": 8.888340034554659,
+            "mic": 0.6201588298986431,
+            "total": 9.508498864453303
+          },
+          "rank": 4
+        },
+        "EGY": {
+          "iso": "EGY",
+          "name": "Egypt",
+          "chem_loss_Pg": 0.17531333558362056,
+          "mic_loss_Pg": 0.0023495822867900125,
+          "total_loss_Pg": 0.17766291787041058,
+          "area_cropw_Mkm2": 0.043751264871777974,
+          "area_gross_Mkm2": 0.22203564981939786,
+          "n_cells": 738,
+          "intensity_cropw_MgC_ha": {
+            "chem": 40.070461070648385,
+            "mic": 0.537031853519194,
+            "total": 40.60749292416758
+          },
+          "rank": 5
+        },
+        "SAU": {
+          "iso": "SAU",
+          "name": "Saudi Arabia",
+          "chem_loss_Pg": 0.04806197592897086,
+          "mic_loss_Pg": 0.0022799285416715363,
+          "total_loss_Pg": 0.05034190447064239,
+          "area_cropw_Mkm2": 0.029992847367217853,
+          "area_gross_Mkm2": 0.4493753484681911,
+          "n_cells": 1428,
+          "intensity_cropw_MgC_ha": {
+            "chem": 16.024479216835726,
+            "mic": 0.7601574181194598,
+            "total": 16.784636634955184
+          },
+          "rank": 9
+        }
+      },
+      "top3_share": 0.46591669317522405,
+      "pH_class": {
+        "pH<6.5": {
+          "chem_loss_Pg": 0.08657683581789445,
+          "mic_loss_Pg": 0.4114094186123819,
+          "cropw_Mkm2": 4.78215464315434,
+          "chem_share_of_chem": 0.048443159699650705,
+          "mic_share_of_mic": 0.5664137575048037
+        },
+        "6.5–7.5": {
+          "chem_loss_Pg": 0.689895055465434,
+          "mic_loss_Pg": 0.18167660975982397,
+          "cropw_Mkm2": 2.809051892079932,
+          "chem_share_of_chem": 0.3860235365751692,
+          "mic_share_of_mic": 0.25012585159541306
+        },
+        "pH>7.5": {
+          "chem_loss_Pg": 1.0107120239417289,
+          "mic_loss_Pg": 0.13325476607591039,
+          "cropw_Mkm2": 2.196516611057049,
+          "chem_share_of_chem": 0.5655333037251801,
+          "mic_share_of_mic": 0.18346039089978303
+        }
+      },
+      "unclassified_pH_cropw_Mkm2": 0.0
+    },
+    "370": {
+      "countries_top15": [
+        {
+          "iso": "CHN",
+          "name": "China",
+          "chem_loss_Pg": 0.335048539668452,
+          "mic_loss_Pg": 0.23851621957943006,
+          "total_loss_Pg": 0.5735647592478821,
+          "area_cropw_Mkm2": 1.182329538088263,
+          "area_gross_Mkm2": 5.271819423117941,
+          "n_cells": 18958,
+          "intensity_cropw_MgC_ha": {
+            "chem": 2.833799959106156,
+            "mic": 2.017341290187951,
+            "total": 4.851141249294107
+          },
+          "rank": 1
+        },
+        {
+          "iso": "IND",
+          "name": "India",
+          "chem_loss_Pg": 0.29155175279580886,
+          "mic_loss_Pg": 0.084469715301998,
+          "total_loss_Pg": 0.37602146809780684,
+          "area_cropw_Mkm2": 1.8201849381042685,
+          "area_gross_Mkm2": 3.047826911615371,
+          "n_cells": 9635,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.601769944868687,
+            "mic": 0.4640721584586543,
+            "total": 2.0658421033273413
+          },
+          "rank": 2
+        },
+        {
+          "iso": "USA",
+          "name": "United States",
+          "chem_loss_Pg": 0.2728106475860032,
+          "mic_loss_Pg": 0.09424690953473286,
+          "total_loss_Pg": 0.36705755712073607,
+          "area_cropw_Mkm2": 1.5271849093515444,
+          "area_gross_Mkm2": 6.481178557535982,
+          "n_cells": 24588,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.786362908089767,
+            "mic": 0.617128344823358,
+            "total": 2.403491252913125
+          },
+          "rank": 3
+        },
+        {
+          "iso": "PAK",
+          "name": "Pakistan",
+          "chem_loss_Pg": 0.28423321825152686,
+          "mic_loss_Pg": 0.01962271141485704,
+          "total_loss_Pg": 0.3038559296663839,
+          "area_cropw_Mkm2": 0.2431165002789678,
+          "area_gross_Mkm2": 0.7420900054651033,
+          "n_cells": 2496,
+          "intensity_cropw_MgC_ha": {
+            "chem": 11.691235186644224,
+            "mic": 0.807132028979549,
+            "total": 12.498367215623773
+          },
+          "rank": 4
+        },
+        {
+          "iso": "FRA",
+          "name": "France",
+          "chem_loss_Pg": 0.13151427259914975,
+          "mic_loss_Pg": 0.027353837829611403,
+          "total_loss_Pg": 0.15886811042876114,
+          "area_cropw_Mkm2": 0.18697327819058693,
+          "area_gross_Mkm2": 0.5707905966965574,
+          "n_cells": 2385,
+          "intensity_cropw_MgC_ha": {
+            "chem": 7.0338539213659015,
+            "mic": 1.4629811326155866,
+            "total": 8.496835053981487
+          },
+          "rank": 5
+        },
+        {
+          "iso": "TUR",
+          "name": "Turkey",
+          "chem_loss_Pg": 0.1373174720436714,
+          "mic_loss_Pg": 0.01680357216760945,
+          "total_loss_Pg": 0.15412104421128084,
+          "area_cropw_Mkm2": 0.28164743080910465,
+          "area_gross_Mkm2": 0.7906801348710413,
+          "n_cells": 2959,
+          "intensity_cropw_MgC_ha": {
+            "chem": 4.875509485358757,
+            "mic": 0.5966172714353144,
+            "total": 5.472126756794071
+          },
+          "rank": 6
+        },
+        {
+          "iso": "EGY",
+          "name": "Egypt",
+          "chem_loss_Pg": 0.13024735233861837,
+          "mic_loss_Pg": 0.0018149979354293389,
+          "total_loss_Pg": 0.1320623502740477,
+          "area_cropw_Mkm2": 0.05032107249016988,
+          "area_gross_Mkm2": 0.22084572998189456,
+          "n_cells": 734,
+          "intensity_cropw_MgC_ha": {
+            "chem": 25.88326239749002,
+            "mic": 0.36068347624822483,
+            "total": 26.243945873738248
+          },
+          "rank": 7
+        },
+        {
+          "iso": "ESP",
+          "name": "Spain",
+          "chem_loss_Pg": 0.07450584116397337,
+          "mic_loss_Pg": 0.006504342783253162,
+          "total_loss_Pg": 0.08101018394722653,
+          "area_cropw_Mkm2": 0.15188892848843852,
+          "area_gross_Mkm2": 0.4964401420016335,
+          "n_cells": 1893,
+          "intensity_cropw_MgC_ha": {
+            "chem": 4.905284532943729,
+            "mic": 0.4282302105876176,
+            "total": 5.333514743531348
+          },
+          "rank": 8
+        },
+        {
+          "iso": "SAU",
+          "name": "Saudi Arabia",
+          "chem_loss_Pg": 0.0710018967366143,
+          "mic_loss_Pg": 0.003034655160082357,
+          "total_loss_Pg": 0.07403655189669667,
+          "area_cropw_Mkm2": 0.029983655359456195,
+          "area_gross_Mkm2": 0.4493753484681911,
+          "n_cells": 1428,
+          "intensity_cropw_MgC_ha": {
+            "chem": 23.68020039098463,
+            "mic": 1.012103135425512,
+            "total": 24.692303526410146
+          },
+          "rank": 9
+        },
+        {
+          "iso": "CAN",
+          "name": "Canada",
+          "chem_loss_Pg": 0.032373207727734915,
+          "mic_loss_Pg": 0.016560552674917243,
+          "total_loss_Pg": 0.048933760402652154,
+          "area_cropw_Mkm2": 0.5150882313144611,
+          "area_gross_Mkm2": 2.0849285954889467,
+          "n_cells": 9749,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.6284982991189927,
+            "mic": 0.3215090477345236,
+            "total": 0.9500073468535164
+          },
+          "rank": 10
+        },
+        {
+          "iso": "ITA",
+          "name": "Italy",
+          "chem_loss_Pg": 0.039553441782707435,
+          "mic_loss_Pg": 0.006513954648418522,
+          "total_loss_Pg": 0.04606739643112596,
+          "area_cropw_Mkm2": 0.08558455955896614,
+          "area_gross_Mkm2": 0.3086431605938543,
+          "n_cells": 1223,
+          "intensity_cropw_MgC_ha": {
+            "chem": 4.621562813027724,
+            "mic": 0.7611132991729109,
+            "total": 5.382676112200635
+          },
+          "rank": 11
+        },
+        {
+          "iso": "DEU",
+          "name": "Germany",
+          "chem_loss_Pg": 0.017969581585069935,
+          "mic_loss_Pg": 0.02337381345153306,
+          "total_loss_Pg": 0.041343395036602996,
+          "area_cropw_Mkm2": 0.11751916158495959,
+          "area_gross_Mkm2": 0.35776904640196167,
+          "n_cells": 1657,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.5290767346122496,
+            "mic": 1.9889363688691006,
+            "total": 3.51801310348135
+          },
+          "rank": 12
+        },
+        {
+          "iso": "IDN",
+          "name": "Indonesia",
+          "chem_loss_Pg": 0.0006021426150082336,
+          "mic_loss_Pg": 0.038554255032130544,
+          "total_loss_Pg": 0.039156397647138776,
+          "area_cropw_Mkm2": 0.4870884328260681,
+          "area_gross_Mkm2": 1.7043293668533195,
+          "n_cells": 4963,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.012362079951573181,
+            "mic": 0.7915247506174651,
+            "total": 0.8038868305690382
+          },
+          "rank": 13
+        },
+        {
+          "iso": "IRN",
+          "name": "Iran",
+          "chem_loss_Pg": 0.029525290284164642,
+          "mic_loss_Pg": 0.002025221374494106,
+          "total_loss_Pg": 0.03155051165865875,
+          "area_cropw_Mkm2": 0.19889051055314572,
+          "area_gross_Mkm2": 1.1080247934087726,
+          "n_cells": 3856,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.4844996979519123,
+            "mic": 0.10182594276929793,
+            "total": 1.58632564072121
+          },
+          "rank": 14
+        },
+        {
+          "iso": "GBR",
+          "name": "United Kingdom",
+          "chem_loss_Pg": 0.016715782482342668,
+          "mic_loss_Pg": 0.013531521403114049,
+          "total_loss_Pg": 0.030247303885456718,
+          "area_cropw_Mkm2": 0.05669276661739595,
+          "area_gross_Mkm2": 0.2387274951817264,
+          "n_cells": 1177,
+          "intensity_cropw_MgC_ha": {
+            "chem": 2.948485932103637,
+            "mic": 2.386816204337778,
+            "total": 5.335302136441415
+          },
+          "rank": 15
+        }
+      ],
+      "n_countries": 133,
+      "by_iso": {
+        "CHN": {
+          "iso": "CHN",
+          "name": "China",
+          "chem_loss_Pg": 0.335048539668452,
+          "mic_loss_Pg": 0.23851621957943006,
+          "total_loss_Pg": 0.5735647592478821,
+          "area_cropw_Mkm2": 1.182329538088263,
+          "area_gross_Mkm2": 5.271819423117941,
+          "n_cells": 18958,
+          "intensity_cropw_MgC_ha": {
+            "chem": 2.833799959106156,
+            "mic": 2.017341290187951,
+            "total": 4.851141249294107
+          },
+          "rank": 1
+        },
+        "IND": {
+          "iso": "IND",
+          "name": "India",
+          "chem_loss_Pg": 0.29155175279580886,
+          "mic_loss_Pg": 0.084469715301998,
+          "total_loss_Pg": 0.37602146809780684,
+          "area_cropw_Mkm2": 1.8201849381042685,
+          "area_gross_Mkm2": 3.047826911615371,
+          "n_cells": 9635,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.601769944868687,
+            "mic": 0.4640721584586543,
+            "total": 2.0658421033273413
+          },
+          "rank": 2
+        },
+        "USA": {
+          "iso": "USA",
+          "name": "United States",
+          "chem_loss_Pg": 0.2728106475860032,
+          "mic_loss_Pg": 0.09424690953473286,
+          "total_loss_Pg": 0.36705755712073607,
+          "area_cropw_Mkm2": 1.5271849093515444,
+          "area_gross_Mkm2": 6.481178557535982,
+          "n_cells": 24588,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.786362908089767,
+            "mic": 0.617128344823358,
+            "total": 2.403491252913125
+          },
+          "rank": 3
+        },
+        "PAK": {
+          "iso": "PAK",
+          "name": "Pakistan",
+          "chem_loss_Pg": 0.28423321825152686,
+          "mic_loss_Pg": 0.01962271141485704,
+          "total_loss_Pg": 0.3038559296663839,
+          "area_cropw_Mkm2": 0.2431165002789678,
+          "area_gross_Mkm2": 0.7420900054651033,
+          "n_cells": 2496,
+          "intensity_cropw_MgC_ha": {
+            "chem": 11.691235186644224,
+            "mic": 0.807132028979549,
+            "total": 12.498367215623773
+          },
+          "rank": 4
+        },
+        "EGY": {
+          "iso": "EGY",
+          "name": "Egypt",
+          "chem_loss_Pg": 0.13024735233861837,
+          "mic_loss_Pg": 0.0018149979354293389,
+          "total_loss_Pg": 0.1320623502740477,
+          "area_cropw_Mkm2": 0.05032107249016988,
+          "area_gross_Mkm2": 0.22084572998189456,
+          "n_cells": 734,
+          "intensity_cropw_MgC_ha": {
+            "chem": 25.88326239749002,
+            "mic": 0.36068347624822483,
+            "total": 26.243945873738248
+          },
+          "rank": 7
+        },
+        "SAU": {
+          "iso": "SAU",
+          "name": "Saudi Arabia",
+          "chem_loss_Pg": 0.0710018967366143,
+          "mic_loss_Pg": 0.003034655160082357,
+          "total_loss_Pg": 0.07403655189669667,
+          "area_cropw_Mkm2": 0.029983655359456195,
+          "area_gross_Mkm2": 0.4493753484681911,
+          "n_cells": 1428,
+          "intensity_cropw_MgC_ha": {
+            "chem": 23.68020039098463,
+            "mic": 1.012103135425512,
+            "total": 24.692303526410146
+          },
+          "rank": 9
+        }
+      },
+      "top3_share": 0.46815192091056274,
+      "pH_class": {
+        "pH<6.5": {
+          "chem_loss_Pg": 0.09130470809220723,
+          "mic_loss_Pg": 0.4399523087727105,
+          "cropw_Mkm2": 5.0173591151162675,
+          "chem_share_of_chem": 0.04449293678449646,
+          "mic_share_of_mic": 0.548595805615512
+        },
+        "6.5–7.5": {
+          "chem_loss_Pg": 0.7667366808980203,
+          "mic_loss_Pg": 0.20193361098932566,
+          "cropw_Mkm2": 2.821770109980287,
+          "chem_share_of_chem": 0.3736320654910662,
+          "mic_share_of_mic": 0.25179986510485614
+        },
+        "pH>7.5": {
+          "chem_loss_Pg": 1.1940755241828833,
+          "mic_loss_Pg": 0.16007483945137785,
+          "cropw_Mkm2": 2.43791496536483,
+          "chem_share_of_chem": 0.5818749977244374,
+          "mic_share_of_mic": 0.19960432927963184
+        }
+      },
+      "unclassified_pH_cropw_Mkm2": 0.0
+    },
+    "585": {
+      "countries_top15": [
+        {
+          "iso": "CHN",
+          "name": "China",
+          "chem_loss_Pg": 0.32933609465901614,
+          "mic_loss_Pg": 0.23282548387450508,
+          "total_loss_Pg": 0.5621615785335212,
+          "area_cropw_Mkm2": 1.1414331006189804,
+          "area_gross_Mkm2": 5.224938036063013,
+          "n_cells": 18796,
+          "intensity_cropw_MgC_ha": {
+            "chem": 2.8852860012594923,
+            "mic": 2.0397646059874,
+            "total": 4.925050607246892
+          },
+          "rank": 1
+        },
+        {
+          "iso": "IND",
+          "name": "India",
+          "chem_loss_Pg": 0.3105639048380675,
+          "mic_loss_Pg": 0.0897754252997087,
+          "total_loss_Pg": 0.40033933013777623,
+          "area_cropw_Mkm2": 1.7814564428877013,
+          "area_gross_Mkm2": 3.0375902667008865,
+          "n_cells": 9601,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.7433146124788226,
+            "mic": 0.5039439816680823,
+            "total": 2.2472585941469054
+          },
+          "rank": 2
+        },
+        {
+          "iso": "USA",
+          "name": "United States",
+          "chem_loss_Pg": 0.29404515566399825,
+          "mic_loss_Pg": 0.10337743614737405,
+          "total_loss_Pg": 0.3974225918113723,
+          "area_cropw_Mkm2": 1.50119750954504,
+          "area_gross_Mkm2": 6.538167947256544,
+          "n_cells": 24805,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.95873730001799,
+            "mic": 0.6886331444734684,
+            "total": 2.6473704444914583
+          },
+          "rank": 3
+        },
+        {
+          "iso": "PAK",
+          "name": "Pakistan",
+          "chem_loss_Pg": 0.2848048999159717,
+          "mic_loss_Pg": 0.01926316406201338,
+          "total_loss_Pg": 0.3040680639779851,
+          "area_cropw_Mkm2": 0.23983915319126287,
+          "area_gross_Mkm2": 0.7392996181252172,
+          "n_cells": 2487,
+          "intensity_cropw_MgC_ha": {
+            "chem": 11.874829281474753,
+            "mic": 0.8031701165427196,
+            "total": 12.677999398017473
+          },
+          "rank": 4
+        },
+        {
+          "iso": "EGY",
+          "name": "Egypt",
+          "chem_loss_Pg": 0.22050258525320296,
+          "mic_loss_Pg": 0.002796379889164054,
+          "total_loss_Pg": 0.22329896514236702,
+          "area_cropw_Mkm2": 0.05059235042719602,
+          "area_gross_Mkm2": 0.22203564981939786,
+          "n_cells": 738,
+          "intensity_cropw_MgC_ha": {
+            "chem": 43.584174957538906,
+            "mic": 0.5527278067833856,
+            "total": 44.136902764322286
+          },
+          "rank": 5
+        },
+        {
+          "iso": "FRA",
+          "name": "France",
+          "chem_loss_Pg": 0.1360093054984743,
+          "mic_loss_Pg": 0.02821881795816724,
+          "total_loss_Pg": 0.16422812345664153,
+          "area_cropw_Mkm2": 0.18525383113576696,
+          "area_gross_Mkm2": 0.565572167841879,
+          "n_cells": 2368,
+          "intensity_cropw_MgC_ha": {
+            "chem": 7.34178098583004,
+            "mic": 1.5232515184793407,
+            "total": 8.865032504309381
+          },
+          "rank": 6
+        },
+        {
+          "iso": "TUR",
+          "name": "Turkey",
+          "chem_loss_Pg": 0.07878309935409002,
+          "mic_loss_Pg": 0.009353724573455126,
+          "total_loss_Pg": 0.08813682392754514,
+          "area_cropw_Mkm2": 0.247913086437718,
+          "area_gross_Mkm2": 0.7901241387916118,
+          "n_cells": 2957,
+          "intensity_cropw_MgC_ha": {
+            "chem": 3.1778515804119243,
+            "mic": 0.37729854070470853,
+            "total": 3.5551501211166325
+          },
+          "rank": 7
+        },
+        {
+          "iso": "ESP",
+          "name": "Spain",
+          "chem_loss_Pg": 0.07874002859573544,
+          "mic_loss_Pg": 0.006966885502305535,
+          "total_loss_Pg": 0.08570691409804097,
+          "area_cropw_Mkm2": 0.14569277951243692,
+          "area_gross_Mkm2": 0.4964401420016335,
+          "n_cells": 1893,
+          "intensity_cropw_MgC_ha": {
+            "chem": 5.4045251150565,
+            "mic": 0.47819017013885806,
+            "total": 5.882715285195358
+          },
+          "rank": 8
+        },
+        {
+          "iso": "SAU",
+          "name": "Saudi Arabia",
+          "chem_loss_Pg": 0.06418893332702748,
+          "mic_loss_Pg": 0.002823656963186278,
+          "total_loss_Pg": 0.06701259029021375,
+          "area_cropw_Mkm2": 0.029983148923071693,
+          "area_gross_Mkm2": 0.4493753484681911,
+          "n_cells": 1428,
+          "intensity_cropw_MgC_ha": {
+            "chem": 21.40833622636441,
+            "mic": 0.9417479699783987,
+            "total": 22.350084196342806
+          },
+          "rank": 9
+        },
+        {
+          "iso": "CAN",
+          "name": "Canada",
+          "chem_loss_Pg": 0.03416187416631362,
+          "mic_loss_Pg": 0.01741536606118261,
+          "total_loss_Pg": 0.05157724022749623,
+          "area_cropw_Mkm2": 0.5119190482232228,
+          "area_gross_Mkm2": 2.112323521437686,
+          "n_cells": 9854,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.6673296155883088,
+            "mic": 0.3401976566730258,
+            "total": 1.0075272722613346
+          },
+          "rank": 10
+        },
+        {
+          "iso": "ITA",
+          "name": "Italy",
+          "chem_loss_Pg": 0.04001983564705321,
+          "mic_loss_Pg": 0.006485584170411038,
+          "total_loss_Pg": 0.04650541981746425,
+          "area_cropw_Mkm2": 0.0808043775100891,
+          "area_gross_Mkm2": 0.306244071380831,
+          "n_cells": 1214,
+          "intensity_cropw_MgC_ha": {
+            "chem": 4.952681634365217,
+            "mic": 0.8026278241672313,
+            "total": 5.755309458532448
+          },
+          "rank": 11
+        },
+        {
+          "iso": "DEU",
+          "name": "Germany",
+          "chem_loss_Pg": 0.01731009760977959,
+          "mic_loss_Pg": 0.022442736429525684,
+          "total_loss_Pg": 0.039752834039305275,
+          "area_cropw_Mkm2": 0.11456088557770962,
+          "area_gross_Mkm2": 0.35776904640196167,
+          "n_cells": 1657,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.5109954433826112,
+            "mic": 1.9590226032516302,
+            "total": 3.470018046634241
+          },
+          "rank": 12
+        },
+        {
+          "iso": "IDN",
+          "name": "Indonesia",
+          "chem_loss_Pg": 0.0005685213732107865,
+          "mic_loss_Pg": 0.03631736268293789,
+          "total_loss_Pg": 0.03688588405614868,
+          "area_cropw_Mkm2": 0.48784463693310565,
+          "area_gross_Mkm2": 1.7321634752297965,
+          "n_cells": 5044,
+          "intensity_cropw_MgC_ha": {
+            "chem": 0.011653738304573048,
+            "mic": 0.744445258458746,
+            "total": 0.756098996763319
+          },
+          "rank": 13
+        },
+        {
+          "iso": "GBR",
+          "name": "United Kingdom",
+          "chem_loss_Pg": 0.016409564759285067,
+          "mic_loss_Pg": 0.013416643105297592,
+          "total_loss_Pg": 0.02982620786458266,
+          "area_cropw_Mkm2": 0.055454120598739796,
+          "area_gross_Mkm2": 0.2409189391271725,
+          "n_cells": 1189,
+          "intensity_cropw_MgC_ha": {
+            "chem": 2.959124512680123,
+            "mic": 2.419413194265403,
+            "total": 5.378537706945526
+          },
+          "rank": 14
+        },
+        {
+          "iso": "IRN",
+          "name": "Iran",
+          "chem_loss_Pg": 0.025817437396903165,
+          "mic_loss_Pg": 0.0017158804025643132,
+          "total_loss_Pg": 0.02753331779946748,
+          "area_cropw_Mkm2": 0.19565039637504417,
+          "area_gross_Mkm2": 1.1056764149241805,
+          "n_cells": 3848,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.3195698999460992,
+            "mic": 0.08770135069264696,
+            "total": 1.4072712506387461
+          },
+          "rank": 15
+        }
+      ],
+      "n_countries": 127,
+      "by_iso": {
+        "CHN": {
+          "iso": "CHN",
+          "name": "China",
+          "chem_loss_Pg": 0.32933609465901614,
+          "mic_loss_Pg": 0.23282548387450508,
+          "total_loss_Pg": 0.5621615785335212,
+          "area_cropw_Mkm2": 1.1414331006189804,
+          "area_gross_Mkm2": 5.224938036063013,
+          "n_cells": 18796,
+          "intensity_cropw_MgC_ha": {
+            "chem": 2.8852860012594923,
+            "mic": 2.0397646059874,
+            "total": 4.925050607246892
+          },
+          "rank": 1
+        },
+        "IND": {
+          "iso": "IND",
+          "name": "India",
+          "chem_loss_Pg": 0.3105639048380675,
+          "mic_loss_Pg": 0.0897754252997087,
+          "total_loss_Pg": 0.40033933013777623,
+          "area_cropw_Mkm2": 1.7814564428877013,
+          "area_gross_Mkm2": 3.0375902667008865,
+          "n_cells": 9601,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.7433146124788226,
+            "mic": 0.5039439816680823,
+            "total": 2.2472585941469054
+          },
+          "rank": 2
+        },
+        "USA": {
+          "iso": "USA",
+          "name": "United States",
+          "chem_loss_Pg": 0.29404515566399825,
+          "mic_loss_Pg": 0.10337743614737405,
+          "total_loss_Pg": 0.3974225918113723,
+          "area_cropw_Mkm2": 1.50119750954504,
+          "area_gross_Mkm2": 6.538167947256544,
+          "n_cells": 24805,
+          "intensity_cropw_MgC_ha": {
+            "chem": 1.95873730001799,
+            "mic": 0.6886331444734684,
+            "total": 2.6473704444914583
+          },
+          "rank": 3
+        },
+        "PAK": {
+          "iso": "PAK",
+          "name": "Pakistan",
+          "chem_loss_Pg": 0.2848048999159717,
+          "mic_loss_Pg": 0.01926316406201338,
+          "total_loss_Pg": 0.3040680639779851,
+          "area_cropw_Mkm2": 0.23983915319126287,
+          "area_gross_Mkm2": 0.7392996181252172,
+          "n_cells": 2487,
+          "intensity_cropw_MgC_ha": {
+            "chem": 11.874829281474753,
+            "mic": 0.8031701165427196,
+            "total": 12.677999398017473
+          },
+          "rank": 4
+        },
+        "EGY": {
+          "iso": "EGY",
+          "name": "Egypt",
+          "chem_loss_Pg": 0.22050258525320296,
+          "mic_loss_Pg": 0.002796379889164054,
+          "total_loss_Pg": 0.22329896514236702,
+          "area_cropw_Mkm2": 0.05059235042719602,
+          "area_gross_Mkm2": 0.22203564981939786,
+          "n_cells": 738,
+          "intensity_cropw_MgC_ha": {
+            "chem": 43.584174957538906,
+            "mic": 0.5527278067833856,
+            "total": 44.136902764322286
+          },
+          "rank": 5
+        },
+        "SAU": {
+          "iso": "SAU",
+          "name": "Saudi Arabia",
+          "chem_loss_Pg": 0.06418893332702748,
+          "mic_loss_Pg": 0.002823656963186278,
+          "total_loss_Pg": 0.06701259029021375,
+          "area_cropw_Mkm2": 0.029983148923071693,
+          "area_gross_Mkm2": 0.4493753484681911,
+          "n_cells": 1428,
+          "intensity_cropw_MgC_ha": {
+            "chem": 21.40833622636441,
+            "mic": 0.9417479699783987,
+            "total": 22.350084196342806
+          },
+          "rank": 9
+        }
+      },
+      "top3_share": 0.4754326498952942,
+      "pH_class": {
+        "pH<6.5": {
+          "chem_loss_Pg": 0.09101325147286687,
+          "mic_loss_Pg": 0.41775503010718384,
+          "cropw_Mkm2": 4.686661540617347,
+          "chem_share_of_chem": 0.04290016535153077,
+          "mic_share_of_mic": 0.5353423238331385
+        },
+        "6.5–7.5": {
+          "chem_loss_Pg": 0.7500674815213397,
+          "mic_loss_Pg": 0.20249430342188202,
+          "cropw_Mkm2": 2.721966829946828,
+          "chem_share_of_chem": 0.35355311958791763,
+          "mic_share_of_mic": 0.25949124042630844
+        },
+        "pH>7.5": {
+          "chem_loss_Pg": 1.2804321033104988,
+          "mic_loss_Pg": 0.16010187635844972,
+          "cropw_Mkm2": 2.4008482614067344,
+          "chem_share_of_chem": 0.6035467150605518,
+          "mic_share_of_mic": 0.20516643574055296
+        }
+      },
+      "unclassified_pH_cropw_Mkm2": 0.0,
+      "climate_x_top2": {
+        "CHN": [
+          {
+            "band": "Tropical",
+            "chem_loss_Pg": 0.00013724860378224474,
+            "mic_loss_Pg": 0.011855367538581798
+          },
+          {
+            "band": "Subtropical",
+            "chem_loss_Pg": 0.16852727525998903,
+            "mic_loss_Pg": 0.10634852941668209
+          },
+          {
+            "band": "Temperate",
+            "chem_loss_Pg": 0.16067157079524486,
+            "mic_loss_Pg": 0.1146215869192412
+          },
+          {
+            "band": "Boreal",
+            "chem_loss_Pg": -0.0,
+            "mic_loss_Pg": -0.0
+          }
+        ],
+        "IND": [
+          {
+            "band": "Tropical",
+            "chem_loss_Pg": 0.2017262518184937,
+            "mic_loss_Pg": 0.05792175081794242
+          },
+          {
+            "band": "Subtropical",
+            "chem_loss_Pg": 0.10883765301957375,
+            "mic_loss_Pg": 0.03185367448176627
+          },
+          {
+            "band": "Temperate",
+            "chem_loss_Pg": -0.0,
+            "mic_loss_Pg": -0.0
+          },
+          {
+            "band": "Boreal",
+            "chem_loss_Pg": -0.0,
+            "mic_loss_Pg": -0.0
+          }
+        ]
+      },
+      "grid_slopes_acidifying_cropland": {
+        "CHN_pH_CUE": {
+          "n": 8000,
+          "slope": -0.025399533554298963,
+          "r": -0.5110358963646792,
+          "ci95": [
+            -0.026329437979574606,
+            -0.02443695170337134
+          ]
+        },
+        "CHN_Nin_ge_med_pH_CUE": {
+          "n": 6000,
+          "slope": -0.021182392474502768,
+          "r": -0.44436452897534884,
+          "ci95": [
+            -0.022271276061912718,
+            -0.02006072877586465
+          ]
+        },
+        "CHN_Nin_ge_med_medianN_Mg_ha": 7.730842113494873,
+        "CHN_Nin_lt_med_pH_CUE": {
+          "n": 6000,
+          "slope": -0.030216309693702675,
+          "r": -0.5735107039938575,
+          "ci95": [
+            -0.03139192591400176,
+            -0.02916868259902702
+          ]
+        },
+        "CHN_Nin_lt_med_medianN_Mg_ha": 7.730842113494873,
+        "IND_pH_CUE": {
+          "n": 8000,
+          "slope": -0.03354998559850961,
+          "r": -0.6124270544235773,
+          "ci95": [
+            -0.0345146731511885,
+            -0.03264846176837697
+          ]
+        },
+        "IND_Nin_ge_med_pH_CUE": {
+          "n": 4805,
+          "slope": -0.02586216432798315,
+          "r": -0.5625327283499194,
+          "ci95": [
+            -0.026942974781554573,
+            -0.024760219065071754
+          ]
+        },
+        "IND_Nin_ge_med_medianN_Mg_ha": 3.7804388999938965,
+        "IND_Nin_lt_med_pH_CUE": {
+          "n": 4795,
+          "slope": -0.0394055882859186,
+          "r": -0.594604627146854,
+          "ci95": [
+            -0.04123184939905519,
+            -0.03764118382563377
+          ]
+        },
+        "IND_Nin_lt_med_medianN_Mg_ha": 3.7804388999938965,
+        "USA_pH_CUE": {
+          "n": 8000,
+          "slope": -0.0214057843664663,
+          "r": -0.32952916444400093,
+          "ci95": [
+            -0.022754866590632465,
+            -0.019969976535710764
+          ]
+        },
+        "USA_Nin_ge_med_pH_CUE": {
+          "n": 6000,
+          "slope": -0.04055695701749206,
+          "r": -0.5893651755946419,
+          "ci95": [
+            -0.041972827976704485,
+            -0.03918982172982653
+          ]
+        },
+        "USA_Nin_ge_med_medianN_Mg_ha": 3.4347009658813477,
+        "USA_Nin_lt_med_pH_CUE": {
+          "n": 6000,
+          "slope": -0.007629142544414594,
+          "r": -0.12180005437926968,
+          "ci95": [
+            -0.009279982744937023,
+            -0.005973904067883661
+          ]
+        },
+        "USA_Nin_lt_med_medianN_Mg_ha": 3.4347009658813477
+      },
+      "fr_threshold_sensitivity": [
+        {
+          "fr_gt": 0.01,
+          "chem_SIC_0_30_Pg": 2.121512836304705,
+          "mic_dSOC_Pg": -0.7803512098875156,
+          "cropw_Mkm2": 9.80947663197091,
+          "gross_Mkm2": 42.90412421272682
+        },
+        {
+          "fr_gt": 0.05,
+          "chem_SIC_0_30_Pg": 2.0695349697439935,
+          "mic_dSOC_Pg": -0.7556532263396898,
+          "cropw_Mkm2": 9.561443465614381,
+          "gross_Mkm2": 33.66727407013741
+        },
+        {
+          "fr_gt": 0.1,
+          "chem_SIC_0_30_Pg": 1.9907470611248488,
+          "mic_dSOC_Pg": -0.7069662079699537,
+          "cropw_Mkm2": 9.043011369449134,
+          "gross_Mkm2": 26.62777888965786
+        },
+        {
+          "fr_gt": 0.2,
+          "chem_SIC_0_30_Pg": 1.7883258479837243,
+          "mic_dSOC_Pg": -0.5927496702681592,
+          "cropw_Mkm2": 7.769991487247567,
+          "gross_Mkm2": 17.872080092738532
+        },
+        {
+          "fr_gt": 0.3,
+          "chem_SIC_0_30_Pg": 1.5288171482960708,
+          "mic_dSOC_Pg": -0.4757141782089891,
+          "cropw_Mkm2": 6.443555283202405,
+          "gross_Mkm2": 12.49977937237683
+        }
+      ]
+    }
+  },
+  "headline_mask_v22_note": "v22 (no dual-hit framing): national, climate-band, pH-class and grid-slope diagnostics on the\nacidifying-cropland mask M_HL = {f_crop>0.01, ΔpH<0} for all SSPs. Appends keys to numbers_v22.json.",
+  "chem_loss_vs_net_diagnosis": {
+    "126": {
+      "dissolution_loss_Pg": 1.5461470530308188,
+      "signed_net_Pg": -1.5093011402096232,
+      "trunc_of_mean_net_Pg": 1.5127982582041575,
+      "mean_net_gain_on_acidifying_Pg": 0.0034971179945346956,
+      "n_cells_mean_net_positive": 6432,
+      "noncommutativity_gap_Pg": 0.03334879482666131,
+      "total_gap_loss_minus_abs_net_Pg": 0.03684591282119554,
+      "parent_definition": "N_loss = mean_k min(ΔSIC_k, 0); N_net = mean_k ΔSIC_k (soil_global/scripts/50_v10_ensemble.py:113)"
+    },
+    "245": {
+      "dissolution_loss_Pg": 1.7871839152250573,
+      "signed_net_Pg": -1.7421495336153985,
+      "trunc_of_mean_net_Pg": 1.746077512354017,
+      "mean_net_gain_on_acidifying_Pg": 0.003927978738618562,
+      "n_cells_mean_net_positive": 6521,
+      "noncommutativity_gap_Pg": 0.04110640287104017,
+      "total_gap_loss_minus_abs_net_Pg": 0.04503438160965878,
+      "parent_definition": "N_loss = mean_k min(ΔSIC_k, 0); N_net = mean_k ΔSIC_k (soil_global/scripts/50_v10_ensemble.py:113)"
+    },
+    "370": {
+      "dissolution_loss_Pg": 2.0521169131731107,
+      "signed_net_Pg": -1.9975822447570162,
+      "trunc_of_mean_net_Pg": 2.0024894743814516,
+      "mean_net_gain_on_acidifying_Pg": 0.004907229624435509,
+      "n_cells_mean_net_positive": 6572,
+      "noncommutativity_gap_Pg": 0.049627438791659095,
+      "total_gap_loss_minus_abs_net_Pg": 0.054534668416094556,
+      "parent_definition": "N_loss = mean_k min(ΔSIC_k, 0); N_net = mean_k ΔSIC_k (soil_global/scripts/50_v10_ensemble.py:113)"
+    },
+    "585": {
+      "dissolution_loss_Pg": 2.121512836304705,
+      "signed_net_Pg": -2.0711224419805587,
+      "trunc_of_mean_net_Pg": 2.0759476680240434,
+      "mean_net_gain_on_acidifying_Pg": 0.004825226043484867,
+      "n_cells_mean_net_positive": 6086,
+      "noncommutativity_gap_Pg": 0.045565168280661705,
+      "total_gap_loss_minus_abs_net_Pg": 0.05039039432414638,
+      "parent_definition": "N_loss = mean_k min(ΔSIC_k, 0); N_net = mean_k ΔSIC_k (soil_global/scripts/50_v10_ensemble.py:113)"
+    },
+    "note": "Headline 2.12 Pg C (SSP5-8.5) is the ensemble mean of fold-level truncated dissolution, already inherited as N_loss_0_30. Signed ensemble-mean net on the same acidifying-cropland mask is −2.07 Pg C. Truncating that mean field, max(0, −N_net), yields only 2.076 Pg C. The 0.050 Pg C gap is therefore (i) 0.005 Pg C of ensemble-mean gains on acidifying cells and (ii) 0.045 Pg C from mean_k[min(ΔSIC_k,0)] ≤ min(mean_k ΔSIC_k, 0). Headline retains the inherited dissolution-loss field."
+  },
+  "transient_585_v23": {
+    "T_yr": 31.0,
+    "committed_mic_loss_Pg": 0.7803512098875155,
+    "20": {
+      "phi_step": 0.7877520261732569,
+      "phi_ramp": 0.4917728863398343,
+      "mic_loss_step_Pg": 0.6147232467156428,
+      "mic_loss_ramp_Pg": 0.3837555668451653,
+      "mic_loss_step_env_Pg": [
+        0.1529336137440699,
+        1.5293361374406995
+      ],
+      "mic_loss_ramp_env_Pg": [
+        0.09547243567833281,
+        0.9547243567833283
+      ]
+    },
+    "50": {
+      "phi_step": 0.4620555624053255,
+      "phi_ramp": 0.2547490928946363,
+      "mic_loss_step_Pg": 0.3605656171582522,
+      "mic_loss_ramp_Pg": 0.19879376285807654,
+      "mic_loss_step_env_Pg": [
+        0.0897031357094261,
+        0.8970313570942612
+      ],
+      "mic_loss_ramp_env_Pg": [
+        0.04945680630446486,
+        0.4945680630446487
+      ]
+    },
+    "100": {
+      "phi_step": 0.26655304377571076,
+      "phi_ramp": 0.14015147169125564,
+      "mic_loss_step_Pg": 0.20800499020957577,
+      "mic_loss_ramp_Pg": 0.10936737050178721,
+      "mic_loss_step_env_Pg": [
+        0.05174841686809568,
+        0.5174841686809568
+      ],
+      "mic_loss_ramp_env_Pg": [
+        0.027208906261295112,
+        0.2720890626129512
+      ]
+    },
+    "source_note": "τ ∈ {20, 50, 100} yr is the topsoil SOC turnover range assumed in the parent ensemble (soil_global/scripts/52_v10_aggregate.py:38, log-uniform 20–100 yr). It is an assumption, not a fitted value. Default realisation uses the linear-ramp solution for gradually accumulating 2020–2050 forcing; the step-forcing φ=1−exp(−T/τ) is retained only as an upper bound in Fig. 4f. No carbonate turnover time is applied: dissolution under fertilizer-derived protons occurs on days-to-decades scales, whereas pedogenic re-precipitation after dissolution is millennial and is not used to scale the chemical term."
+  },
+  "climate_band_definition": {
+    "source": "data_aligned/cell_geo_meta.npz lat_band, inferred from cell-centre |latitude|",
+    "Tropical": "|lat| < 23.5° (cell centres ≤ 23.4167°)",
+    "Subtropical": "23.5° ≤ |lat| < 35° (cell centres 23.5833–34.9167°)",
+    "Temperate": "35° ≤ |lat| < 55° (cell centres 35.0833–54.9167°)",
+    "Boreal": "|lat| ≥ 55° (cell centres ≥ 55.0833°)",
+    "note": "Latitudinal belts, not Köppen or temperature classes. The 35° cut places the southern North China Plain / Huang-Huai-Hai in the subtropical belt."
+  },
+  "china_splits_585": {
+    "total": {
+      "chem_loss_Pg": 0.32933609465901614,
+      "mic_loss_Pg": 0.23282548387450508,
+      "cropw_Mkm2": 1.1414331006189804,
+      "mean_pH": 6.995755753937056,
+      "lat_min": 18.25,
+      "lat_max": 53.25
+    },
+    "by_lat_band": {
+      "Tropical": {
+        "chem_loss_Pg": 0.00013724860378224474,
+        "mic_loss_Pg": 0.011855367538581798,
+        "cropw_Mkm2": 0.051403741073217143,
+        "mean_pH": 5.465175943578735,
+        "lat_min": 18.25,
+        "lat_max": 23.41666603088379
+      },
+      "Subtropical": {
+        "chem_loss_Pg": 0.16852727525998903,
+        "mic_loss_Pg": 0.10634852941668209,
+        "cropw_Mkm2": 0.5468480789203732,
+        "mean_pH": 6.658628404258917,
+        "lat_min": 23.58333396911621,
+        "lat_max": 34.91666793823242
+      },
+      "Temperate": {
+        "chem_loss_Pg": 0.16067157079524486,
+        "mic_loss_Pg": 0.1146215869192412,
+        "cropw_Mkm2": 0.5431812806253901,
+        "mean_pH": 7.4800047167947525,
+        "lat_min": 35.08333206176758,
+        "lat_max": 53.25
+      },
+      "Boreal": {
+        "chem_loss_Pg": -0.0,
+        "mic_loss_Pg": -0.0,
+        "cropw_Mkm2": 0.0,
+        "mean_pH": null,
+        "lat_min": null,
+        "lat_max": null
+      }
+    },
+    "by_pH_class": {
+      "pH<6.5": {
+        "chem_loss_Pg": 0.006224424774650838,
+        "mic_loss_Pg": 0.09120908175719586,
+        "cropw_Mkm2": 0.39719093028188174,
+        "mean_pH": 5.847032851887192,
+        "lat_min": 18.25,
+        "lat_max": 53.25
+      },
+      "6.5–7.5": {
+        "chem_loss_Pg": 0.102156611523386,
+        "mic_loss_Pg": 0.06195929600519203,
+        "cropw_Mkm2": 0.2947966629395312,
+        "mean_pH": 6.967416268416827,
+        "lat_min": 23.58333396911621,
+        "lat_max": 51.08333206176758
+      },
+      "pH>7.5": {
+        "chem_loss_Pg": 0.22095505836097934,
+        "mic_loss_Pg": 0.07965710611211718,
+        "cropw_Mkm2": 0.4494455073975674,
+        "mean_pH": 8.029511117412273,
+        "lat_min": 24.08333396911621,
+        "lat_max": 49.75
+      }
+    },
+    "Qinling_Huaihe_33N": {
+      "definition": "Conventional Qinling–Huaihe line taken as 33°N (Huaihe River ≈ 33–33.5°N; Qinling Mountains ≈ 33–34°N).",
+      "south": {
+        "chem_loss_Pg": 0.08203890709951021,
+        "mic_loss_Pg": 0.09623648310520755,
+        "cropw_Mkm2": 0.4653360084902037,
+        "mean_pH": 6.204175552539059,
+        "lat_min": 18.25,
+        "lat_max": 32.91666793823242
+      },
+      "north": {
+        "chem_loss_Pg": 0.24729718755950594,
+        "mic_loss_Pg": 0.13658900076929753,
+        "cropw_Mkm2": 0.6760970921287768,
+        "mean_pH": 7.540575093654397,
+        "lat_min": 33.08333206176758,
+        "lat_max": 53.25
+      }
+    },
+    "sensitivity_32_34N": {
+      "south_32": {
+        "chem_loss_Pg": 0.049891643093849754,
+        "mic_loss_Pg": 0.08601054814063469,
+        "cropw_Mkm2": 0.40419288020602895,
+        "mean_pH": 6.057722721586561,
+        "lat_min": 18.25,
+        "lat_max": 31.91666603088379
+      },
+      "north_32": {
+        "chem_loss_Pg": 0.2794444515651664,
+        "mic_loss_Pg": 0.1468149357338704,
+        "cropw_Mkm2": 0.7372402204129515,
+        "mean_pH": 7.510033546407155,
+        "lat_min": 32.08333206176758,
+        "lat_max": 53.25
+      },
+      "south_34": {
+        "chem_loss_Pg": 0.12275939287095211,
+        "mic_loss_Pg": 0.10501160912904343,
+        "cropw_Mkm2": 0.5242695794083272,
+        "mean_pH": 6.371532160036543,
+        "lat_min": 18.25,
+        "lat_max": 33.91666793823242
+      },
+      "north_34": {
+        "chem_loss_Pg": 0.2065767017880641,
+        "mic_loss_Pg": 0.12781387474546166,
+        "cropw_Mkm2": 0.6171635212106532,
+        "mean_pH": 7.5260227411838185,
+        "lat_min": 34.08333206176758,
+        "lat_max": 53.25
+      }
+    }
+  },
+  "fr_threshold_shares_585": [
+    {
+      "fr_gt": 0.01,
+      "chem_SIC_0_30_Pg": 2.121512836304705,
+      "mic_loss_Pg": 0.7803512098875156,
+      "combined_Pg": 2.9018640461922205,
+      "share_chem": 0.7310862268301371,
+      "cropw_Mkm2": 9.80947663197091,
+      "gross_Mkm2": 42.90412421272682
+    },
+    {
+      "fr_gt": 0.05,
+      "chem_SIC_0_30_Pg": 2.0695349697439935,
+      "mic_loss_Pg": 0.7556532263396898,
+      "combined_Pg": 2.8251881960836833,
+      "share_chem": 0.7325299506110116,
+      "cropw_Mkm2": 9.561443465614381,
+      "gross_Mkm2": 33.66727407013741
+    },
+    {
+      "fr_gt": 0.1,
+      "chem_SIC_0_30_Pg": 1.9907470611248488,
+      "mic_loss_Pg": 0.7069662079699537,
+      "combined_Pg": 2.6977132690948027,
+      "share_chem": 0.7379387142180714,
+      "cropw_Mkm2": 9.043011369449134,
+      "gross_Mkm2": 26.62777888965786
+    },
+    {
+      "fr_gt": 0.2,
+      "chem_SIC_0_30_Pg": 1.7883258479837243,
+      "mic_loss_Pg": 0.5927496702681592,
+      "combined_Pg": 2.3810755182518832,
+      "share_chem": 0.7510580131858486,
+      "cropw_Mkm2": 7.769991487247567,
+      "gross_Mkm2": 17.872080092738532
+    },
+    {
+      "fr_gt": 0.3,
+      "chem_SIC_0_30_Pg": 1.5288171482960708,
+      "mic_loss_Pg": 0.4757141782089891,
+      "combined_Pg": 2.00453132650506,
+      "share_chem": 0.7626805967465691,
+      "cropw_Mkm2": 6.443555283202405,
+      "gross_Mkm2": 12.49977937237683
+    }
+  ],
+  "egypt_saudi_intensity_585": {
+    "EGY": {
+      "name": "Egypt",
+      "chem_loss_Pg": 0.22050258525320296,
+      "mic_loss_Pg": 0.002796379889164054,
+      "cropw_Mkm2": 0.05059235042719602,
+      "intensity_total_MgC_ha": 44.136902764322286,
+      "intensity_chem_MgC_ha": 43.584174957538906,
+      "intensity_mic_MgC_ha": 0.5527278067833856
+    },
+    "SAU": {
+      "name": "Saudi Arabia",
+      "chem_loss_Pg": 0.06418893332702748,
+      "mic_loss_Pg": 0.002823656963186278,
+      "cropw_Mkm2": 0.029983148923071693,
+      "intensity_total_MgC_ha": 22.350084196342806,
+      "intensity_chem_MgC_ha": 21.40833622636441,
+      "intensity_mic_MgC_ha": 0.9417479699783987
+    }
+  },
+  "grid_block_bootstrap_585": {
+    "CHN": {
+      "n_cells": 18778,
+      "block2deg": {
+        "n_cells": 18778,
+        "n_blocks": 208,
+        "slope": -0.02545725577928281,
+        "se_block": 0.002544004640633895,
+        "ci95_pct": [
+          -0.03010854999984397,
+          -0.01992416243857546
+        ],
+        "se_iid": 0.0003141620019093234,
+        "n_eff": 286.3656007112549,
+        "se_inflation": 8.097747738977585,
+        "nrep": 300,
+        "block_deg": 2.0
+      },
+      "block5deg": {
+        "n_cells": 18778,
+        "n_blocks": 54,
+        "slope": -0.02545725577928281,
+        "se_block": 0.004867357317424083,
+        "ci95_pct": [
+          -0.03430063688725642,
+          -0.015142467256914639
+        ],
+        "se_iid": 0.0003141620019093234,
+        "n_eff": 78.22943386280257,
+        "se_inflation": 15.493144580957148,
+        "nrep": 300,
+        "block_deg": 5.0
+      },
+      "medianN_Mg_ha": 7.730842113494873,
+      "Nin_ge_med": {
+        "block2deg": {
+          "n_cells": 9391,
+          "n_blocks": 158,
+          "slope": -0.021295539818547635,
+          "se_block": 0.0028039407985712113,
+          "ci95_pct": [
+            -0.026261515098474363,
+            -0.015688631500493714
+          ],
+          "se_iid": 0.0004401164798481581,
+          "n_eff": 231.37126565407897,
+          "se_inflation": 6.370906173607909,
+          "nrep": 300,
+          "block_deg": 2.0
+        },
+        "block5deg": {
+          "n_cells": 9391,
+          "n_blocks": 45,
+          "slope": -0.021295539818547635,
+          "se_block": 0.00534824657900723,
+          "ci95_pct": [
+            -0.029994536595936278,
+            -0.009223428038340016
+          ],
+          "se_iid": 0.0004401164798481581,
+          "n_eff": 63.59518834670888,
+          "se_inflation": 12.151888929158925,
+          "nrep": 300,
+          "block_deg": 5.0
+        }
+      },
+      "Nin_lt_med": {
+        "block2deg": {
+          "n_cells": 9387,
+          "n_blocks": 170,
+          "slope": -0.030770344241570997,
+          "se_block": 0.002789663853868609,
+          "ci95_pct": [
+            -0.03638070178337112,
+            -0.025242812123677766
+          ],
+          "se_iid": 0.0004437160026349795,
+          "n_eff": 237.48339621110074,
+          "se_inflation": 6.28704810577569,
+          "nrep": 300,
+          "block_deg": 2.0
+        },
+        "block5deg": {
+          "n_cells": 9387,
+          "n_blocks": 48,
+          "slope": -0.030770344241570997,
+          "se_block": 0.004697071980754087,
+          "ci95_pct": [
+            -0.03808981333266095,
+            -0.019325143924367946
+          ],
+          "se_iid": 0.0004437160026349795,
+          "n_eff": 83.76885326599539,
+          "se_inflation": 10.585761957785659,
+          "nrep": 300,
+          "block_deg": 5.0
+        }
+      }
+    },
+    "IND": {
+      "n_cells": 9600,
+      "block2deg": {
+        "n_cells": 9600,
+        "n_blocks": 96,
+        "slope": -0.033444944400901046,
+        "se_block": 0.002708833000448117,
+        "ci95_pct": [
+          -0.03907607711547383,
+          -0.0282877978484809
+        ],
+        "se_iid": 0.0004427765691908638,
+        "n_eff": 256.49330377743894,
+        "se_inflation": 6.117832760207428,
+        "nrep": 300,
+        "block_deg": 2.0
+      },
+      "block5deg": {
+        "n_cells": 9600,
+        "n_blocks": 23,
+        "slope": -0.033444944400901046,
+        "se_block": 0.0040037241170168755,
+        "ci95_pct": [
+          -0.04181453629736137,
+          -0.02583399726085242
+        ],
+        "se_iid": 0.0004427765691908638,
+        "n_eff": 117.41192448720285,
+        "se_inflation": 9.042312524200044,
+        "nrep": 300,
+        "block_deg": 5.0
+      },
+      "medianN_Mg_ha": 3.7804388999938965,
+      "Nin_ge_med": {
+        "block2deg": {
+          "n_cells": 4805,
+          "n_blocks": 82,
+          "slope": -0.02586216432798314,
+          "se_block": 0.0030808337427791223,
+          "ci95_pct": [
+            -0.03231546981102734,
+            -0.019855093412329328
+          ],
+          "se_iid": 0.0005484639963471564,
+          "n_eff": 152.28359301483763,
+          "se_inflation": 5.617203249981562,
+          "nrep": 300,
+          "block_deg": 2.0
+        },
+        "block5deg": {
+          "n_cells": 4805,
+          "n_blocks": 23,
+          "slope": -0.02586216432798314,
+          "se_block": 0.0034846060274359657,
+          "ci95_pct": [
+            -0.033760431153983674,
+            -0.019363437978142484
+          ],
+          "se_iid": 0.0005484639963471564,
+          "n_eff": 119.03708207781936,
+          "se_inflation": 6.353390652155672,
+          "nrep": 300,
+          "block_deg": 5.0
+        }
+      },
+      "Nin_lt_med": {
+        "block2deg": {
+          "n_cells": 4795,
+          "n_blocks": 74,
+          "slope": -0.03940558828591859,
+          "se_block": 0.004389922254678731,
+          "ci95_pct": [
+            -0.046939589981462776,
+            -0.029949456946021524
+          ],
+          "se_iid": 0.0007696472467943834,
+          "n_eff": 147.38673351840515,
+          "se_inflation": 5.7038107691061875,
+          "nrep": 300,
+          "block_deg": 2.0
+        },
+        "block5deg": {
+          "n_cells": 4795,
+          "n_blocks": 21,
+          "slope": -0.03940558828591859,
+          "se_block": 0.006110756136158728,
+          "ci95_pct": [
+            -0.05187653073221357,
+            -0.02676043581348044
+          ],
+          "se_iid": 0.0007696472467943834,
+          "n_eff": 76.06452309711382,
+          "se_inflation": 7.939684266539394,
+          "nrep": 300,
+          "block_deg": 5.0
+        }
+      }
+    },
+    "USA": {
+      "n_cells": 24800,
+      "block2deg": {
+        "n_cells": 24800,
+        "n_blocks": 253,
+        "slope": -0.022653374816397023,
+        "se_block": 0.0028604389690827987,
+        "ci95_pct": [
+          -0.027656406247552227,
+          -0.017034916232817204
+        ],
+        "se_iid": 0.00039017960490355226,
+        "n_eff": 461.4402118258834,
+        "se_inflation": 7.331082745316391,
+        "nrep": 300,
+        "block_deg": 2.0
+      },
+      "block5deg": {
+        "n_cells": 24800,
+        "n_blocks": 53,
+        "slope": -0.022653374816397023,
+        "se_block": 0.005138652983970037,
+        "ci95_pct": [
+          -0.032556571838425856,
+          -0.012368156570755224
+        ],
+        "se_iid": 0.00039017960490355226,
+        "n_eff": 142.98228360521213,
+        "se_inflation": 13.169968187446011,
+        "nrep": 300,
+        "block_deg": 5.0
+      },
+      "medianN_Mg_ha": 3.4347009658813477,
+      "Nin_ge_med": {
+        "block2deg": {
+          "n_cells": 12402,
+          "n_blocks": 189,
+          "slope": -0.03970125673492242,
+          "se_block": 0.0029903400410488464,
+          "ci95_pct": [
+            -0.044898157125785564,
+            -0.03323815511997402
+          ],
+          "se_iid": 0.0005029993451136576,
+          "n_eff": 350.9016529370089,
+          "se_inflation": 5.945017762146689,
+          "nrep": 300,
+          "block_deg": 2.0
+        },
+        "block5deg": {
+          "n_cells": 12402,
+          "n_blocks": 49,
+          "slope": -0.03970125673492242,
+          "se_block": 0.004101375083011304,
+          "ci95_pct": [
+            -0.046075431646644134,
+            -0.03092962609071592
+          ],
+          "se_iid": 0.0005029993451136576,
+          "n_eff": 186.53811721656956,
+          "se_inflation": 8.153837818783957,
+          "nrep": 300,
+          "block_deg": 5.0
+        }
+      },
+      "Nin_lt_med": {
+        "block2deg": {
+          "n_cells": 12398,
+          "n_blocks": 207,
+          "slope": -0.008520355023600634,
+          "se_block": 0.003846245479951165,
+          "ci95_pct": [
+            -0.016202716948634455,
+            -0.001560236774216243
+          ],
+          "se_iid": 0.0005640320157355923,
+          "n_eff": 266.6153481676136,
+          "se_inflation": 6.81919708925568,
+          "nrep": 300,
+          "block_deg": 2.0
+        },
+        "block5deg": {
+          "n_cells": 12398,
+          "n_blocks": 47,
+          "slope": -0.008520355023600634,
+          "se_block": 0.006001259523587113,
+          "ci95_pct": [
+            -0.020273203868145954,
+            0.00226991866807174
+          ],
+          "se_iid": 0.0005640320157355923,
+          "n_eff": 109.51518171634295,
+          "se_inflation": 10.639927089529598,
+          "nrep": 300,
+          "block_deg": 5.0
+        }
+      }
+    },
+    "choice": {
+      "fig5b_S7_block_deg": 2.0,
+      "reason": "National domains are much smaller than the global cropland grid used in Fig. 4b (5°). At 5°, India has only 23 blocks (21–23 in nitrogen halves), which makes percentile intervals unstable; 2° yields 96 (India), 208 (China) and 253 (United States) blocks. Fig. 4b remains 5°."
+    }
+  },
+  "cue_experiment_table": [
+    {
+      "key": "Malik2018",
+      "citation": "Malik et al. (2018)",
+      "doi": "10.1038/s41467-018-05980-1",
+      "ref_n": 28,
+      "design": "UK land-use pH gradient (not a controlled acid/lime addition)",
+      "reports": "CUE and carbon-cycling traits reorganised with land-use-driven pH; CUE and turnover increase as pH crosses a threshold near 6.2 toward neutrality.",
+      "numeric_slope": null,
+      "supports_beta_interval": "qualitative: CUE increases toward neutrality, the mechanistic basis of the +0.03 prior. No numerical CUE–pH slope of +0.03 is reported; β_mid remains a Malik-centred assumption."
+    },
+    {
+      "key": "Jones2019",
+      "citation": "Jones et al. (2019)",
+      "doi": "10.1016/j.soilbio.2019.107584",
+      "ref_n": 54,
+      "design": "Spatial survey of 970 agricultural soils (southwest Australia); 14C-CUE. Not a pH-manipulation experiment.",
+      "reports": "Mean CUE 0.65; CUE declined below a breakpoint at pH 5.5, coinciding with soluble Al3+ becoming dominant.",
+      "numeric_slope": null,
+      "supports_beta_interval": "directionally supports lower CUE in strongly acidic soils, but the response is threshold-like (not a linear +0.03 slope across the full pH range) and is a space-for-time survey."
+    },
+    {
+      "key": "Horn2021",
+      "citation": "Horn et al. (2021)",
+      "doi": "10.1016/j.soilbio.2021.108392",
+      "ref_n": 55,
+      "design": "CaCl2+MgCl2 addition to the same 970 soils plus a residue × lime contrast; 14C-CUE. Base-cation addition, not a pure pH titration.",
+      "reports": "Base cations increased CUE by up to 20% at pHCa < 4.7; MBC increased in nil-limed (pHCa 4.6) but not limed (pHCa 6.2) soils.",
+      "numeric_slope": null,
+      "supports_beta_interval": "supports a positive CUE response when acidity stress is alleviated in very acidic soils; does not yield a whole-range linear slope."
+    },
+    {
+      "key": "Schroeder2024",
+      "citation": "Schroeder et al. (2024)",
+      "doi": "10.1016/j.soilbio.2024.109342",
+      "ref_n": 56,
+      "design": "Long-term field liming at three European sites, plus immediate laboratory liming; 18O-CUE.",
+      "reports": "Site-specific signs and a U-shaped CUE–pH curve with lowest CUE near pHH2O 6.4. Jyndevad: pH 4.5→7.3, CUE 0.46→0.28. Versailles: 5.5→8.6, CUE 0.73→0.85. Dürnast: 6.5→7.8, CUE 0.34→0.42. Immediate lab liming followed the same directions.",
+      "numeric_slope": {
+        "Jyndevad": -0.0642857142857143,
+        "Versailles": 0.03870967741935484,
+        "Dürnast": 0.061538461538461514
+      },
+      "supports_beta_interval": "Shows strong nonlinearity and site-specific sign reversals, reinforcing the need to test nonlinear priors and falsifying a universal linear slope. The U-shaped minimum does not support an inverted-U maximum."
+    },
+    {
+      "key": "MoranRodas2023",
+      "citation": "Moran-Rodas et al. (2023)",
+      "doi": "10.1007/s00374-023-01722-8",
+      "ref_n": 57,
+      "design": "6-week incubation: lime added to a tropical acidic Acrisol with maize litter, versus a neighbouring Nitisol.",
+      "reports": "Total CUE (including residues) decreased as pH increased; CUE of microbial biomass was similar across soils. Litter mineralisation and priming increased with pH.",
+      "numeric_slope": null,
+      "supports_beta_interval": "does not support a positive linear CUE–pH slope in this tropical acidic soil (CUE fell as pH rose)."
+    },
+    {
+      "key": "Li2021",
+      "citation": "Li et al. (2021)",
+      "doi": "10.1186/s13717-021-00309-1",
+      "ref_n": 58,
+      "design": "Field elemental-sulfur acidification of a meadow steppe (eight S levels). CUE estimated from ecoenzymatic stoichiometry, not 18O or 14C.",
+      "reports": "S-induced acidification shifted microbes from N to C limitation and increased estimated CUE, which the authors interpret as counteracting metal stress.",
+      "numeric_slope": null,
+      "supports_beta_interval": "opposite in sign to the physiological prior (estimated CUE rose as pH fell). Not a direct CUE assay."
+    }
+  ],
+  "pH_stratified_partial_v24": {
+    "all": {
+      "n_cells": 274258,
+      "n_blocks": 624,
+      "block_deg": 5,
+      "nrep": 300,
+      "seed": 2026,
+      "slope": -0.016142145233300022,
+      "ci95_pct": [
+        -0.020412130311511966,
+        -0.012003545483830726
+      ],
+      "se_block": 0.0022467045846213947,
+      "se_iid": 0.00015789289635094296,
+      "n_eff": 1354.542214392555,
+      "bootstrap_slopes": [
+        -0.015787825756235316,
+        -0.013174758663001215,
+        -0.016894669999854988,
+        -0.018481666323962396,
+        -0.015702979057816868,
+        -0.01232565684265767,
+        -0.01768178938704679,
+        -0.014391975147148016,
+        -0.013245732608639389,
+        -0.014564036719576784,
+        -0.0181923418359002,
+        -0.017340794958525616,
+        -0.014749058054492293,
+        -0.021043595167760224,
+        -0.015302853936815568,
+        -0.01755074271914672,
+        -0.01671909309394446,
+        -0.02010462022332238,
+        -0.015855836622311062,
+        -0.019288830529425767,
+        -0.012454052221820354,
+        -0.012984505395933281,
+        -0.020169343828855754,
+        -0.014223796040918722,
+        -0.016410533863021888,
+        -0.016059232158767266,
+        -0.016200280576564495,
+        -0.018979215895291876,
+        -0.016359093870060216,
+        -0.015558852662580957,
+        -0.0191968530186636,
+        -0.01780674937058849,
+        -0.01302393388471965,
+        -0.015035030484426483,
+        -0.013687827505440418,
+        -0.015118831410678671,
+        -0.020220214394318814,
+        -0.016257089231106733,
+        -0.014410349423576052,
+        -0.014684483295581982,
+        -0.01805975975485775,
+        -0.0182886292783312,
+        -0.013696138073851716,
+        -0.014667200503048063,
+        -0.017527946619609637,
+        -0.012844083601234886,
+        -0.01526369660534654,
+        -0.013932959988321822,
+        -0.01614021161708512,
+        -0.01792364956619713,
+        -0.016799510973386708,
+        -0.015519603337421209,
+        -0.018363785394184273,
+        -0.018521539171011004,
+        -0.017497785774222983,
+        -0.01797458299919236,
+        -0.021368349881698705,
+        -0.01599234213248741,
+        -0.017085934647636792,
+        -0.013303036718854768,
+        -0.018441564162825247,
+        -0.015059152817972106,
+        -0.016148889010254946,
+        -0.015795143840476186,
+        -0.016786667879534513,
+        -0.019041938812130208,
+        -0.018116315869033804,
+        -0.02011738503610856,
+        -0.018590211085624066,
+        -0.01621829288666779,
+        -0.01597389216609609,
+        -0.016699537538547974,
+        -0.01765726343112083,
+        -0.014508660986884053,
+        -0.013593383552494061,
+        -0.016194120231401724,
+        -0.013035015052717529,
+        -0.017643487944798496,
+        -0.012575512662434956,
+        -0.016502651649218804,
+        -0.012808143636946736,
+        -0.015537326313117085,
+        -0.017297049955617233,
+        -0.015538135602877246,
+        -0.01954048979791147,
+        -0.014208476842322642,
+        -0.018002612209298437,
+        -0.014844626320210082,
+        -0.016299204116630543,
+        -0.00976519552809015,
+        -0.018052191571493806,
+        -0.01616396888672671,
+        -0.019083433557230488,
+        -0.016144619344249357,
+        -0.014499542819358759,
+        -0.016695432668922323,
+        -0.01060638389012648,
+        -0.012547544771803313,
+        -0.01603998279787197,
+        -0.01748946259909335,
+        -0.022470834993635863,
+        -0.0160916328972441,
+        -0.017702336789472403,
+        -0.014992437240096258,
+        -0.019852111069478807,
+        -0.01686296887374136,
+        -0.015522505994340104,
+        -0.01868520785652268,
+        -0.016174118960642983,
+        -0.01226157320306612,
+        -0.014635390205401545,
+        -0.012939577432164619,
+        -0.018291735862735022,
+        -0.020464283335839786,
+        -0.016952200900786092,
+        -0.020354487495149638,
+        -0.01631331052079557,
+        -0.013209724024401456,
+        -0.01833596783035386,
+        -0.017529998468405812,
+        -0.013073774519460204,
+        -0.015710442393005376,
+        -0.015754010403405815,
+        -0.018041690666872407,
+        -0.020215325211602433,
+        -0.011418940331070427,
+        -0.016783636200848495,
+        -0.015935402957761344,
+        -0.01701465599007127,
+        -0.012146986104212608,
+        -0.02268982962368197,
+        -0.012077959970525874,
+        -0.01605600046701222,
+        -0.01739568758927877,
+        -0.017823372176011532,
+        -0.018500243944719486,
+        -0.013590555985034156,
+        -0.014714811608497616,
+        -0.01458767381805276,
+        -0.016231266839661588,
+        -0.01893162809184287,
+        -0.01699591220210328,
+        -0.011021433822956873,
+        -0.01743292287997834,
+        -0.018724286952579095,
+        -0.015268755303270352,
+        -0.01644633429331515,
+        -0.018304448078766015,
+        -0.018807700888831307,
+        -0.015412081403188017,
+        -0.014554571515671483,
+        -0.016472924367269864,
+        -0.012349103499245522,
+        -0.013434201052502008,
+        -0.019006955936030263,
+        -0.015812630335639247,
+        -0.016686726177555254,
+        -0.016912499722994148,
+        -0.019191247936678632,
+        -0.019125297733138178,
+        -0.020251861149032543,
+        -0.01286880399271376,
+        -0.016125409699544752,
+        -0.016616234710167654,
+        -0.013801623074158137,
+        -0.01978874117372047,
+        -0.01613072192782716,
+        -0.0156995246849255,
+        -0.014856576059928236,
+        -0.01692927576687072,
+        -0.022227693780833387,
+        -0.01193621809110654,
+        -0.01445773665063796,
+        -0.015568233698453417,
+        -0.014794322439949789,
+        -0.017981827890094254,
+        -0.015205390942750505,
+        -0.016114777394467032,
+        -0.01612205239268469,
+        -0.017081921561741487,
+        -0.01591663825055267,
+        -0.014430754606262199,
+        -0.015287661601964469,
+        -0.017701452692068898,
+        -0.015032125451652195,
+        -0.01836179981873844,
+        -0.01605171840355797,
+        -0.014099873086521391,
+        -0.01808516219483309,
+        -0.015260866790338414,
+        -0.015475983696692721,
+        -0.017648906623396556,
+        -0.014069804626698056,
+        -0.014808220935954743,
+        -0.015374461275565403,
+        -0.0114943961795837,
+        -0.015311905546816612,
+        -0.016393834256604255,
+        -0.014150075970119944,
+        -0.01785990122454565,
+        -0.017731615428353494,
+        -0.015630486727958373,
+        -0.01676890547721677,
+        -0.01409206924792248,
+        -0.020835922490405223,
+        -0.01960870168971617,
+        -0.013928972592502848,
+        -0.016866761673341914,
+        -0.014485145981335145,
+        -0.017780876594727144,
+        -0.014222248268112985,
+        -0.019212776221260126,
+        -0.01614103762318959,
+        -0.01720387479016157,
+        -0.014354294467199534,
+        -0.014890663075818919,
+        -0.017833456045991198,
+        -0.014813538847914394,
+        -0.01434324993025073,
+        -0.011787531008328472,
+        -0.01646934977062205,
+        -0.01577034973965029,
+        -0.02028464470257295,
+        -0.013793591047301152,
+        -0.01614434013421292,
+        -0.014890815228485822,
+        -0.02014309793597841,
+        -0.011438817244395893,
+        -0.01751000183609111,
+        -0.015468389371523705,
+        -0.017648566958432952,
+        -0.014659274975041898,
+        -0.017904956117223467,
+        -0.01714685716827366,
+        -0.016838341563901744,
+        -0.0145932634519265,
+        -0.01466182368412876,
+        -0.01631729461418095,
+        -0.01753024343271787,
+        -0.016050272554261204,
+        -0.015322600387774575,
+        -0.021540179314144745,
+        -0.018742899185020766,
+        -0.015591622901138486,
+        -0.016502542781162154,
+        -0.015289576116385123,
+        -0.014539894986670139,
+        -0.015889263292476922,
+        -0.016776480836071146,
+        -0.012805848279438654,
+        -0.016743973190793637,
+        -0.015917378419866773,
+        -0.016449358867992054,
+        -0.015358634444790494,
+        -0.018415195527415787,
+        -0.016622303959633013,
+        -0.01388909167573681,
+        -0.013770659943345694,
+        -0.016104426479243136,
+        -0.016114916708104925,
+        -0.012420384998338542,
+        -0.018539091091154595,
+        -0.016240676480559133,
+        -0.015729636787544816,
+        -0.014982821223432296,
+        -0.016904143653677386,
+        -0.01724733313189522,
+        -0.014110621192905267,
+        -0.0178672491541888,
+        -0.01739800929324295,
+        -0.01327522028567616,
+        -0.0185795192676474,
+        -0.015921947627426714,
+        -0.013039559321688519,
+        -0.017519275686325348,
+        -0.016172797530337617,
+        -0.016345356981742824,
+        -0.0135942800456494,
+        -0.01816637316442101,
+        -0.01989514662195669,
+        -0.01793376498584363,
+        -0.017538584097166698,
+        -0.018311132407130743,
+        -0.016384784390049863,
+        -0.019807172881646365,
+        -0.013849593231384431,
+        -0.01752189427531346,
+        -0.019069959986781022,
+        -0.014549556908270929,
+        -0.016992407702368432,
+        -0.015362434373665976,
+        -0.012514319266933967,
+        -0.016562310739301388,
+        -0.017979192219813367,
+        -0.018386810954712847,
+        -0.014562341063295646,
+        -0.012780979382831582,
+        -0.01563034763592416,
+        -0.01400964920929328,
+        -0.017962572245963798
+      ]
+    },
+    "pH_lt6.5": {
+      "n_cells": 160437,
+      "n_blocks": 539,
+      "block_deg": 5,
+      "nrep": 300,
+      "seed": 2026,
+      "slope": -0.010439923260484797,
+      "ci95_pct": [
+        -0.01699267757669857,
+        -0.002837550638170621
+      ],
+      "se_block": 0.0036055397126823464,
+      "se_iid": 0.00030548042908436093,
+      "n_eff": 1151.677148428348,
+      "bootstrap_slopes": [
+        -0.010139289981269567,
+        -0.005921986053612149,
+        -0.009553239746318613,
+        -0.0070169495065636415,
+        -0.010024119507867047,
+        -0.014000526659648894,
+        -0.015739664853094353,
+        -0.007112573213297667,
+        -0.003400516625243797,
+        -0.0040000250233775255,
+        -0.009107777157128674,
+        -0.018087840475051443,
+        -0.0015809878697457809,
+        -0.012581788092162422,
+        -0.00830753819552229,
+        -0.011483853595330057,
+        -0.008377425000521356,
+        -0.014147894174180092,
+        -0.00757999702938786,
+        -0.005187911323468385,
+        -0.006277835126665937,
+        -0.006328579121776975,
+        -0.0104960011701821,
+        -0.013136569497777492,
+        -0.012827494471973969,
+        -0.011085523107448063,
+        -0.011151905159267839,
+        -0.014790644618167259,
+        -0.007403588450977136,
+        -0.00809489995614686,
+        -0.007866102766346538,
+        -0.010240572079630068,
+        -0.016428646317864663,
+        -0.008355029994811811,
+        -0.013482036528045057,
+        -0.011954326595360183,
+        -0.0020897581459953627,
+        -0.003684375112413377,
+        -0.009627908836060538,
+        -0.002907810087837461,
+        -0.009478474885564641,
+        -0.0127186111503682,
+        -0.008517452378793184,
+        -0.015389697488913962,
+        -0.005284170171921503,
+        -0.012008764802444767,
+        -0.012521364211768374,
+        -0.010266311543970024,
+        -0.00720542732402822,
+        -0.009285257801658217,
+        -0.002366416118680165,
+        -0.008276257826651742,
+        -0.008016261875005466,
+        -0.01636105925518933,
+        -0.011029068097658917,
+        -0.005506728235701268,
+        -0.013555532149659403,
+        -0.00624446976014724,
+        -0.012463461169974106,
+        -0.007529753883853036,
+        -0.011355218298687504,
+        -0.01906753858763124,
+        -0.007132422217402382,
+        -0.008348566002273025,
+        -0.012313719172225717,
+        -0.014219899182261608,
+        -0.012238115242492369,
+        -0.007359165875113396,
+        -0.010817102970864146,
+        -0.01020575936344557,
+        -0.007442763798157177,
+        -0.010118372880169563,
+        -0.011574446816951682,
+        -0.014850197762140504,
+        -0.007735565268651869,
+        -0.013261520346205913,
+        -0.016174343626086236,
+        -0.01027088978139469,
+        -0.013779069610517239,
+        -0.004649506661226278,
+        -0.006262544809739117,
+        -0.00998230201511243,
+        -0.008871547934205406,
+        -0.010607799470856593,
+        -0.01094606533888724,
+        -0.010164103632515518,
+        -0.011155838252329825,
+        -0.008980032393737052,
+        -0.0011341197326272675,
+        -0.011467376545309098,
+        -0.010397804593094594,
+        -0.009712608347972832,
+        -0.010745919492297714,
+        -0.008710408982971814,
+        -0.004801553990652322,
+        -0.011471887795622297,
+        -0.01204059654191307,
+        -0.013066046994864355,
+        -0.009849535773204644,
+        -0.0076520085108843245,
+        -0.013454917409471377,
+        -0.012884571239752144,
+        -0.009176451163605227,
+        -0.009019062963926471,
+        -0.007620683574543875,
+        -0.006991871297469663,
+        -0.014329065413280826,
+        -0.00996279950612183,
+        -0.007452748180048124,
+        -0.010056624484346782,
+        -0.00954880910740935,
+        -0.013317591960586399,
+        -0.017542994143526957,
+        -0.010688907630223825,
+        -0.006141137622210125,
+        -0.013632999755063659,
+        -0.009559414643040392,
+        -0.014443923329891377,
+        -0.013832651720888703,
+        -0.01575092198270709,
+        -0.012692385892698095,
+        -0.007490814535975729,
+        -0.010001840870971803,
+        -0.011753779387814802,
+        -0.006821123604103845,
+        -0.00591248479360932,
+        -0.01169762614633031,
+        -0.008953779166855597,
+        -0.008759502781150572,
+        -0.012185363645882241,
+        -0.008843621743381146,
+        -0.011954034521036503,
+        -0.010485165813118367,
+        -0.010751776988467068,
+        -0.01788061320784995,
+        -0.005791893400182705,
+        -0.005107291226692934,
+        -0.005463324833306532,
+        -0.010327045201997974,
+        -0.012124767667862635,
+        -0.009392876773854359,
+        -0.013724014352961354,
+        -0.007565613520094991,
+        -0.004449283124122383,
+        -0.00869690495363228,
+        -0.014863655184094823,
+        -0.01199963206959948,
+        -0.01161149698566524,
+        -0.0027739825646625215,
+        -0.010059306997820856,
+        -0.009867750946932057,
+        -0.012539158658229866,
+        -0.008381000799548769,
+        -0.011405290072554614,
+        -0.01771517721709578,
+        -0.007667138946232431,
+        -0.016460278654837686,
+        -0.015401100394364403,
+        -0.012483235922142394,
+        -0.011835596576865608,
+        -0.006451436073648283,
+        -0.007240567679940936,
+        -0.007896768696750914,
+        -0.009833621573509277,
+        -0.010769369108862437,
+        -0.012653536614550773,
+        -0.010680560603021893,
+        -0.01847467543307101,
+        -0.0067722099765351275,
+        -0.013883929758270804,
+        -0.013590849942446862,
+        -0.006604832675003694,
+        -0.008559407358760927,
+        -0.00902940170633089,
+        -0.01084050795678744,
+        -0.014537156892796563,
+        -0.0076466828127789484,
+        -0.005841591627866172,
+        -0.00924323617557981,
+        -0.009811079507526167,
+        -0.004729041612277545,
+        -0.016634053944906625,
+        -0.006900528287439326,
+        -0.011778220151080272,
+        -0.0030747048637157917,
+        -0.004060377919154257,
+        -0.010775391993155902,
+        -0.016056392874059928,
+        -0.00667552738912059,
+        -0.010995826397904298,
+        -0.015140457733748319,
+        -0.014624756029987073,
+        -0.014357802837313373,
+        -0.008802482804174741,
+        -0.009227022155320534,
+        -0.0035217216345841476,
+        -0.007092508296959426,
+        -0.008004586549690832,
+        -0.01214581042419312,
+        -0.015795021933565568,
+        -0.004185307059103015,
+        -0.01731714657689128,
+        -0.012639278760453565,
+        -0.006252603094117659,
+        -0.01006425107960839,
+        -0.0053313690695104814,
+        -0.010653468439533834,
+        0.0021664199544231266,
+        -0.013636686465428616,
+        -0.004733689276678447,
+        -0.013342486095829347,
+        -0.011849708853321969,
+        -0.007272396705889202,
+        -0.006246246598667406,
+        -0.017609350754332752,
+        -0.012995030736213749,
+        -0.012656946877106726,
+        -0.016515849561128084,
+        -0.007492879583925416,
+        -0.006210296238109684,
+        -0.012400657714618256,
+        -0.015313843321736034,
+        -0.006695242261660519,
+        -0.01163600025983995,
+        -0.008078675818506319,
+        -0.008966319899256331,
+        -0.014450419416799445,
+        -0.01020314219292198,
+        -0.005371626454843185,
+        -0.01154661305115626,
+        -0.011936651727465768,
+        -0.012376836549671933,
+        -0.008408042050947731,
+        -0.008466164400039531,
+        -0.011818353011718262,
+        -0.011310477060320538,
+        -0.011241342672476885,
+        -0.01628099298430909,
+        -0.014294130363947864,
+        -0.01461891026600091,
+        -0.013243948695010478,
+        -0.008441597703685624,
+        -0.012979648052239052,
+        -0.014567833718358684,
+        -0.01616466389212752,
+        -0.01362801563489811,
+        -0.007375881810903157,
+        -0.009463783541958032,
+        -0.0043859090871826815,
+        -0.009783381096994144,
+        -0.010924293400388904,
+        -0.013050685447304157,
+        -0.013853296736538822,
+        -0.009770108891933534,
+        -0.010294103414227335,
+        -0.008680298139066484,
+        -0.010409378420177336,
+        -0.012999305096153714,
+        -0.009762369528554398,
+        -0.012840246229201468,
+        -0.012547926418506933,
+        -0.016272815365147623,
+        -0.007607497380796143,
+        -0.01080029253621042,
+        -0.01067609175773625,
+        -0.008305228788244433,
+        -0.006948506274323232,
+        -0.010823806632324209,
+        -0.014301660195554525,
+        -0.008520973951686493,
+        -0.009165252377068932,
+        -0.002552267953902878,
+        -0.012880622658657886,
+        -0.008130385537424203,
+        -0.005841688236590793,
+        -0.012826799560981907,
+        -0.012609466481249762,
+        -0.008504940729383173,
+        -0.00945351960237707,
+        -0.008910400438645574,
+        -0.012589497001771354,
+        -0.00726210380999544,
+        -0.009959918964171088,
+        -0.005650820900480311,
+        -0.012550619044393037,
+        -0.01225850713425174,
+        -0.01400321925053271,
+        -0.009356600807809583,
+        -0.00685983888312106,
+        -0.013395529743903139,
+        0.00011558960562402677,
+        -0.00970221354649456,
+        -0.008666786900178223,
+        -0.014830461431185753,
+        -0.00929661831560297,
+        -0.01045285491736189,
+        -0.013641890557407168,
+        -0.006602635595607755,
+        -0.011308213934228267,
+        -0.011481066314128761
+      ]
+    },
+    "pH_ge6.5": {
+      "n_cells": 113821,
+      "n_blocks": 451,
+      "block_deg": 5,
+      "nrep": 300,
+      "seed": 2026,
+      "slope": -0.02197725146504467,
+      "ci95_pct": [
+        -0.03003017812719125,
+        -0.01237225609176468
+      ],
+      "se_block": 0.004499019354031965,
+      "se_iid": 0.00037403472812874575,
+      "n_eff": 786.7024964732962,
+      "bootstrap_slopes": [
+        -0.023991006888643054,
+        -0.026039784587911636,
+        -0.02635486890975768,
+        -0.019620407019525683,
+        -0.025287780672905297,
+        -0.025881008357989895,
+        -0.02285607802461554,
+        -0.030011380523856074,
+        -0.022646541035900455,
+        -0.023436580429101246,
+        -0.010706006773846597,
+        -0.02633513819082185,
+        -0.02005040383861989,
+        -0.025668938806406427,
+        -0.023581726798622582,
+        -0.02894881450421497,
+        -0.01435563025505383,
+        -0.02463235285170185,
+        -0.021630543528297446,
+        -0.02002950150247738,
+        -0.019871512469936927,
+        -0.026820580590357596,
+        -0.01972594838721562,
+        -0.022104208344159056,
+        -0.02469320747312593,
+        -0.021895667995552932,
+        -0.02231865328512376,
+        -0.01802214534159854,
+        -0.017951598678826574,
+        -0.02305702671972849,
+        -0.021908139172390338,
+        -0.02112750975809509,
+        -0.021667280122838046,
+        -0.023531074608992848,
+        -0.008980717750831166,
+        -0.019178879413984433,
+        -0.015463443543206374,
+        -0.02145424465871897,
+        -0.02244273223752637,
+        -0.026794414679456743,
+        -0.022421737853288288,
+        -0.02119171690228966,
+        -0.025518851509539985,
+        -0.021728242712016406,
+        -0.018332305304866733,
+        -0.032007425028302346,
+        -0.02191098129817283,
+        -0.019366671580335625,
+        -0.025462094575609644,
+        -0.020107476239780767,
+        -0.024845120990475467,
+        -0.02528157431380794,
+        -0.02269508274396581,
+        -0.027833705797598387,
+        -0.026942137968796992,
+        -0.020631202850115448,
+        -0.017795778169095156,
+        -0.02915208831901102,
+        -0.02330770013963449,
+        -0.022315984915245737,
+        -0.018283382607019002,
+        -0.023195648509513358,
+        -0.028184156366595135,
+        -0.0230658126426757,
+        -0.022591145179515916,
+        -0.021579401195201405,
+        -0.008676074642593436,
+        -0.01921103206718646,
+        -0.019925378170705343,
+        -0.017514860804851262,
+        -0.017951869270516344,
+        -0.018396378073895374,
+        -0.02651956105776071,
+        -0.029141702994387144,
+        -0.01983619650759556,
+        -0.023743750813234477,
+        -0.015554776505464343,
+        -0.0225938872214469,
+        -0.023373676579822856,
+        -0.02552905026583466,
+        -0.02574047620125694,
+        -0.020452091650638736,
+        -0.02542203898861751,
+        -0.024016826629827435,
+        -0.030567079083615632,
+        -0.025188704631222827,
+        -0.01703579800730227,
+        -0.02523413936458823,
+        -0.01788050080123908,
+        -0.022189209458452507,
+        -0.022036606800472786,
+        -0.026736554742180188,
+        -0.026603568352947318,
+        -0.0241296423356853,
+        -0.025101839322167637,
+        -0.02104097985323973,
+        -0.01834739457983496,
+        -0.021378564133861022,
+        -0.023122244877553544,
+        -0.022161173716302888,
+        -0.025331105678797126,
+        -0.02426305315313092,
+        -0.026847543980633607,
+        -0.026660447469979656,
+        -0.024519776441723158,
+        -0.01820332855652205,
+        -0.026937599317472957,
+        -0.025063457826173256,
+        -0.028270869659910797,
+        -0.02771510002461149,
+        -0.011971530162016688,
+        -0.024776768866116763,
+        -0.019964600418532565,
+        -0.019247806409476056,
+        -0.031205886504966907,
+        -0.022502938823675604,
+        -0.023819508103625507,
+        -0.025606520296536532,
+        -0.018908854536986184,
+        -0.0236967144955003,
+        -0.02836081771836464,
+        -0.007126334697958185,
+        -0.024888037636636644,
+        -0.02047725814755431,
+        -0.018867254353713718,
+        -0.021297506015730303,
+        -0.021837678429777536,
+        -0.022181570085693395,
+        -0.02254495814745225,
+        -0.024416399542679552,
+        -0.02459458027576402,
+        -0.02222448097357269,
+        -0.02047919609130571,
+        -0.0263564715731064,
+        -0.0239649926039058,
+        -0.02492773657249568,
+        -0.024046145987349155,
+        -0.022890954467808075,
+        -0.01723273051278349,
+        -0.017672451464210592,
+        -0.021920994910507377,
+        -0.019279900253739397,
+        -0.028253927380953506,
+        -0.02926203092554293,
+        -0.02212009499457666,
+        -0.024446137011134655,
+        -0.02090849857503597,
+        -0.028895107002656618,
+        -0.024362484287162874,
+        -0.026382802417589574,
+        -0.027009490093512067,
+        -0.022356639695290142,
+        -0.017306814746195876,
+        -0.02163390027398838,
+        -0.02286848992893734,
+        -0.02602116142673407,
+        -0.02483127717336936,
+        -0.02427840952289151,
+        -0.027570395238420094,
+        -0.01946998028114216,
+        -0.01667789901068018,
+        -0.0215276397272761,
+        -0.013733920137130606,
+        -0.018224665476977917,
+        -0.020139962513852312,
+        -0.019172242528381418,
+        -0.017233246878528053,
+        -0.00831447934621003,
+        -0.013908071193418534,
+        -0.028474572296806867,
+        -0.016138568098953913,
+        -0.027766021326585708,
+        -0.025559030233036736,
+        -0.02217380841614986,
+        -0.02579228000281273,
+        -0.024216440596535122,
+        -0.026866562612298563,
+        -0.020379866903504504,
+        -0.025848178540040366,
+        -0.02673541537906369,
+        -0.02497675422370179,
+        -0.017022656637519906,
+        -0.02061518229297909,
+        -0.025517256906121607,
+        -0.025959745853691863,
+        -0.01573556504514281,
+        -0.027194349017224416,
+        -0.02422159278203829,
+        -0.016857672878049224,
+        -0.024110137628026374,
+        -0.01208939134625176,
+        -0.019539527307559423,
+        -0.020686890193025907,
+        -0.02588303071887554,
+        -0.02459833461161016,
+        -0.019036234936324878,
+        -0.019579786210870007,
+        -0.026555789123937714,
+        -0.018954272454234637,
+        -0.02611515040953055,
+        -0.03504617130660135,
+        -0.019320987749689905,
+        -0.022442023581522374,
+        -0.026212356779525523,
+        -0.02562879847145706,
+        -0.022033336895457598,
+        -0.022709704999136014,
+        -0.017236397008499278,
+        -0.02136900509422421,
+        -0.021505560541634775,
+        -0.022948208206277045,
+        -0.021995053857943703,
+        -0.023069992107657963,
+        -0.025239767527545275,
+        -0.029115789193717597,
+        -0.03074893068705872,
+        -0.025848210021474683,
+        -0.027897090883927247,
+        -0.028122046474126243,
+        -0.016540810308606504,
+        -0.022788535379552232,
+        -0.021301180729598437,
+        -0.03723125710142851,
+        -0.021379798854622493,
+        -0.02545836638301516,
+        -0.027004454439802504,
+        -0.019735504983535018,
+        -0.023935547694999178,
+        -0.030047185482589747,
+        -0.018806756129989857,
+        -0.023090464921792765,
+        -0.01679922150379467,
+        -0.026446267660735077,
+        -0.02735629181028403,
+        -0.023541256583998655,
+        -0.019472622047277694,
+        -0.02336737291839443,
+        -0.02596918589294857,
+        -0.025629764918188466,
+        -0.0167314397606049,
+        -0.0177789928688096,
+        -0.020534001315845596,
+        -0.015498334353778424,
+        -0.02409332918126061,
+        -0.026359319500146573,
+        -0.01785159249631095,
+        -0.02169290371336237,
+        -0.018528679968244473,
+        -0.0179187317843692,
+        -0.01510031621338646,
+        -0.02981023519781517,
+        -0.02807376770183133,
+        -0.017225725884977325,
+        -0.02334284715506567,
+        -0.02688572202271486,
+        -0.02514108369685158,
+        -0.025948650036676277,
+        -0.02486624821408863,
+        -0.02429801614629153,
+        -0.019557101237426766,
+        -0.02690663887543482,
+        -0.020169712536335413,
+        -0.011581457832271153,
+        -0.026492310395335953,
+        -0.014168849998701808,
+        -0.012684896073647355,
+        -0.017990666271002667,
+        -0.017663226936981104,
+        -0.016028112569867883,
+        -0.02140471039262685,
+        -0.023398453881037132,
+        -0.025344259509359632,
+        -0.025611151496736363,
+        -0.02403950634419091,
+        -0.025874020164550197,
+        -0.012894105582811234,
+        -0.02785303707033108,
+        -0.026582651818798066,
+        -0.021319385281246273,
+        -0.013129765527484344,
+        -0.013745521509864474,
+        -0.027068691265077265,
+        -0.023514798650753104,
+        -0.024696160391788388,
+        -0.02679961047762817,
+        -0.03423573118436126,
+        -0.02420713419590558,
+        -0.017554409016221684,
+        -0.019550647356887454,
+        -0.022952825286832713,
+        -0.02448616561747865,
+        -0.020386857182629774,
+        -0.027560917693237912,
+        -0.01953780427536257,
+        -0.024882310547775104,
+        -0.02389710455166576,
+        -0.026283619372079004,
+        -0.022285893462198496,
+        -0.023182860201092385,
+        -0.021760879631839338
+      ]
+    },
+    "method": {
+      "mask": "SSP5-8.5 mean cropland fraction >0.01; finite CUE, pH, MAT, MAP, SOC; SOC>1 Mg C ha−1, MAP>0; no ΔpH filter",
+      "model": "CUE ~ intercept + pH + MAT + ln(MAP) + ln(SOC); separate refit within each pH stratum",
+      "weights": "equal weight per cell for OLS; block-count weights for resampling, not area/cropland-fraction weighted",
+      "bootstrap": "5° tiles; 300 block draws with replacement; percentile 95% interval; sufficient-statistic implementation algebraically equivalent to script 41 weighted row regression",
+      "site_slopes": "not mixed with partial-grid fits; existing site OLS remains separate"
+    }
+  },
+  "depth_audit_v24": {
+    "scenario": "SSP5-8.5",
+    "mask": "f_crop>0.01 and ΔpH<0, identical to coupled topsoil ledger",
+    "chemical_only_loss_0_200_Pg": 16.64052831108189,
+    "approx_interval_Pg": [
+      15.891840851026771,
+      17.387779269213
+    ],
+    "field": "N_loss_0_200_585: inherited ensemble mean of fold-level truncated loss, already cropland-fraction weighted; no reconstructed folds",
+    "uncertainty": "inherited all-land fold-relative width applied to mask total, fixed ΔpH slope; fold rasters unavailable",
+    "no_coupled_deep_SOC": true
+  },
+  "ssp126_rounding_v24": {
+    "microbial_loss_raw_Pg": 0.6647261005964239,
+    "display_two_decimals": "0.66",
+    "display_three_decimals": "0.665",
+    "policy": "round raw value directly, never round 0.665 again"
+  }
+}

@@ -1,0 +1,313 @@
+Soil pH partitions nitrogen-driven cropland carbon loss between carbonate dissolution and microbial pathways
+
+Chong Luoᵃ, Xiangtian Mengᵃ, Wenqi Zhangᵇ,*, and Huanjun Liuᵃ,*
+
+ᵃ Northeast Institute of Geography and Agroecology, Chinese Academy of Sciences, Changchun 130012, China
+ᵇ College of Economics and Management, Jilin Agricultural University, Changchun 130118, China
+
+* Co-corresponding authors:
+Wenqi Zhang, College of Economics and Management, Jilin Agricultural University, Changchun 130118, China; Email: zhangwenqi@jlau.edu.cn; Tel: +86-133-224-350-28.
+Huanjun Liu, Northeast Institute of Geography and Agroecology, Chinese Academy of Sciences, Changchun 130012, China; Email: huanjunliu@yeah.net; Tel: +86-137-960-751-27.
+
+Other author email addresses: Chong Luo, luochong@iga.ac.cn; Xiangtian Meng, mengxiangtian@iga.ac.cn.
+
+Classification: Environmental Sciences / Earth, Atmospheric, and Planetary Sciences
+Keywords: soil acidification; soil inorganic carbon; microbial carbon-use efficiency; nitrogen fertilizer; soil pH
+
+Abstract
+
+Nitrogen fertilizer acidifies cropland soils, but how the resulting carbon penalty divides between inorganic and organic pools is unresolved. We combine 174,092 soil profiles and 4,281 microbial trait sites with an empirical nitrogen-driven pH relation applied to 2020–2050 fertilizer inputs on a 10′ grid, and evaluate two acidification pathways in cropland topsoil (0–30 cm) under fixed carbon inputs: chemical dissolution of soil inorganic carbon (SIC) and microbial carbon-use-efficiency (CUE)-mediated loss of soil organic carbon (SOC). Under SSP5-8.5, acidifying cropland (9.81 Mkm², cropland-weighted) carries a committed loss of 2.12 Pg C through carbonate dissolution (10-fold model range 2.07–2.21) and 0.78 Pg C through the microbial pathway (parametric envelope 0.19–1.94), a 73:27 split. Background soil pH partitions the pathways spatially: soils above pH 6.5 host 96% of carbonate loss, whereas soils below pH 6.5 host 54% of microbial loss, which there exceeds carbonate loss more than fourfold. China, India and the United States account for 47% of the combined loss. The microbial term carries the greater uncertainty. Its loss in acidic soils is identical under linear and unimodal CUE–pH priors, but spatial pH–CUE slopes across sites (−0.082 pH⁻¹) and croplands (−0.016 pH⁻¹; 5° block-bootstrap interval −0.020 to −0.012) oppose the physiological prior (+0.03 pH⁻¹) and would reverse the microbial term to a gain. Paired acidification time series in acidic croplands can falsify that pathway, whereas carbonate protection should target high-input calcareous croplands.
+
+Significance Statement
+
+Nitrogen fertilizer sustains crop yields but acidifies soils. We show that the carbon cost of this acidification follows background soil pH: in near-neutral and calcareous croplands it is paid mainly as dissolved carbonate, in acidic croplands mainly as organic carbon lost through less efficient microbial growth. Under a high-emission scenario, the carbonate pathway dominates the global total (2.12 of 2.90 Pg C in the top 30 cm), and China, India and the United States carry nearly half of it. The organic pathway is smaller and even its sign is uncertain, because spatial data contradict the physiological prior; this identifies a decisive field test. Matching nitrogen management and liming to soil pH can target the dominant pathway in each region.
+
+Introduction
+
+Soils store more carbon than the atmosphere and terrestrial vegetation combined and dominate the uncertainty of the contemporary land carbon sink (1–3). Twelve millennia of agricultural expansion have already incurred a substantial soil organic carbon (SOC) debt, placing cropland management under pressure to halt ongoing losses and rebuild depleted stocks (4, 5). Concurrently, industrial fertilizer synthesis and application have perturbed the terrestrial nitrogen cycle (6, 7), driving widespread soil acidification across major agricultural regions (8, 9). The protons released by nitrification and nitrogen uptake do not act on a single soil carbon reservoir.
+
+Along the inorganic pathway, acidification attacks carbonate equilibria. Pedogenic carbonates sequester carbon over millennial timescales in arid and semi-arid landscapes (10, 11), but dissolve when soil pH declines: aqueous CO₂ supplies carbonic acid, and solid CaCO₃ consumes protons to release bicarbonate and calcium (12, 13). Field resurveys and national inventories have documented large losses of soil inorganic carbon (SIC) under intensive fertilization, notably in Chinese croplands and across continental drylands (14, 15). Climatic water balance organizes a sharp soil pH threshold near neutrality, confining major carbonate stocks to sub-humid and arid domains (16, 17). Building on this constraint, Huang et al. (18) quantified the global SIC stock and its vulnerability to nitrogen-induced acidification.
+
+Along the organic pathway, acidification reshapes microbial carbon physiology. Persistence of soil organic matter is an ecosystem property rather than a fixed molecular trait (19, 20), and microbial carbon-use efficiency (CUE), the fraction of metabolized carbon partitioned into biomass rather than respired, is a first-order control on organic carbon retention (21–24). Explicit microbial physiology alters both the sign and magnitude of projected SOC responses in Earth system models (25, 26). Tao et al. (27) mapped CUE as a primary positive correlate of global SOC storage, whereas Malik et al. (28) showed that land-use-driven pH shifts reorganize microbial carbon cycling, establishing the expectation that CUE increases toward neutrality. Soil pH also structures bacterial and fungal biogeography (29–32), fungal-to-bacterial dominance (33) and microbial biomass carbon (MBC) (34). Related frameworks partition SOC into particulate and mineral-associated fractions (35–37) and trace persistent organic matter to microbial necromass (38–40), but those pools are not interchangeable with a CUE-mediated stock response.
+
+Climate warming accelerates SOC turnover independently (41–43), yet the two acidification pathways have not been evaluated on a common nitrogen-driven pH field. Because carbonate stocks are confined to soils near or above neutrality whereas acidity stress on microbes is strongest in already acidic soils, we hypothesized that background soil pH partitions the two pathways in space. Here we quantify an acidification-mediated carbon penalty in cropland topsoil (0–30 cm) under fixed carbon inputs, using one nitrogen-driven ΔpH field for both pathways. Chemical SIC losses are inherited from the acidification ensemble of Huang et al. (18), and microbial SOC losses follow a physiological CUE–pH prior coupled to a temperature-partial CUE-to-SOC elasticity. We first establish the observed pH axis (Fig. 1), then map the two pathways and their pH partition (Figs. 2 and 3), and finally test the microbial term against alternative priors, spatial slopes and realization times (Figs. 4 and 5).
+
+Results
+
+Opposing Geochemical and Microbial Structuring Along the Soil pH Axis.
+Across 174,092 quality-controlled WoSIS profiles and 4,281 microbial trait sites, soil pH organizes inorganic and microbial carbon in contrasting ways (Fig. 1). Carbonate-bearing topsoils (0–30 cm) cluster in arid and calcareous belts, whereas carbonate-free profiles dominate humid regions (Fig. 1a, b). The share of profiles containing SIC rises from 3–16% below pH 7 to 89% at pH 7–8 and 99% at pH ≥ 8 (Fig. 1c), recovering the calcite-equilibrium threshold organized by climatic water balance (16, 18).
+
+Microbial compilations are structured along the same axis, but in a direction that conflicts with acidification theory. Across 264 Tao meta-analysis sites, CUE declines with increasing pH (ordinary-least-squares slope −0.082 pH⁻¹; r = −0.49; 95% bootstrap interval −0.099 to −0.064), opposite in sign to the physiological prior (+0.03 pH⁻¹) under which acidification depresses CUE (Fig. 1d) (27, 28). Fungal proportion shows a weak positive association with pH across 3,224 sites and log₁₀ MBC a negative one across 762 sites (Fig. S1) (33, 34). A nonparametric cropland response is nearly flat near neutrality (local slope −0.002 pH⁻¹ at pH 5.7–6.7; Fig. S2), so a linear prior is not the only defensible functional form.
+
+Two Pathways Partitioned by Background Soil pH.
+Applying the nitrogen-driven ΔpH relation (equation (3)) to 2020–2050 fertilizer inputs, 9.81 Mkm² of cropland (cropland-weighted; 42.90 Mkm² gross area of the grid cells concerned) acidifies under SSP5-8.5, with an area-weighted mean ΔpH of −0.13 (Fig. 2a). On this acidifying cropland, committed topsoil losses are 2.12 Pg C through carbonate dissolution (10-fold SIC-model range 2.07–2.21 Pg C) and 0.78 Pg C through the microbial pathway (slope × elasticity envelope 0.19–1.94 Pg C), so the chemical pathway carries 73% of the combined 2.90 Pg C (Fig. 2b, c and Fig. 3c). The remaining 7.97 Mkm² of cropland (44.8% of cropland area) has ΔpH > 0 only because of the positive intercept of the empirical relation; we treat these cells separately (Fig. S3 and Table S1; Materials and Methods).
+
+The two losses occupy different soils. Grouping acidifying cropland by background topsoil pH, soils below pH 6.5 (4.69 Mkm², 48% of the area) lose 0.42 Pg C through the microbial pathway but only 0.09 Pg C of carbonate, a microbial share of 82% (Fig. 3b). Above pH 6.5 the balance reverses: carbonate loss reaches 0.75 Pg C at pH 6.5–7.5 (2.72 Mkm²) and 1.28 Pg C above pH 7.5 (2.40 Mkm²), giving chemical shares of 79% and 89%. Soils above pH 6.5 thus host 96% of carbonate loss, whereas soils below pH 6.5 host 54% of microbial loss. Bivariate maps show the same partition within regions: in the North China Plain (mean pH 7.73, mean ΔpH −0.36) carbonate loss averages 4.66 Mg C per cropland hectare against 1.70 Mg C for the microbial pathway, while acidic croplands farther south and in humid regions are dominated by microbial loss (Fig. 2d–f).
+
+Across scenarios, carbonate loss rises monotonically from 1.55 Pg C under SSP1-2.6 to 2.12 Pg C under SSP5-8.5, whereas microbial loss ranges from 0.66 to 0.80 Pg C and peaks under SSP3-7.0, keeping the chemical share between 70% and 73% (Fig. 3c and Table S2). The two pathways respond to different aspects of nitrogen forcing. Cropland-weighted mean input rises from 2.42 to 2.55 Mg N ha⁻¹ between SSP1-2.6 and SSP5-8.5, but SSP3-7.0 has the largest cumulative input (4,692 vs. 4,541 Tg N) and cropland area (18.27 vs. 17.78 Mkm²), hence the largest acidifying area (10.28 Mkm²) and microbial loss. SSP5-8.5 instead concentrates more nitrogen per hectare on high-input croplands in China (7.67 vs. 7.59 Mg N ha⁻¹), India (3.72 vs. 3.55) and the United States (3.49 vs. 3.31), where carbonate-bearing soils are common, and therefore yields the largest carbonate loss.
+
+National Concentration and Scenario Trajectories.
+National aggregation on acidifying cropland ranks China first (0.562 Pg C; 0.329 chemical and 0.233 microbial, over 1.14 Mkm²), India second (0.400 Pg C; 0.311 and 0.090, over 1.78 Mkm²) and the United States third (0.397 Pg C; 0.294 and 0.103, over 1.50 Mkm²) under SSP5-8.5; together they account for 47% of the global combined loss (Fig. 3a and Fig. S4). Pakistan (0.304 Pg C) and Egypt (0.223 Pg C) follow on almost purely chemical losses. In China the north–south contrast follows background pH rather than the latitudinal climate bands of Fig. S4. North of the Qinling–Huaihe line (taken here as 33°N; mean pH 7.54; 0.676 Mkm²) chemical loss (0.247 Pg C) exceeds microbial loss (0.137 Pg C), whereas south of the line (mean pH 6.20; 0.465 Mkm²) the microbial term is slightly larger (0.096 versus 0.082 Pg C). The same partition appears in China's pH-class totals: soils above pH 7.5 contribute 0.221 Pg C of carbonate loss, whereas soils below pH 6.5 contribute 0.091 Pg C of microbial loss and only 0.006 Pg C of carbonate (mirroring the global partition in Fig. 3b). Latitudinal climate bands (Tropical, |latitude| < 23.5°; Subtropical, 23.5–35°; Temperate, 35–55°; SI Methods) split China's totals nearly evenly between the subtropical (0.169 Pg C chemical, 0.106 Pg C microbial) and temperate (0.161 and 0.115 Pg C) belts, but the 35° cut places the southern North China Plain in the subtropical band, so those band totals should not be read as acidic south versus calcareous north. India's losses are concentrated in tropical croplands (0.202 and 0.058 Pg C; Fig. S4). The highest unit-area losses occur in irrigated calcareous croplands of Egypt (44.1 Mg C per cropland hectare) and Saudi Arabia (22.4 Mg C); as discussed below and in Text S2, the spatial finite difference on the steep SIC–pH cliff near pH 7.5–8.0 can produce per-area values that may exceed fertilizer-proton stoichiometric limits (Fig. S5a). Cell-level distributions place the area-weighted means of all four agricultural-region boxes to the right of the 1:1 line (chemical dominance), while the high-density core of the hexbin straddles that line (Fig. S6).
+
+China ranks first under every scenario (0.467 to 0.562 Pg C from SSP1-2.6 to SSP5-8.5), whereas India rises from fifth under SSP1-2.6 (0.156 Pg C) to third under SSP2-4.5 (0.263 Pg C) and second under SSP3-7.0 and SSP5-8.5 (0.376 and 0.400 Pg C; Fig. 3d and Table S2), following its cropland-weighted input (2.62 to 3.72 Mg N ha⁻¹).
+
+Priors, Realization Times, and the Space-for-Time Sign Reversal.
+Within acidifying cropland, varying the CUE–pH slope (0.015–0.05 pH⁻¹) and the CUE-to-SOC elasticity (0.5–1.5) bounds microbial loss between 0.19 and 1.94 Pg C under SSP5-8.5 (Fig. 4d and Fig. S5b–d). Because CUE may peak near neutrality rather than rise linearly, we replaced the linear prior with unimodal alternatives that hold CUE constant or let it decline above an optimum of pH 6.5 or 7.0 (Fig. 4e). Net microbial loss falls from 0.78 Pg C to between 0.11 and 0.55 Pg C; where CUE declines above the optimum, the alkaline class (and, for an optimum of pH 6.5, also the near-neutral class) switches to a small gain. The loss in soils below pH 6.5 (0.42 Pg C) is identical in all five variants, so the pH partition of the microbial pathway is robust to the functional form while its total is not.
+
+Both headline terms are committed equilibrium losses. Nitrogen inputs accumulate over 2020–2050, so the fraction of a first-order microbial adjustment realized by 2050 is the linear-ramp solution $\phi_{\mathrm{ramp}}(\tau)=1-\frac{\tau}{T}(1-e^{-T/\tau})$ with T = 31 yr (equation (13)). For the assumed topsoil SOC turnover times $\tau\in\{20,50,100\}\,\mathrm{yr}$ this gives 49%, 25% or 14% of the 0.78 Pg C microbial commitment (0.38, 0.20 or 0.11 Pg C; Fig. 4f); the instantaneous step-forcing formula 1 − e^{−T/τ} would nearly double those fractions and is shown only as an upper bound. Carbonate dissolution under fertilizer-derived protons proceeds on days-to-decades scales set by proton supply and leaching (14, 15, 18) and is not down-scaled by a millennial turnover time. Pedogenic carbonate re-precipitation after dissolution, by contrast, operates on millennial timescales (10³–10⁴ yr) and is irreversible on management horizons. The spatial finite difference that supplies the chemical term extrapolates a climate–water-balance spatial steady-state curve and may over- or under-estimate transient leaching (18).
+
+The sign of the microbial term remains the principal uncertainty. Spatial pH–CUE slopes are negative across all site strata, including China region sites (−0.126 pH⁻¹, n = 15) and low-nitrogen sites (Fig. 5a); the high-nitrogen stratum (−0.024 pH⁻¹) has an upper bound that crosses zero (+0.004 pH⁻¹). Slopes are also negative on acidifying cropland grids of China (−0.025 pH⁻¹), India (−0.033 pH⁻¹) and the United States (−0.023 pH⁻¹; Fig. 5b, 2° spatial block bootstrap), in both high- and low-nitrogen halves (Fig. S7), and in a multivariate cropland regression controlling for temperature, precipitation and SOC (−0.016 pH⁻¹, n = 274,258 cells; Fig. 4a, b). Because neighboring cells are not independent, we bounded this slope with a 5° spatial block bootstrap: its 95% interval (−0.020 to −0.012 pH⁻¹) is 14 times wider than the independent-sample interval and corresponds to about 1,355 effective samples, yet still excludes zero, as do all leave-one-covariate variants (Fig. 4b). Separately refitting the same equal-cell partial model within pH strata gives −0.0104 pH⁻¹ below pH 6.5 (5° block-bootstrap 95% interval −0.0170 to −0.0028; 160,437 cells, 539 blocks) and −0.0220 pH⁻¹ at pH ≥ 6.5 (−0.0300 to −0.0124; 113,821 cells, 451 blocks; Fig. S8). Thus the global negative partial slope is not solely an alkaline-tail phenomenon, although it is weaker in acidic soils. These fits use the global cropland mask, not the acidifying-only national mask of Fig. 5b, and condition on MAT, log MAP and log SOC; they are spatial associations, not temporal acidification responses. Tao sites matched to WoSIS profiles within 0.5° are carbonate-bearing more often than WoSIS profiles overall (53% vs. 21%) and retain a negative slope (−0.101 pH⁻¹, n = 169; Fig. 5d). Substituting the site slope or the cropland partial slope for the physiological prior turns the microbial loss of 0.78 Pg C into gains of 2.12 or 0.42 Pg C, reducing the combined net loss to about 0.00 or 1.70 Pg C (Fig. 4c and Table S3). Raising the minimum cropland fraction from 0.01 to 0.30 lowers carbonate loss from 2.12 to 1.53 Pg C and microbial loss from 0.78 to 0.48 Pg C, while preserving the ~3:1 chemical dominance (chemical share 73% to 76%; Fig. 5c).
+
+Discussion
+
+Placing carbonate chemistry and microbial physiology on one nitrogen-driven pH field shows that acidification erodes cropland topsoil carbon through two pathways that are spatially partitioned by background soil pH. Huang et al. (18) established the global vulnerability of inorganic carbon; our results add that, in the same topsoil and under the same forcing, the inorganic pathway is the larger and better constrained of the two (2.12 of 2.90 Pg C under SSP5-8.5), and that it is concentrated where it is chemically possible, on croplands above pH 6.5. The microbial pathway contributes the remaining 27% and is concentrated in acidic croplands, where carbonate buffering is absent and protons act directly on microbial physiology. Evaluating either pathway alone therefore misses most of the penalty in one class of soils while misidentifying its mechanism in the other. Extending the same acidifying-cropland mask to 0–200 cm increases the chemical-only sensitivity to 16.64 Pg C (approximate 10-fold interval 15.89–17.39), but coupled microbial–chemical accounting remains restricted to 0–30 cm (SI Appendix).
+
+The two pathways differ in confidence as well as location. The chemical term is not a process-based equilibrium carbonate solver: equation (4) is the random-forest digital-soil-mapping finite difference of Huang et al. (18), SIC(pH + ΔpH) − SIC(pH), and equation (3) applies one global ΔpH–nitrogen slope that does not distinguish the strong pH buffering of high-carbonate soils (8, 18). Its quoted 10-fold range (2.07–2.21 Pg C) reflects only SIC-model spread with the ΔpH slope held fixed, so it understates total uncertainty. On the steep mapped SIC–pH cliff near pH 7.5–8.0 that finite difference can produce per-area losses, notably 44.1 Mg C ha⁻¹ in Egypt and 22.4 Mg C ha⁻¹ in Saudi Arabia, that may exceed fertilizer-proton stoichiometric limits; those extremes should be read with that specific caution (Text S2). The microbial term rests on a physiological prior (28), informed by a mixed experimental range (Table S4), that present-day spatial gradients contradict in sign (27). This conflict is a classic space-for-time problem: low-pH soils occur mainly in cool, humid or weathered settings where climatic and mineral controls sustain high apparent CUE, whereas alkaline soils cluster in arid, substrate-limited environments, so static gradients can conflate climate with proton stress. The negative cropland partial slope survives controls for temperature, precipitation and SOC and a spatial block bootstrap, including within the pH < 6.5 stratum (Fig. S8), so it is not explained solely by the alkaline decline in Fig. S2. The acidic-stratum association is weaker and does not identify the causal response to acidification; the nonlinear HGB diagnostic and a covariate-adjusted stratum-specific linear slope answer different questions. We therefore treat the sign of the microbial pathway as a falsifiable uncertainty rather than a settled loss. Its partition, however, is robust: under every prior tested, microbial loss in soils below pH 6.5 is unchanged, so a field test placed in acidic croplands would directly decide the question.
+
+Three boundaries frame the interpretation. First, the ledger is an acidification-mediated penalty under fixed carbon inputs, not the net effect of nitrogen on SOC; nitrogen also raises crop production and residue inputs, relieves microbial nitrogen limitation and can suppress decomposition, effects that can offset or exceed the penalty (Materials and Methods). Second, both headline terms are committed equilibrium changes. With a linear ramp of nitrogen over 2020–2050, 14–49% of the microbial term would be realized by 2050 for $\tau\in\{20,50,100\}\,\mathrm{yr}$, whereas carbonate dissolution itself is not delayed by a millennial turnover time; what is millennial, and irreversible on management timescales, is pedogenic re-precipitation after dissolution. The chemical finite difference may over- or under-estimate the transient leaching rate because it extrapolates a spatial steady-state curve (18). Third, the positive intercept of the ΔpH relation predicts alkalinization on 44.8% of cropland, which under the same priors would add 0.33 Pg C of organic and 0.51 Pg C of inorganic carbon (Table S1); because this intercept is not attributable to nitrogen, we report the penalty on acidifying cropland and give net cropland totals separately. Climate-driven SOC and SIC trajectories (41–43) are a separate forcing and are not added to the ledger.
+
+The partition suggests pH-specific management. In calcareous, high-input croplands such as the North China Plain, Pakistan, Egypt and parts of India, enhanced-efficiency fertilizers and balanced nutrient inputs that limit proton production protect carbonate stocks whose loss is effectively irreversible on human timescales. In acidic croplands (background pH < 6.5), such as those of Indonesia and parts of southern China, liming and acidity control address the pathway that dominates there, provided that field data confirm its sign. Paired multi-year measurements of ΔpH, CUE, microbial necromass and topsoil SOC and SIC stocks across fertilized plots spanning the pH 6.5 boundary are the decisive next step for replacing literature priors with calibrated temporal responses.
+
+Materials and Methods
+
+Data and Grid.
+All analyses use a 10′ global land grid (6 cells per degree; 551,218 terrestrial cells of gross area A_j, ha) and the 0–30 cm topsoil layer; every stock and stock change below refers to 0–30 cm. Point observations comprise quality-controlled WoSIS profiles (n = 174,092 with finite topsoil pH and SIC) (44). Present-day topsoil pH, SOC and SIC stocks and the nitrogen-driven SIC-change fields are inherited without refitting from the digital-soil-mapping acidification ensemble of Huang et al. (18, 45). Mean annual temperature (MAT) is WorldClim 2 bio1 (46). Cropland area fractions and synthetic fertilizer rates follow the IMAGE 3.0 implementation used in ISIMIP for 2020–2050 under SSP1-2.6, SSP2-4.5, SSP3-7.0 and SSP5-8.5 (47–50); SSP2-4.5 follows the ensemble convention of averaging the SSP1-2.6 and SSP3-7.0 fields, and SSP5-8.5 is the default reporting scenario. Microbial products are the Yu fungal-proportion map (3,224 sites) (33, 51), the Patoine MBC compilation (762 sites) (34, 52) and the Tao CUE map and meta-analysis (295 sites, 264 with paired pH and CUE) (27, 53), each aligned to the 10′ grid. Carbon losses are reported as positive magnitudes; signed integrals are used where signs are compared.
+
+Carbonate Equilibria and Nitrogen-Driven pH Change.
+Solid pedogenic carbonate persists only while soil solution remains near calcite equilibrium (18):
+
+$$\mathrm{H_2O + CO_2(g) \leftrightarrow H_2CO_3(aq) \leftrightarrow HCO_3^- + H^+}, \qquad \mathrm{CaCO_3(s) + H^+ \leftrightarrow HCO_3^- + Ca^{2+}} \qquad (1)$$
+
+where H₂CO₃ is aqueous carbonic acid, HCO₃⁻ is bicarbonate, CaCO₃ is solid carbonate and H⁺ is the proton that couples fertilizer-driven nitrification to carbonate dissolution. Cumulative 2020–2050 fertilizer nitrogen input on cropland (N_{in,j}, Mg N ha⁻¹) and mean cropland area fraction (f_{crop,j}) are:
+
+$$N_{\mathrm{in},j} = 10^{-3} \sum_{y=2020}^{2050} \frac{\sum_{c} r_{c,y,j}\, a_{c,y,j}}{\sum_{c} a_{c,y,j}}, \qquad f_{\mathrm{crop},j} = \frac{1}{31} \sum_{y=2020}^{2050} \sum_{c} a_{c,y,j} \qquad (2)$$
+
+where r_{c,y,j} is the nitrogen rate of crop group c in year y (kg N ha⁻¹ yr⁻¹), a_{c,y,j} is that group's fractional area, c spans the C3 annual, C3 perennial, C4 annual, C4 perennial and C3 N-fixing groups, 10⁻³ converts kilograms to megagrams and 31 is the number of years. Fields at 0.5° are mapped to 10′ by replication. Nitrogen-driven pH change follows the empirical cropland resurvey relation used by Huang et al. (8, 18) and is evaluated on cropland only:
+
+$$\Delta\mathrm{pH}_j = \begin{cases} -0.06\, N_{\mathrm{in},j} + 0.11, & f_{\mathrm{crop},j} > 0.01 \\ 0, & \text{otherwise} \end{cases} \qquad (3)$$
+
+where ΔpH_j is the dimensionless pH change, −0.06 has units of pH per Mg N ha⁻¹ and 0.11 is in pH units. The same ΔpH_j field drives both pathways. The intercept implies ΔpH_j > 0 wherever N_{in,j} < 0.11/0.06 ≈ 1.83 Mg N ha⁻¹. Because the intercept is not a function of nitrogen input, the alkalinization it predicts on 44.8% of cropland (cropland-weighted) is an artifact of the empirical formula rather than a nitrogen effect; these cells are excluded from the headline and reported separately (Table S1).
+
+Topsoil Chemical SIC Dissolution.
+The ensemble of Huang et al. (18) propagates ΔpH through a finite difference of mapped topsoil SIC stocks with respect to pH, holding other covariates at present-day values, and scales the change by cropland fraction:
+
+$$\Delta\mathrm{SIC}_{N,j} = f_{\mathrm{crop},j} \left[ \mathrm{SIC}^{\mathrm{stock}}_{j}\!\left(\widehat{\mathrm{pH}}_{j} + \Delta\mathrm{pH}_j\right) - \mathrm{SIC}^{\mathrm{stock}}_{j}\!\left(\widehat{\mathrm{pH}}_{j}\right) \right] \qquad (4)$$
+
+where ΔSIC_{N,j} is the nitrogen-driven topsoil SIC stock change per hectare of grid cell (Mg C ha⁻¹; negative for dissolution), SIC^{stock}_{j}(pH) is the ensemble topsoil stock evaluated at the indicated pH and \widehat{\mathrm{pH}}_{j} is present-day topsoil pH. Equation (3) applies one global ΔpH slope and does not distinguish the strong buffering of high-carbonate soils. The inherited ensemble stores two fields: the signed mean $\overline{\Delta\mathrm{SIC}}_{N,j}=\frac{1}{10}\sum\limits_{k=1}^{10}\Delta\mathrm{SIC}^{(k)}_{N,j}$ and the fold-level truncated mean $\Delta\mathrm{SIC}^{\mathrm{loss}}_{N,j}=\frac{1}{10}\sum\limits_{k=1}^{10}\min\!\left(\Delta\mathrm{SIC}^{(k)}_{N,j},0\right)$, where k indexes the ten fold-trained models. These definitions describe inherited products; the archived fold rasters are not available here for reconstruction. Headline chemical loss (Pg C, positive) over a cell set M uses the latter:
+
+$$L^{\mathrm{chem}}(M) = -10^{-9} \sum_{j \in M} A_j\, \Delta\mathrm{SIC}_{N,j}^{\mathrm{loss}} \qquad (5)$$
+
+where the loss field is non-positive by construction. On acidifying cropland under SSP5-8.5 this integral is 2.12 Pg C. The signed integral of $\overline{\Delta\mathrm{SIC}}_{N,j}$ on the same mask is −2.07 Pg C. Truncating that mean field after ensemble averaging recovers only 2.08 Pg C. The 0.05 Pg C gap therefore has two parts: 0.005 Pg C of ensemble-mean gains on 6,086 acidifying cells (non-monotonic noise in the mapped SIC–pH curve) and 0.046 Pg C because the mean of fold-level truncated losses is not equal to the truncation of the mean (mean and min do not commute). The same accounting is used for every SSP (Table S1; SI Methods). The 10-fold interval applies the 5th–95th percentile relative width of the ten fold-trained SIC models (all-land ensemble) to the headline integral, because fold rasters were not available for re-summation on the headline mask; it holds the ΔpH slope fixed and is an approximation. Unit-area chemical losses in some irrigated calcareous croplands (Egypt 44.1 Mg C ha⁻¹, Saudi Arabia 22.4 Mg C ha⁻¹) arise on the steep mapped SIC–pH cliff near pH 7.5–8.0 and may exceed fertilizer-proton stoichiometric limits (Text S2).
+
+Acidifying Cropland, Areas, and pH Classes.
+Headline totals are evaluated on acidifying cropland, and areas are reported both cropland-weighted and gross:
+
+$$M_{\mathrm{HL}} = \left\{ j : f_{\mathrm{crop},j} > 0.01,\; \Delta\mathrm{pH}_j < 0 \right\}, \qquad S^{\mathrm{crop}}(M) = 10^{-8} \sum_{j \in M} A_j\, f_{\mathrm{crop},j}, \qquad S^{\mathrm{gross}}(M) = 10^{-8} \sum_{j \in M} A_j \qquad (6)$$
+
+where M_{HL} is the acidifying-cropland mask and S^{crop} and S^{gross} are cropland-weighted and gross areas (Mkm²; 10⁻⁸ converts hectares to Mkm²). Background pH classes split M_{HL} at \widehat{\mathrm{pH}}_{j} < 6.5, 6.5–7.5 and > 7.5. Threshold sensitivity replaces 0.01 by 0.05, 0.10, 0.20 and 0.30 for both pathways.
+
+Microbial CUE Transfer and SOC Elasticity.
+Following the physiological prior in which CUE increases toward neutrality (21, 22, 27, 28), cell-level CUE change is:
+
+$$\Delta\mathrm{CUE}_j = \beta\, \Delta\mathrm{pH}_j \qquad (7)$$
+
+where β is the CUE–pH slope (pH⁻¹). The mid-prior $\beta_{\mathrm{mid}}$ = +0.03 pH⁻¹ and the interval β ∈ {0.015, 0.03, 0.05} pH⁻¹ remain a Malik-centered assumption (28), informed by, but not fitted to, a mixed set of pH-gradient, liming and acidification studies that report CUE or a closely related microbial carbon-use response (Table S4) (54–58). Those studies do not yield a single linear slope of +0.03 pH⁻¹: several show lower CUE in strongly acidic soils, others strong nonlinearity or opposite signs, which is why unimodal priors (equation (12)) and the slope × elasticity envelope are tested. The CUE-to-SOC elasticity ε is estimated across 10′ cells with finite SOC, CUE and MAT (SOC > 1 Mg C ha⁻¹; CUE > 0.05) as a MAT-partial log–log slope:
+
+$$\ln\mathrm{SOC}^{\perp} = \ln\,\mathrm{SOC} - (\hat{a}_S + \hat{b}_S\,\mathrm{MAT}), \qquad \ln\mathrm{CUE}^{\perp} = \ln\,\mathrm{CUE} - (\hat{a}_C + \hat{b}_C\,\mathrm{MAT}), \qquad \varepsilon_{\mathrm{mid}} = \mathrm{clip}\!\left(\hat{\beta}(\ln\mathrm{SOC}^{\perp}, \ln\mathrm{CUE}^{\perp}),\, 0.2,\, 3.0\right) \approx 1.005 \qquad (8)$$
+
+where \hat{a}_S, \hat{b}_S and \hat{a}_C, \hat{b}_C are OLS coefficients on MAT, ⊥ denotes MAT-adjusted residuals, \hat{\beta} is the residual-on-residual slope and clip(x, 0.2, 3.0) = min{3.0, max{0.2, x}}; sensitivity values are ε ∈ {0.5, ε_{mid}, 1.5}. Because the Tao CUE product is itself assimilated from SOC observations (27), the fit ε = ∂ln SOC/∂ln CUE ≈ 1.005 on that grid is structurally circular, which is why the wider interval is tested. The topsoil SOC change per hectare of grid cell (Mg C ha⁻¹; negative for loss) is:
+
+$$\Delta\mathrm{SOC}_j = f_{\mathrm{crop},j} \cdot \mathrm{SOC}_j \cdot \varepsilon \cdot \frac{\Delta\mathrm{CUE}_j}{\max(\mathrm{CUE}_j,\, 0.05)} \qquad (9)$$
+
+where SOC_j is the present-day topsoil stock (Mg C ha⁻¹), CUE_j is the mapped CUE floored at 0.05 in the denominator and f_{crop,j} restricts the response to the cropland share of the cell, as in equation (4).
+
+Spatial Integrals and Parametric Envelope.
+The signed microbial integral (Pg C) over a cell set M is:
+
+$$\Delta C^{\mathrm{mic}}(M) = 10^{-9} \sum_{j \in M} A_j\, \Delta\mathrm{SOC}_j \qquad (10)$$
+
+where the cropland weighting enters through f_{crop,j} in equation (9). Parametric uncertainty is bounded by the 3 × 3 slope × elasticity envelope:
+
+$$\mathcal{E} = \left[ \min_{k,m} \Delta C^{\mathrm{mic}}_{k,m}(M_{\mathrm{HL}}),\; \max_{k,m} \Delta C^{\mathrm{mic}}_{k,m}(M_{\mathrm{HL}}) \right] \qquad (11)$$
+
+where k indexes β and m indexes ε. Equations (3)–(11) are evaluated independently for each scenario.
+
+Unimodal CUE–pH Priors.
+To test whether CUE peaks near neutrality, ΔCUE_j is integrated along the pH path:
+
+$$\Delta\mathrm{CUE}_j = \int_{\widehat{\mathrm{pH}}_j}^{\widehat{\mathrm{pH}}_j + \Delta\mathrm{pH}_j} \beta(p)\, dp, \qquad \beta(p) = \begin{cases} \beta_{\mathrm{mid}}, & p < \mathrm{pH}_{\mathrm{opt}} \\ \beta_{\mathrm{above}}, & p \ge \mathrm{pH}_{\mathrm{opt}} \end{cases} \qquad (12)$$
+
+where p is soil pH, pH_{opt} ∈ {6.5, 7.0} is the assumed CUE optimum and β_{above} ∈ {0, −0.03} pH⁻¹ is the slope above it; equation (12) replaces equation (7) in equation (9) and reduces to it when β_{above} = $\beta_{\mathrm{mid}}$.
+
+Committed Versus Realized Losses.
+Both pathways are reported as equilibrium (committed) stock changes. Nitrogen is applied gradually over 2020–2050. For a first-order linear system dC/dt = (C_{eq}(t) − C)/τ forced by a linear ramp of C_{eq} over T = 31 yr, the fraction of the committed change realized at t = T is:
+
+$$\phi_{\mathrm{ramp}}(\tau) = 1 - \frac{\tau}{T}\left(1 - e^{-T/\tau}\right) \qquad (13)$$
+
+where τ is the turnover time (yr). For the microbial term we use $\tau\in\{20,50,100\}\,\mathrm{yr}$, the topsoil SOC turnover range assumed in the inherited ensemble; this is an assumption, not a fitted value, and $\phi_{\mathrm{ramp}}$ is not applied to the headline. The corresponding step-forcing formula $\phi_{\mathrm{step}}(\tau)=1-e^{-T/\tau}$ would describe an instantaneous imposition of the entire 31-year nitrogen increment at t = 0 and is retained only as an upper bound in Fig. 4f. No carbonate turnover time is applied to the chemical term: dissolution under fertilizer-derived protons occurs on days-to-decades scales (14, 15, 18), whereas pedogenic re-precipitation after dissolution is millennial (10³–10⁴ yr) and is not used to scale the chemical commitment. The spatial finite difference of equation (4) extrapolates a climate–water-balance spatial steady-state curve and may over- or under-estimate transient leaching (18).
+
+Spatial-Slope Substitution and Spatial Block Bootstrap.
+To evaluate spatial gradients against the prior under an unchanged ΔpH field, the microbial integral is rescaled as:
+
+$$\Delta C^{\mathrm{diag}} = \Delta C^{\mathrm{mic}}(M_{\mathrm{HL}}) \times \frac{\beta_{\mathrm{obs}}}{\beta_{\mathrm{mid}}} \qquad (14)$$
+
+where β_{obs} is the Tao site slope (−0.082 pH⁻¹; ratio −2.722) or the multivariate cropland partial slope controlling for MAT, log mean annual precipitation (MAP, WorldClim 2 bio12) and log SOC (−0.016 pH⁻¹; ratio −0.538; cells with SOC > 1 Mg C ha⁻¹). Uncertainty in the partial slope is estimated with a spatial block bootstrap (59): cells are grouped into 2° or 5° blocks, blocks are resampled with replacement (300 replicates) and the regression is refitted with block-count weights. The effective sample size is:
+
+$$n_{\mathrm{eff}} = n \left( \frac{s_{\mathrm{iid}}}{s_{\mathrm{block}}} \right)^{2} \qquad (15)$$
+
+where n = 274,258 cropland cells, s_{iid} is the conventional standard error and s_{block} is the block-bootstrap standard error. Site slopes in Fig. 5a use case-resampling bootstrap intervals. National grid slopes in Fig. 5b and Fig. S7 use a 2° spatial block bootstrap, chosen because a 5° tiling leaves only 23 blocks in India; the global cropland partial in Fig. 4b uses 5° blocks. For Fig. S8 the same equal-cell OLS model, with intercept, pH, MAT, log MAP and log SOC, is refitted separately below pH 6.5 and at pH ≥ 6.5 on the same finite-data cropland mask (SOC > 1 Mg C ha⁻¹, MAP > 0), without a ΔpH filter. Five-degree tiles are resampled 300 times, with block-count weights and percentile 95% intervals; no area weighting or site data enter these fits.
+
+National Aggregation and Accounting Scope.
+National losses (Pg C, positive) are aggregated on Natural Earth ADM0 cells:
+
+$$L^{\mathrm{mic}}_c = -10^{-9} \sum_{j \in M_{\mathrm{HL}} \cap C_c} A_j\, \Delta\mathrm{SOC}_j, \qquad L^{\mathrm{chem}}_c = L^{\mathrm{chem}}(M_{\mathrm{HL}} \cap C_c) \qquad (16)$$
+
+where C_c is the set of cells assigned to country c. The ledger quantifies an acidification-mediated carbon penalty under fixed carbon inputs and is not the net effect of nitrogen on SOC. Nitrogen fertilization also raises crop production and residue return and slows SOC decline in long-term experiments (60), relieves microbial nitrogen limitation with stoichiometric consequences for CUE (22, 24), and can suppress decomposition and heterotrophic respiration (61); none of these offsetting effects is represented. Mineral-associated and particulate fractions and microbial necromass are excluded because ensemble fractions mix climatic and edaphic drivers and no harmonized global necromass raster is available at 10′, and because reported spatial associations show higher necromass at lower pH (Fig. S9) (35–40). Climate-driven trajectories (41–43) are a separate forcing.
+
+Acknowledgments
+This work was supported by the National Natural Science Foundation of China (42401460, to Chong Luo).
+
+Author Contributions
+Chong Luo conceived the study, developed the methodology, performed the data analysis, prepared the figures, and wrote the original draft. Xiangtian Meng contributed to data processing, analysis, and figure preparation. Wenqi Zhang contributed to study design, interpretation, and manuscript revision. Huanjun Liu contributed to study design, supervision, and manuscript revision. All authors approved the final manuscript.
+
+Competing Interest
+The authors declare no competing interest.
+
+Data, Materials, and Software Availability
+The WoSIS soil profile snapshot (44), the global microbial CUE dataset (53), the fungal-proportion map (51) and the microbial biomass carbon compilation (52) are publicly available from their repositories. IMAGE 3.0 fertilizer and cropland fields are available through the ISIMIP data portal (47–50), and the soil acidification and inorganic carbon ensemble fields are those of Huang et al. (18). Analysis code and curated summary tables are archived at https://github.com/luochong1993/nitrogen-acidification-soil-carbon. The derived gridded fields, national and pH-class summaries and observational diagnostics generated in this study will be deposited in a public repository upon publication.
+
+Figure Legends
+
+Fig. 1 | Observational foundation on a shared pH axis. a, Quality-controlled WoSIS profiles (n = 174,092) shown as a 0.5° grid of median topsoil (0–30 cm) SIC where SIC > 0 (n = 25,234); light-gray cells contain only SIC = 0 observations. The color bar is log₁₀ median SIC (Mg C ha⁻¹). b, Microbial site locations: Tao CUE meta-analysis (n = 295), Yu fungal proportion (n = 3,224) and Patoine microbial biomass (n = 762). c, log₁₀ SIC (0–30 cm) by pH class for profiles with paired finite pH and SIC ≥ 0. Sample sizes, from low to high pH, are 19,842, 34,865, 21,516, 9,522 and 5,210; the share with SIC > 0 is 3, 5, 16, 89 and 99% in the same classes (labeled “SIC > 0:” at upper left). A faint “pH = 7” marks the dashed vertical line; the dashed horizontal line is the display floor (SIC = 0.001 Mg C ha⁻¹). d, Tao sites with paired pH and CUE (n = 264, r = −0.49): OLS fit (slope −0.082 pH⁻¹) with 95% confidence band, and the physiological prior (+0.03 pH⁻¹, red dashed line) anchored at the sample centroid (pH 6.16, CUE 0.176).
+
+Fig. 2 | Global pattern of the two acidification pathways in cropland topsoil (0–30 cm) under SSP5-8.5. a, Nitrogen-driven ΔpH from equation (3) on cropland; blue-gray cells have ΔpH > 0 (low nitrogen input) and are marked by a matching swatch to the right of the color bar. b, Chemical SIC loss (equations (4) and (5)) and c, microbial SOC loss (equations (9) and (10)), both in Mg C per cropland hectare on acidifying cropland. d, Bivariate map of chemical and microbial loss, each classified into tertiles with numeric thresholds (Mg C ha⁻¹) on the legend. Indexed rectangles on panel d mark the regional insets for the Indus–Ganges plains (e) and the North China Plain (f). Panels e and f use a sequential scale of dominant-pathway hue (reddish-brown where chemical loss ≥ microbial loss; teal where microbial loss is larger) and combined-loss lightness, so the North China Plain reads as chemically dominated and land south of the Huaihe as microbially dominated. A thin dashed line at 33°N on panel f, labeled on the sea, marks the Qinling–Huaihe divide used in the text. Gray denotes land outside acidifying cropland.
+
+Fig. 3 | National, pH-class and scenario budgets of the two pathways (0–30 cm). a, Ten countries with the largest combined loss on acidifying cropland under SSP5-8.5 (equation (16)). Cropland-weighted acidifying areas (Mkm²) are China 1.14, India 1.78, the United States 1.50, Pakistan 0.24, Egypt 0.05, France 0.19, Turkey 0.25, Spain 0.15, Saudi Arabia 0.03 and Canada 0.51. b, Chemical and microbial losses by background topsoil pH class (< 6.5, 6.5–7.5, > 7.5). Cropland-weighted areas are 4.69, 2.72 and 2.40 Mkm². The dominant pathway is microbial on pH < 6.5 (82% of the class total; 0.09/0.42 Pg C chemical/microbial) and chemical on 6.5–7.5 (79%; 0.75/0.20) and pH > 7.5 (89%; 1.28/0.16). c, Global losses across SSPs; chemical whiskers show the approximate 10-fold SIC-model interval and microbial whiskers the slope × elasticity envelope (equation (11)). d, Combined losses of China, India and the United States across SSPs; within each scenario the three bars are China, India and the United States, left to right.
+
+Fig. 4 | Prior–observation tension and bounds on the microbial pathway. a, CUE–pH slopes: physiological prior (+0.03 pH⁻¹, red diamond and dashed line), Tao site OLS slope (95% bootstrap interval), multivariate cropland partial slope (95% interval from a 5° spatial block bootstrap) and nonparametric local slope near pH 5.7–6.7. b, Cropland partial slopes from the full model and with each covariate dropped (5° spatial block-bootstrap 95% intervals; n = 274,258 cells, about 1,355 effective samples). c, Microbial ΔSOC under the prior (−0.78 Pg C) and after substituting the site slope (+2.12 Pg C) or the cropland partial slope (+0.42 Pg C) (equation (14)); Combined net loss values on the panel are 2.90, 0.00 and 1.70 Pg C, respectively. d, Slope × elasticity grid of microbial ΔSOC under SSP5-8.5 (Pg C; negative = loss). e, Microbial ΔSOC by background pH class under the linear prior and four unimodal priors (equation (12)) with $\beta_{\mathrm{above}} = 0$ or −0.03; black ticks give net totals (−0.78, −0.55, −0.31, −0.44 and −0.11 Pg C). f, Committed microbial loss and the amount realized by 2050 under the linear-ramp solution of equation (13) for assumed turnover times $\tau\in\{20,50,100\}\,\mathrm{yr}$ (filled bars); open circles show the corresponding step-forcing upper bound. The realized fraction is $\phi_{\mathrm{ramp}}(\tau)=1-(\tau/T)(1-e^{-T/\tau})$ with $T=31$ yr (1.00, 0.49, 0.25 and 0.14 for the committed, 20, 50 and 100 yr bars; realized losses 0.78, 0.38, 0.20 and 0.11 Pg C). Whiskers on the ramp values show the slope × elasticity envelope.
+
+Fig. 5 | Robustness of the spatial slopes and of the cropland mask. a, Tao site pH–CUE slopes across strata with 95% bootstrap intervals. Sample sizes are 264 (all Tao sites), 15 (China region), 107 (cropland fraction > 0.30), 157 (cropland fraction ≤ 0.30) and 132 in each fertilizer-N half. b, Slopes on acidifying cropland cells of China, India and the United States with 95% intervals from a 2° spatial block bootstrap; cell counts are 18,778, 9,600 and 24,800. Solid line, zero; red dashed line, physiological prior (+0.03 pH⁻¹). c, Chemical and microbial losses as a function of the minimum cropland-fraction threshold (dashed line, 0.01). d, Left, SIC presence: carbonate-bearing fraction for all WoSIS profiles with paired pH and SIC (0.21; n = 91,278) and for Tao sites matched to WoSIS profiles within 0.5° (0.53; n = 169); right, Matched CUE–pH: regression on matched sites (slope −0.101 pH⁻¹, 95% confidence band) with the anchored prior (red dashed line).
+
+References
+
+1. Batjes, N. H. Total carbon and nitrogen in the soils of the world. Eur. J. Soil Sci. 47, 151–163 (1996). doi:10.1111/j.1365-2389.1996.tb01386.x
+
+2. Lal, R. Soil carbon sequestration impacts on global climate change and food security. Science 304, 1623–1627 (2004). doi:10.1126/science.1097396
+
+3. Friedlingstein, P. et al. Global Carbon Budget 2021. Earth Syst. Sci. Data 14, 1917–2005 (2022). doi:10.5194/essd-14-1917-2022
+
+4. Sanderman, J., Hengl, T. & Fiske, G. J. Soil carbon debt of 12,000 years of human land use. Proc. Natl Acad. Sci. USA 114, 9575–9580 (2017). doi:10.1073/pnas.1706103114
+
+5. Minasny, B. et al. Soil carbon 4 per mille. Geoderma 292, 59–86 (2017). doi:10.1016/j.geoderma.2017.01.002
+
+6. Galloway, J. N. et al. Transformation of the nitrogen cycle: recent trends, questions, and potential solutions. Science 320, 889–892 (2008). doi:10.1126/science.1136674
+
+7. Fowler, D. et al. The global nitrogen cycle in the twenty-first century. Phil. Trans. R. Soc. B 368, 20130164 (2013). doi:10.1098/rstb.2013.0164
+
+8. Guo, J. H. et al. Significant acidification in major Chinese croplands. Science 327, 1008–1010 (2010). doi:10.1126/science.1182570
+
+9. Tian, D. & Niu, S. A global analysis of soil acidification caused by nitrogen addition. Environ. Res. Lett. 10, 024019 (2015). doi:10.1088/1748-9326/10/2/024019
+
+10. Zamanian, K., Pustovoytov, K. & Kuzyakov, Y. Pedogenic carbonates: forms and formation processes. Earth-Sci. Rev. 157, 1–17 (2016). doi:10.1016/j.earscirev.2016.03.003
+
+11. Monger, H. C. et al. Sequestration of inorganic carbon in soil and groundwater. Geology 43, 375–378 (2015). doi:10.1130/G36449.1
+
+12. Kim, J. H., Jobbágy, E. G., Richter, D. D., Trumbore, S. E. & Jackson, R. B. Agricultural acceleration of soil carbonate weathering. Glob. Change Biol. 26, 5988–6002 (2020). doi:10.1111/gcb.15207
+
+13. Zamanian, K., Zarebanadkouki, M. & Kuzyakov, Y. Nitrogen fertilization raises CO₂ efflux from inorganic carbon: a global assessment. Glob. Change Biol. 24, 2810–2817 (2018). doi:10.1111/gcb.14148
+
+14. Raza, S. et al. Dramatic loss of inorganic carbon by nitrogen-induced soil acidification in Chinese croplands. Glob. Change Biol. 26, 3738–3751 (2020). doi:10.1111/gcb.15101
+
+15. Song, X. D. et al. Significant loss of soil inorganic carbon at the continental scale. Natl Sci. Rev. 9, nwab120 (2022). doi:10.1093/nsr/nwab120
+
+16. Slessarev, E. W. et al. Water balance creates a threshold in soil pH at the global scale. Nature 540, 567–569 (2016). doi:10.1038/nature20139
+
+17. Plaza, C. et al. Soil resources and element stocks in drylands to face global issues. Sci. Rep. 8, 13788 (2018). doi:10.1038/s41598-018-32229-0
+
+18. Huang, Y. et al. Size, distribution, and vulnerability of the global soil inorganic carbon. Science 384, 233–239 (2024). doi:10.1126/science.adi7918
+
+19. Schmidt, M. W. I. et al. Persistence of soil organic matter as an ecosystem property. Nature 478, 49–56 (2011). doi:10.1038/nature10386
+
+20. Lehmann, J. & Kleber, M. The contentious nature of soil organic matter. Nature 528, 60–68 (2015). doi:10.1038/nature16069
+
+21. Sinsabaugh, R. L., Manzoni, S., Moorhead, D. L. & Richter, A. Carbon use efficiency of microbial communities: stoichiometry, methodology and modelling. Ecol. Lett. 16, 930–939 (2013). doi:10.1111/ele.12113
+
+22. Manzoni, S., Taylor, P., Richter, A., Porporato, A. & Ågren, G. I. Environmental and stoichiometric controls on microbial carbon-use efficiency in soils. New Phytol. 196, 79–91 (2012). doi:10.1111/j.1469-8137.2012.04225.x
+
+23. Geyer, K. M., Kyker-Snowman, E., Grandy, A. S. & Frey, S. D. Microbial carbon use efficiency: accounting for population, community, and ecosystem-scale controls over the fate of metabolized organic matter. Biogeochemistry 127, 173–188 (2016). doi:10.1007/s10533-016-0191-y
+
+24. Sinsabaugh, R. L. et al. Stoichiometry of microbial carbon use efficiency in soils. Ecol. Monogr. 86, 172–189 (2016). doi:10.1890/15-2110.1
+
+25. Allison, S. D., Wallenstein, M. D. & Bradford, M. A. Soil-carbon response to warming dependent on microbial physiology. Nat. Geosci. 3, 336–340 (2010). doi:10.1038/ngeo846
+
+26. Wieder, W. R., Bonan, G. B. & Allison, S. D. Global soil carbon projections are improved by modelling microbial processes. Nat. Clim. Change 3, 909–912 (2013). doi:10.1038/nclimate1951
+
+27. Tao, F. et al. Microbial carbon use efficiency promotes global soil carbon storage. Nature 618, 981–985 (2023). doi:10.1038/s41586-023-06042-3
+
+28. Malik, A. A. et al. Land use driven change in soil pH affects microbial carbon cycling processes. Nat. Commun. 9, 3591 (2018). doi:10.1038/s41467-018-05980-1
+
+29. Fierer, N. & Jackson, R. B. The diversity and biogeography of soil bacterial communities. Proc. Natl Acad. Sci. USA 103, 626–631 (2006). doi:10.1073/pnas.0507535103
+
+30. Tedersoo, L. et al. Global diversity and geography of soil fungi. Science 346, 1256688 (2014). doi:10.1126/science.1256688
+
+31. Bahram, M. et al. Structure and function of the global topsoil microbiome. Nature 560, 233–237 (2018). doi:10.1038/s41586-018-0386-6
+
+32. Delgado-Baquerizo, M. et al. A global atlas of the dominant bacteria found in soil. Science 359, 320–325 (2018). doi:10.1126/science.aap9516
+
+33. Yu, K. et al. The biogeography of relative abundance of soil fungi versus bacteria in surface topsoil. Earth Syst. Sci. Data 14, 4339–4350 (2022). doi:10.5194/essd-14-4339-2022
+
+34. Patoine, G. et al. Drivers and trends of global soil microbial carbon over two decades. Nat. Commun. 13, 4195 (2022). doi:10.1038/s41467-022-31833-z
+
+35. Lavallee, J. M., Soong, J. L. & Cotrufo, M. F. Conceptualizing soil organic matter into particulate and mineral-associated forms to address global change in the 21st century. Glob. Change Biol. 26, 261–273 (2020). doi:10.1111/gcb.14859
+
+36. Cotrufo, M. F., Ranalli, M. G., Haddix, M. L., Six, J. & Lugato, E. Soil carbon storage informed by particulate and mineral-associated organic matter. Nat. Geosci. 12, 989–994 (2019). doi:10.1038/s41561-019-0484-6
+
+37. Georgiou, K. et al. Global stocks and capacity of mineral-associated soil organic carbon. Nat. Commun. 13, 3797 (2022). doi:10.1038/s41467-022-31540-9
+
+38. Kallenbach, C. M., Frey, S. D. & Grandy, A. S. Direct evidence for microbial-derived soil organic matter formation and its ecophysiological controls. Nat. Commun. 7, 13630 (2016). doi:10.1038/ncomms13630
+
+39. Liang, C., Amelung, W., Lehmann, J. & Kästner, M. Quantitative assessment of microbial necromass contribution to soil organic matter. Glob. Change Biol. 25, 3578–3590 (2019). doi:10.1111/gcb.14781
+
+40. Fu, H. et al. Fungal necromass carbon dominates global soil organic carbon storage. Glob. Change Biol. 31, e70413 (2025). doi:10.1111/gcb.70413
+
+41. Crowther, T. W. et al. Quantifying global soil carbon losses in response to warming. Nature 540, 104–108 (2016). doi:10.1038/nature20150
+
+42. He, Y. et al. Radiocarbon constraints imply reduced carbon uptake by soils during the 21st century. Science 353, 1419–1424 (2016). doi:10.1126/science.aad4273
+
+43. Shi, Z. et al. The age distribution of global soil carbon inferred from radiocarbon measurements. Nat. Geosci. 13, 555–559 (2020). doi:10.1038/s41561-020-0596-z
+
+44. Batjes, N. H., Ribeiro, E. & van Oostrum, A. Standardised soil profile data to support global mapping and modelling (WoSIS snapshot 2019). Earth Syst. Sci. Data 12, 299–320 (2020). doi:10.5194/essd-12-299-2020
+
+45. Poggio, L. et al. SoilGrids 2.0: producing soil information for the globe with quantified spatial uncertainty. SOIL 7, 217–240 (2021). doi:10.5194/soil-7-217-240
+
+46. Fick, S. E. & Hijmans, R. J. WorldClim 2: new 1-km spatial resolution climate surfaces for global land areas. Int. J. Climatol. 37, 4302–4315 (2017). doi:10.1002/joc.5086
+
+47. Stehfest, E. et al. Integrated Assessment of Global Environmental Change with IMAGE 3.0: Model Description and Policy Applications (PBL Netherlands Environmental Assessment Agency, The Hague, 2014).
+
+48. O'Neill, B. C. et al. The Scenario Model Intercomparison Project (ScenarioMIP) for CMIP6. Geosci. Model Dev. 9, 3461–3482 (2016). doi:10.5194/gmd-9-3461-2016
+
+49. Frieler, K. et al. Assessing the impacts of 1.5 °C global warming – simulation protocol of the Inter-Sectoral Impact Model Intercomparison Project (ISIMIP2b). Geosci. Model Dev. 10, 4321–4345 (2017). doi:10.5194/gmd-10-4321-2017
+
+50. Lange, S. Trend-preserving bias adjustment and statistical downscaling with ISIMIP3BASD (v1.0). Geosci. Model Dev. 12, 3055–3070 (2019). doi:10.5194/gmd-12-3055-2019
+
+51. Yu, K. A global map of relative abundance of soil fungi and bacteria in top surface soil. figshare https://doi.org/10.6084/m9.figshare.19556419 (2022).
+
+52. Patoine, G. et al. Drivers and trends of global soil microbial carbon over two decades: data and code. Zenodo https://doi.org/10.5281/zenodo.6645922 (2022).
+
+53. Tao, F. et al. Data and code for: Microbial carbon use efficiency promotes global soil carbon storage. Zenodo https://doi.org/10.5281/zenodo.7676632 (2023).
+
+54. Jones, D. L., Cooledge, E. C., Hoyle, F. C., Griffiths, R. I. & Murphy, D. V. pH and exchangeable aluminum are major regulators of microbial energy flow and carbon use efficiency in soil microbial communities. Soil Biol. Biochem. 138, 107584 (2019). doi:10.1016/j.soilbio.2019.107584
+
+55. Horn, E. L., Cooledge, E. C., Jones, D. L., Hoyle, F. C., Brailsford, F. L. & Murphy, D. V. Addition of base cations increases microbial carbon use efficiency and biomass in acidic soils. Soil Biol. Biochem. 161, 108392 (2021). doi:10.1016/j.soilbio.2021.108392
+
+56. Schroeder, J. et al. Liming effects on microbial carbon use efficiency and its potential consequences for soil organic carbon stocks. Soil Biol. Biochem. 191, 109342 (2024). doi:10.1016/j.soilbio.2024.109342
+
+57. Moran-Rodas, V. E., Joergensen, R. G. & Wachendorf, C. Does liming improve microbial carbon use efficiency after maize litter addition in a tropical acidic soil? Biol. Fertil. Soils 59, 619–627 (2023). doi:10.1007/s00374-023-01722-8
+
+58. Li, T. et al. Enhanced carbon acquisition and use efficiency alleviate microbial carbon relative to nitrogen limitation under soil acidification. Ecol. Process. 10, 32 (2021). doi:10.1186/s13717-021-00309-1
+
+59. Künsch, H. R. The jackknife and the bootstrap for general stationary observations. Ann. Stat. 17, 1217–1241 (1989). doi:10.1214/aos/1176347265
+
+60. Ladha, J. K., Reddy, C. K., Padre, A. T. & van Kessel, C. Role of nitrogen fertilization in sustaining organic matter in cultivated soils. J. Environ. Qual. 40, 1756–1766 (2011). doi:10.2134/jeq2011.0064
+
+61. Janssens, I. A. et al. Reduction of forest soil respiration in response to nitrogen deposition. Nat. Geosci. 3, 315–322 (2010). doi:10.1038/ngeo844

@@ -1,0 +1,18 @@
+{
+  "wosis_v7_n": 174092,
+  "wosis_sic_pos": 19440,
+  "wosis_sic_zero": 71838,
+  "tao_meta_n": 295,
+  "tao_meta_cue_ph_n": 264,
+  "yu_n": 3224,
+  "yu_ph_joined_n": 3224,
+  "mbc_n": 762,
+  "mbc_ph_joined_n": 762,
+  "ph_join": "parent 10' pH, 0.75\u00b0 nearest-land-cell threshold",
+  "sources": {
+    "wosis": "soil_global/data/points_v7_qc.csv",
+    "tao": "cue_meta.mat meta_site_info cols lon,lat,CUE,pH = 1,2,7,10",
+    "yu": "data_raw/yu2022_fb/fung_pro_data.csv",
+    "patoine": "data_aligned/mbc_patoine2022_points.npz"
+  }
+}

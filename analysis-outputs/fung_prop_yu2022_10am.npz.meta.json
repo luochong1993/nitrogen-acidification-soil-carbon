@@ -1,0 +1,14 @@
+{
+  "source": "Yu et al. 2022 ESSD; figshare 10.6084/m9.figshare.19556419 via Wayback 20250704",
+  "src_file": "/workspace/soil_microbe/data_raw/yu2022_fb/pro_fun_mean_boot.tif",
+  "definition": "fungal proportion = fungi/(fungi+bacteria)",
+  "native_res_deg": 0.01,
+  "align": "average reproject to soil_global 10arcmin",
+  "n_land": 551218,
+  "finite": 550284,
+  "match_frac": 0.9983055705728042,
+  "min": 0.0440787672996521,
+  "max": 0.33292728662490845,
+  "mean": 0.1776140183210373,
+  "out": "/workspace/soil_microbe/data_aligned/fung_prop_yu2022_10am.npz"
+}

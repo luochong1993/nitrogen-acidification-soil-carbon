@@ -1,0 +1,14 @@
+{
+  "source": "Tao et al. 2023 Nature; Zenodo 10.5281/zenodo.7676632",
+  "file_para": "grid_para_result_...cross_valid_0_1.csv",
+  "definition": "mic_cue = kp[:,20]*(0.7-0.01)+0.01 (PRODA matrix_fun.m)",
+  "para_name_index": 20,
+  "grid_native": "CESM2 ~0.47x0.625 deg valid land pixels (n=45230)",
+  "align": "nearest-neighbor on unit sphere to soil_global 10arcmin land centers; max angular distance 1.5 deg",
+  "n_land": 551218,
+  "n_matched": 518835,
+  "cue_min": 0.07267769426107407,
+  "cue_max": 0.5183914303779602,
+  "cue_mean": 0.29601624608039856,
+  "out": "/workspace/soil_microbe/data_aligned/cue_tao2023_10am.npz"
+}

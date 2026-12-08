@@ -1,0 +1,752 @@
+{
+  "version": "v02",
+  "generated": "2026-11-03 Asia/Shanghai",
+  "headline_definition": "cropland (ISIMIP IMAGE crop fraction fr>0.01 from parent Nin_*.npz) \u2229 acidifying (\u0394pH<0 from parent ens_maps)",
+  "assumptions": {
+    "chemical_SIC": "Parent N_loss_*; positive loss=\u2212N_loss. Not re-modelled.",
+    "pH_CUE_mechanistic_prior": "Malik-direction positive CUE vs pH; slopes low/mid/high = 0.015/0.03/0.05 CUE per pH unit. Raw Tao-grid spatial OLS is negative (confounded) \u2014 SI only.",
+    "CUE_to_SOC": "\u0394SOC/SOC=\u03b5\u00d7(\u0394CUE/CUE); mid \u03b5=MAT-partial dlnSOC/dlnCUE=1.005; sens \u03b5\u2208{0.5, mid, 1.5}. Not joint N\u00d7climate simulation.",
+    "fungi": "Yu2022 fungal proportion aligned; spatial OLS slope=-0.0233/pH. \u0394fung=slope\u00d7\u0394pH. Used for co-variation with MAOC/POC and acidification\u2192F:B maps; headline Pg still CUE-mediated (no separate fungi\u2192SOC elasticity invented).",
+    "necromass_Fu2025": "No raster. Fu2025 abstract: lower pH associated with higher FNC/BNC/LPC (spatial \u2202necromass/\u2202pH<0) \u2014 does NOT provide necromass-loss under acidification. See notes/fu2025_necromass_lit_sensitivity.md. No Pg invented.",
+    "MAOC_POC": "Parent ensemble dMA/dPO reused for associative comparison only.",
+    "uncertainty": "Microbial: slope\u00d7\u03b5 grid. Chemical: parent. Reported separately."
+  },
+  "pH_CUE_fungi_obs": {
+    "fung_prop_ols_vs_ph": {
+      "slope": -0.023346853865596488,
+      "intercept": 0.3248285853946833,
+      "r": -0.5171133752311647,
+      "p": 0.0,
+      "se": 0.00012220206468287407,
+      "n": 518321
+    },
+    "cue_vs_fung_prop": {
+      "slope": 0.4057494694518298,
+      "intercept": 0.2231404283316748,
+      "r": 0.33569686766680823,
+      "p": 0.0,
+      "se": 0.0036004113205345624,
+      "n": 518321
+    },
+    "present_stocks_logMA_vs_cue": {
+      "slope": 4.597400577858867,
+      "intercept": 2.1880162162843453,
+      "r": 0.43132880914202953,
+      "p": 0.0,
+      "se": 0.030409448412104925,
+      "n": 518835
+    },
+    "present_stocks_logPO_vs_cue": {
+      "slope": 4.733186729155724,
+      "intercept": 1.1324130819826541,
+      "r": 0.42181127185929007,
+      "p": 0.0,
+      "se": 0.032173298403789005,
+      "n": 518835
+    },
+    "present_stocks_logMA_vs_fung": {
+      "slope": 6.52106243285113,
+      "intercept": 2.3288126556670043,
+      "r": 0.46982417679090926,
+      "p": 0.0,
+      "se": 0.038746278230394365,
+      "n": 550284
+    },
+    "present_stocks_logPO_vs_fung": {
+      "slope": 8.562292537757443,
+      "intercept": 0.9786827526805262,
+      "r": 0.6207812695840399,
+      "p": 0.0,
+      "se": 0.03419502255543817,
+      "n": 550284
+    },
+    "MA_frac_vs_cue": {
+      "slope": -0.04267450886401945,
+      "intercept": 0.7328311431923238,
+      "r": -0.02632005960269201,
+      "p": 8.47057438513964e-17,
+      "se": 0.005125491601492994,
+      "n": 518321
+    },
+    "MA_frac_vs_fung": {
+      "slope": -0.45306044120222344,
+      "intercept": 0.8015845883731084,
+      "r": -0.23133403622032322,
+      "p": 0.0,
+      "se": 0.006025286731685535,
+      "n": 518321
+    }
+  },
+  "elasticity": {
+    "mid_MAT_partial": 1.004885766552873,
+    "sens": [
+      0.5,
+      1.004885766552873,
+      1.5
+    ]
+  },
+  "Malik_slope_sens": {
+    "low": 0.015,
+    "mid": 0.03,
+    "high": 0.05
+  },
+  "by_SSP": {
+    "126": {
+      "label": "SSP1-2.6",
+      "masks": {
+        "cropland_fr_gt_0.01_n": 265787,
+        "acidifying_n": 194353,
+        "headline_crop_x_acid_n": 76629,
+        "headline_area_Mkm2": 23.330567556525644,
+        "dual_hit_n": 57921,
+        "dual_hit_area_Mkm2": 17.39587107196404,
+        "dual_hit_land_SI_area_Mkm2": 20.518675071385204
+      },
+      "headline_crop_x_acid": {
+        "chemical_SIC_loss_0_30_Pg": 0.6002760983346683,
+        "chemical_SIC_loss_0_200_Pg": 4.458138110646948,
+        "microbial_dSOC_0_30_Pg_central": -1.4699186621718,
+        "microbial_dSOC_0_30_Pg_sens_low": -3.6569297503689415,
+        "microbial_dSOC_0_30_Pg_sens_high": -0.3656929750368942,
+        "dcue_mean": -0.004020276616016303,
+        "dph_mean": -0.13273137731565243,
+        "dfung_prop_mean": 0.0030992700264376822,
+        "parent_dMAOC_Pg": -4.331202499182707,
+        "parent_dPOC_Pg": -1.2181994227434216,
+        "dual_hit_microbial_dSOC_Pg": -1.1621786904208686,
+        "dual_hit_chemical_SIC_loss_0_30_Pg": 0.5957210237783197
+      },
+      "SI_contrast": {
+        "all_land_microbial_dSOC_Pg": 11.43894318261888,
+        "crop_only_microbial_dSOC_Pg": 6.614867262608458,
+        "acid_only_microbial_dSOC_Pg": -4.088844015681594,
+        "all_land_chemical_SIC_loss_0_30_Pg": 1.600037345612529,
+        "note": "All-land includes alkalinizing cells (Huang intercept); not Abstract headline."
+      },
+      "sensitivity_grid": {
+        "low_eps_low": {
+          "slope": 0.015,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -0.3656929750368942,
+          "headline_area_Mkm2": 22.994627797828468,
+          "all_land_microbial_dSOC_Pg": 2.845831726191788,
+          "crop_only_microbial_dSOC_Pg": 1.645676424818883,
+          "acid_only_microbial_dSOC_Pg": -1.017241001857313
+        },
+        "low_eps_mid": {
+          "slope": 0.015,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -0.7349593310859,
+          "headline_area_Mkm2": 22.994627797828468,
+          "all_land_microbial_dSOC_Pg": 5.71947159130944,
+          "crop_only_microbial_dSOC_Pg": 3.307433631304229,
+          "acid_only_microbial_dSOC_Pg": -2.044422007840797
+        },
+        "low_eps_high": {
+          "slope": 0.015,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -1.0970789251106825,
+          "headline_area_Mkm2": 22.994627797828468,
+          "all_land_microbial_dSOC_Pg": 8.537495178575362,
+          "crop_only_microbial_dSOC_Pg": 4.937029274456649,
+          "acid_only_microbial_dSOC_Pg": -3.0517230055719398
+        },
+        "mid_eps_low": {
+          "slope": 0.03,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -0.7313859500737884,
+          "headline_area_Mkm2": 22.994627797828468,
+          "all_land_microbial_dSOC_Pg": 5.691663452383576,
+          "crop_only_microbial_dSOC_Pg": 3.291352849637766,
+          "acid_only_microbial_dSOC_Pg": -2.034482003714626
+        },
+        "mid_eps_mid": {
+          "slope": 0.03,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -1.4699186621718,
+          "headline_area_Mkm2": 22.994627797828468,
+          "all_land_microbial_dSOC_Pg": 11.43894318261888,
+          "crop_only_microbial_dSOC_Pg": 6.614867262608458,
+          "acid_only_microbial_dSOC_Pg": -4.088844015681594
+        },
+        "mid_eps_high": {
+          "slope": 0.03,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -2.194157850221365,
+          "headline_area_Mkm2": 22.994627797828468,
+          "all_land_microbial_dSOC_Pg": 17.074990357150725,
+          "crop_only_microbial_dSOC_Pg": 9.874058548913299,
+          "acid_only_microbial_dSOC_Pg": -6.1034460111438795
+        },
+        "high_eps_low": {
+          "slope": 0.05,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -1.2189765834563142,
+          "headline_area_Mkm2": 22.994627797828468,
+          "all_land_microbial_dSOC_Pg": 9.486105753972627,
+          "crop_only_microbial_dSOC_Pg": 5.485588082729611,
+          "acid_only_microbial_dSOC_Pg": -3.390803339524377
+        },
+        "high_eps_mid": {
+          "slope": 0.05,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -2.4498644369530003,
+          "headline_area_Mkm2": 22.994627797828468,
+          "all_land_microbial_dSOC_Pg": 19.0649053043648,
+          "crop_only_microbial_dSOC_Pg": 11.024778771014098,
+          "acid_only_microbial_dSOC_Pg": -6.814740026135991
+        },
+        "high_eps_high": {
+          "slope": 0.05,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -3.6569297503689415,
+          "headline_area_Mkm2": 22.994627797828468,
+          "all_land_microbial_dSOC_Pg": 28.45831726191788,
+          "crop_only_microbial_dSOC_Pg": 16.45676424818883,
+          "acid_only_microbial_dSOC_Pg": -10.172410018573132
+        }
+      },
+      "hotspots_on_dual_headline": {
+        "India": {
+          "area_Mkm2": 2.693611464932773,
+          "microbial_dSOC_Pg": -0.28637812834391285,
+          "chemical_SIC_loss_0_30_Pg": 0.15755258403408737
+        },
+        "N_China_NCP": {
+          "area_Mkm2": 0.7319673772517854,
+          "microbial_dSOC_Pg": -0.038335087509289135,
+          "chemical_SIC_loss_0_30_Pg": 0.09026417418425554
+        },
+        "Europe": {
+          "area_Mkm2": 0.7587611215645497,
+          "microbial_dSOC_Pg": -0.05452423435593704,
+          "chemical_SIC_loss_0_30_Pg": 0.10508320121239378
+        },
+        "US_Midwest": {
+          "area_Mkm2": 0.3584922402103333,
+          "microbial_dSOC_Pg": -0.014887349280459327,
+          "chemical_SIC_loss_0_30_Pg": 0.012787670541613205
+        },
+        "SE_Asia": {
+          "area_Mkm2": 0.6817964165816836,
+          "microbial_dSOC_Pg": -0.04324761305378752,
+          "chemical_SIC_loss_0_30_Pg": 0.007082785853853787
+        }
+      },
+      "MAOC_POC_explanation": {
+        "spearman_dcue_dMA": -0.1204943084908881,
+        "spearman_dcue_dPO": -0.0979127283309929,
+        "spearman_dfung_dMA": 0.12059922260410855,
+        "spearman_dfung_dPO": 0.09805096548361178,
+        "gap": "Parent dMA/dPO are climate+edaphic ensemble deltas, not N-acidification-only. Correlations with N-driven \u0394CUE/\u0394fung are associative, not causal attribution."
+      }
+    },
+    "245": {
+      "label": "SSP2-4.5",
+      "masks": {
+        "cropland_fr_gt_0.01_n": 276000,
+        "acidifying_n": 180359,
+        "headline_crop_x_acid_n": 69327,
+        "headline_area_Mkm2": 21.164611920627824,
+        "dual_hit_n": 51802,
+        "dual_hit_area_Mkm2": 15.570138807595637,
+        "dual_hit_land_SI_area_Mkm2": 18.524958960628823
+      },
+      "headline_crop_x_acid": {
+        "chemical_SIC_loss_0_30_Pg": 0.6691471206390265,
+        "chemical_SIC_loss_0_200_Pg": 4.748162797427337,
+        "microbial_dSOC_0_30_Pg_central": -1.624106234524766,
+        "microbial_dSOC_0_30_Pg_sens_low": -4.040524526723188,
+        "microbial_dSOC_0_30_Pg_sens_high": -0.40405245267231876,
+        "dcue_mean": -0.005147311829289301,
+        "dph_mean": -0.1697507929250347,
+        "dfung_prop_mean": 0.003963908200135148,
+        "parent_dMAOC_Pg": -5.046014994572035,
+        "parent_dPOC_Pg": -1.5602748673974014,
+        "dual_hit_microbial_dSOC_Pg": -1.2864816543720046,
+        "dual_hit_chemical_SIC_loss_0_30_Pg": 0.6614997171578761
+      },
+      "SI_contrast": {
+        "all_land_microbial_dSOC_Pg": 19.714535514411125,
+        "crop_only_microbial_dSOC_Pg": 11.014048897888948,
+        "acid_only_microbial_dSOC_Pg": -4.328089586318863,
+        "all_land_chemical_SIC_loss_0_30_Pg": 1.83714039547721,
+        "note": "All-land includes alkalinizing cells (Huang intercept); not Abstract headline."
+      },
+      "sensitivity_grid": {
+        "low_eps_low": {
+          "slope": 0.015,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -0.40405245267231876,
+          "headline_area_Mkm2": 20.795111029443678,
+          "all_land_microbial_dSOC_Pg": 4.904670802045296,
+          "crop_only_microbial_dSOC_Pg": 2.740124615276217,
+          "acid_only_microbial_dSOC_Pg": -1.0767615908138986
+        },
+        "low_eps_mid": {
+          "slope": 0.015,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -0.812053117262383,
+          "headline_area_Mkm2": 20.795111029443678,
+          "all_land_microbial_dSOC_Pg": 9.857267757205562,
+          "crop_only_microbial_dSOC_Pg": 5.507024448944474,
+          "acid_only_microbial_dSOC_Pg": -2.1640447931594315
+        },
+        "low_eps_high": {
+          "slope": 0.015,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -1.2121573580169562,
+          "headline_area_Mkm2": 20.795111029443678,
+          "all_land_microbial_dSOC_Pg": 14.714012406135888,
+          "crop_only_microbial_dSOC_Pg": 8.220373845828648,
+          "acid_only_microbial_dSOC_Pg": -3.2302847724416965
+        },
+        "mid_eps_low": {
+          "slope": 0.03,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -0.8081049053446375,
+          "headline_area_Mkm2": 20.795111029443678,
+          "all_land_microbial_dSOC_Pg": 9.809341604090593,
+          "crop_only_microbial_dSOC_Pg": 5.480249230552434,
+          "acid_only_microbial_dSOC_Pg": -2.153523181627797
+        },
+        "mid_eps_mid": {
+          "slope": 0.03,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -1.624106234524766,
+          "headline_area_Mkm2": 20.795111029443678,
+          "all_land_microbial_dSOC_Pg": 19.714535514411125,
+          "crop_only_microbial_dSOC_Pg": 11.014048897888948,
+          "acid_only_microbial_dSOC_Pg": -4.328089586318863
+        },
+        "mid_eps_high": {
+          "slope": 0.03,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -2.4243147160339125,
+          "headline_area_Mkm2": 20.795111029443678,
+          "all_land_microbial_dSOC_Pg": 29.428024812271776,
+          "crop_only_microbial_dSOC_Pg": 16.440747691657297,
+          "acid_only_microbial_dSOC_Pg": -6.460569544883393
+        },
+        "high_eps_low": {
+          "slope": 0.05,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -1.3468415089077297,
+          "headline_area_Mkm2": 20.795111029443678,
+          "all_land_microbial_dSOC_Pg": 16.348902673484325,
+          "crop_only_microbial_dSOC_Pg": 9.13374871758739,
+          "acid_only_microbial_dSOC_Pg": -3.5892053027129966
+        },
+        "high_eps_mid": {
+          "slope": 0.05,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -2.706843724207943,
+          "headline_area_Mkm2": 20.795111029443678,
+          "all_land_microbial_dSOC_Pg": 32.857559190685215,
+          "crop_only_microbial_dSOC_Pg": 18.356748163148247,
+          "acid_only_microbial_dSOC_Pg": -7.213482643864771
+        },
+        "high_eps_high": {
+          "slope": 0.05,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -4.040524526723188,
+          "headline_area_Mkm2": 20.795111029443678,
+          "all_land_microbial_dSOC_Pg": 49.046708020452975,
+          "crop_only_microbial_dSOC_Pg": 27.401246152762166,
+          "acid_only_microbial_dSOC_Pg": -10.767615908138989
+        }
+      },
+      "hotspots_on_dual_headline": {
+        "India": {
+          "area_Mkm2": 2.83746895075374,
+          "microbial_dSOC_Pg": -0.36941061594323604,
+          "chemical_SIC_loss_0_30_Pg": 0.269690490011793
+        },
+        "N_China_NCP": {
+          "area_Mkm2": 0.6090765749816577,
+          "microbial_dSOC_Pg": -0.034315447604983354,
+          "chemical_SIC_loss_0_30_Pg": 0.07933042686826189
+        },
+        "Europe": {
+          "area_Mkm2": 0.5785457690951361,
+          "microbial_dSOC_Pg": -0.04509973711340205,
+          "chemical_SIC_loss_0_30_Pg": 0.09404879300852649
+        },
+        "US_Midwest": {
+          "area_Mkm2": 0.12790444986342744,
+          "microbial_dSOC_Pg": -0.006536885100676584,
+          "chemical_SIC_loss_0_30_Pg": 0.004547479416680733
+        },
+        "SE_Asia": {
+          "area_Mkm2": 0.4263130398969968,
+          "microbial_dSOC_Pg": -0.027062743746971846,
+          "chemical_SIC_loss_0_30_Pg": 0.004367355840783911
+        }
+      },
+      "MAOC_POC_explanation": {
+        "spearman_dcue_dMA": -0.12133594735629935,
+        "spearman_dcue_dPO": -0.10333931890004976,
+        "spearman_dfung_dMA": 0.12142444480773099,
+        "spearman_dfung_dPO": 0.10344954679309352,
+        "gap": "Parent dMA/dPO are climate+edaphic ensemble deltas, not N-acidification-only. Correlations with N-driven \u0394CUE/\u0394fung are associative, not causal attribution."
+      }
+    },
+    "370": {
+      "label": "SSP3-7.0",
+      "masks": {
+        "cropland_fr_gt_0.01_n": 275615,
+        "acidifying_n": 172414,
+        "headline_crop_x_acid_n": 63799,
+        "headline_area_Mkm2": 19.50880035184497,
+        "dual_hit_n": 48904,
+        "dual_hit_area_Mkm2": 14.712283460855506,
+        "dual_hit_land_SI_area_Mkm2": 17.542727062469385
+      },
+      "headline_crop_x_acid": {
+        "chemical_SIC_loss_0_30_Pg": 0.8452479437628395,
+        "chemical_SIC_loss_0_200_Pg": 5.928898163276206,
+        "microbial_dSOC_0_30_Pg_central": -1.8515214501492654,
+        "microbial_dSOC_0_30_Pg_sens_low": -4.60629832707419,
+        "microbial_dSOC_0_30_Pg_sens_high": -0.460629832707419,
+        "dcue_mean": -0.0065319001941594795,
+        "dph_mean": -0.21491645481679408,
+        "dfung_prop_mean": 0.005018558777137168,
+        "parent_dMAOC_Pg": -4.5141413728037945,
+        "parent_dPOC_Pg": -1.5408879170095477,
+        "dual_hit_microbial_dSOC_Pg": -1.4794499260171237,
+        "dual_hit_chemical_SIC_loss_0_30_Pg": 0.8329834277193131
+      },
+      "SI_contrast": {
+        "all_land_microbial_dSOC_Pg": 29.62214785616816,
+        "crop_only_microbial_dSOC_Pg": 15.415518531646299,
+        "acid_only_microbial_dSOC_Pg": -4.321520400728215,
+        "all_land_chemical_SIC_loss_0_30_Pg": 2.0997370667957864,
+        "note": "All-land includes alkalinizing cells (Huang intercept); not Abstract headline."
+      },
+      "sensitivity_grid": {
+        "low_eps_low": {
+          "slope": 0.015,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -0.460629832707419,
+          "headline_area_Mkm2": 19.084263192822817,
+          "all_land_microbial_dSOC_Pg": 7.369531155213543,
+          "crop_only_microbial_dSOC_Pg": 3.8351420242838112,
+          "acid_only_microbial_dSOC_Pg": -1.0751272792808617
+        },
+        "low_eps_mid": {
+          "slope": 0.015,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -0.9257607250746327,
+          "headline_area_Mkm2": 19.084263192822817,
+          "all_land_microbial_dSOC_Pg": 14.81107392808408,
+          "crop_only_microbial_dSOC_Pg": 7.7077592658231495,
+          "acid_only_microbial_dSOC_Pg": -2.1607602003641073
+        },
+        "low_eps_high": {
+          "slope": 0.015,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -1.3818894981222567,
+          "headline_area_Mkm2": 19.084263192822817,
+          "all_land_microbial_dSOC_Pg": 22.108593465640627,
+          "crop_only_microbial_dSOC_Pg": 11.505426072851433,
+          "acid_only_microbial_dSOC_Pg": -3.225381837842585
+        },
+        "mid_eps_low": {
+          "slope": 0.03,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -0.921259665414838,
+          "headline_area_Mkm2": 19.084263192822817,
+          "all_land_microbial_dSOC_Pg": 14.739062310427085,
+          "crop_only_microbial_dSOC_Pg": 7.6702840485676225,
+          "acid_only_microbial_dSOC_Pg": -2.1502545585617234
+        },
+        "mid_eps_mid": {
+          "slope": 0.03,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -1.8515214501492654,
+          "headline_area_Mkm2": 19.084263192822817,
+          "all_land_microbial_dSOC_Pg": 29.62214785616816,
+          "crop_only_microbial_dSOC_Pg": 15.415518531646299,
+          "acid_only_microbial_dSOC_Pg": -4.321520400728215
+        },
+        "mid_eps_high": {
+          "slope": 0.03,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -2.7637789962445134,
+          "headline_area_Mkm2": 19.084263192822817,
+          "all_land_microbial_dSOC_Pg": 44.217186931281255,
+          "crop_only_microbial_dSOC_Pg": 23.010852145702867,
+          "acid_only_microbial_dSOC_Pg": -6.45076367568517
+        },
+        "high_eps_low": {
+          "slope": 0.05,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -1.5354327756913968,
+          "headline_area_Mkm2": 19.084263192822817,
+          "all_land_microbial_dSOC_Pg": 24.56510385071181,
+          "crop_only_microbial_dSOC_Pg": 12.783806747612706,
+          "acid_only_microbial_dSOC_Pg": -3.5837575976028733
+        },
+        "high_eps_mid": {
+          "slope": 0.05,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -3.085869083582109,
+          "headline_area_Mkm2": 19.084263192822817,
+          "all_land_microbial_dSOC_Pg": 49.37024642694694,
+          "crop_only_microbial_dSOC_Pg": 25.692530886077165,
+          "acid_only_microbial_dSOC_Pg": -7.202534001213691
+        },
+        "high_eps_high": {
+          "slope": 0.05,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -4.60629832707419,
+          "headline_area_Mkm2": 19.084263192822817,
+          "all_land_microbial_dSOC_Pg": 73.69531155213542,
+          "crop_only_microbial_dSOC_Pg": 38.351420242838124,
+          "acid_only_microbial_dSOC_Pg": -10.751272792808619
+        }
+      },
+      "hotspots_on_dual_headline": {
+        "India": {
+          "area_Mkm2": 2.986746492945522,
+          "microbial_dSOC_Pg": -0.46717585775334053,
+          "chemical_SIC_loss_0_30_Pg": 0.40898068306479013
+        },
+        "N_China_NCP": {
+          "area_Mkm2": 0.6959280180230173,
+          "microbial_dSOC_Pg": -0.0526647685760627,
+          "chemical_SIC_loss_0_30_Pg": 0.11046294924242908
+        },
+        "Europe": {
+          "area_Mkm2": 0.4562745417232049,
+          "microbial_dSOC_Pg": -0.03487616297995243,
+          "chemical_SIC_loss_0_30_Pg": 0.08314935926657274
+        },
+        "US_Midwest": {
+          "area_Mkm2": 0.04249208541319954,
+          "microbial_dSOC_Pg": -0.0021793958651229175,
+          "chemical_SIC_loss_0_30_Pg": 0.002348929118531875
+        },
+        "SE_Asia": {
+          "area_Mkm2": 0.31803795191624445,
+          "microbial_dSOC_Pg": -0.01952717866125676,
+          "chemical_SIC_loss_0_30_Pg": 0.003307686671565946
+        }
+      },
+      "MAOC_POC_explanation": {
+        "spearman_dcue_dMA": -0.16405421230234107,
+        "spearman_dcue_dPO": -0.1444804691242242,
+        "spearman_dfung_dMA": 0.164261157757786,
+        "spearman_dfung_dPO": 0.14461401619455735,
+        "gap": "Parent dMA/dPO are climate+edaphic ensemble deltas, not N-acidification-only. Correlations with N-driven \u0394CUE/\u0394fung are associative, not causal attribution."
+      }
+    },
+    "585": {
+      "label": "SSP5-8.5",
+      "masks": {
+        "cropland_fr_gt_0.01_n": 276653,
+        "acidifying_n": 165893,
+        "headline_crop_x_acid_n": 62866,
+        "headline_area_Mkm2": 19.304975308944286,
+        "dual_hit_n": 46288,
+        "dual_hit_area_Mkm2": 13.929772342949267,
+        "dual_hit_land_SI_area_Mkm2": 16.660214724395757
+      },
+      "headline_crop_x_acid": {
+        "chemical_SIC_loss_0_30_Pg": 0.8854553652181932,
+        "chemical_SIC_loss_0_200_Pg": 6.064526794883858,
+        "microbial_dSOC_0_30_Pg_central": -2.045519105878917,
+        "microbial_dSOC_0_30_Pg_sens_low": -5.088934419122579,
+        "microbial_dSOC_0_30_Pg_sens_high": -0.5088934419122579,
+        "dcue_mean": -0.007345505740708317,
+        "dph_mean": -0.2415659317633146,
+        "dfung_prop_mean": 0.005640964979997899,
+        "parent_dMAOC_Pg": -4.043319204293805,
+        "parent_dPOC_Pg": -1.5071862422585103,
+        "dual_hit_microbial_dSOC_Pg": -1.596335573210118,
+        "dual_hit_chemical_SIC_loss_0_30_Pg": 0.8731688694680098
+      },
+      "SI_contrast": {
+        "all_land_microbial_dSOC_Pg": 36.600792949240066,
+        "crop_only_microbial_dSOC_Pg": 17.80364152721982,
+        "acid_only_microbial_dSOC_Pg": -4.10042597168876,
+        "all_land_chemical_SIC_loss_0_30_Pg": 2.167896606331709,
+        "note": "All-land includes alkalinizing cells (Huang intercept); not Abstract headline."
+      },
+      "sensitivity_grid": {
+        "low_eps_low": {
+          "slope": 0.015,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -0.5088934419122579,
+          "headline_area_Mkm2": 18.886345745815834,
+          "all_land_microbial_dSOC_Pg": 9.105709864613324,
+          "crop_only_microbial_dSOC_Pg": 4.429270002572741,
+          "acid_only_microbial_dSOC_Pg": -1.020122412957128
+        },
+        "low_eps_mid": {
+          "slope": 0.015,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -1.0227595529394584,
+          "headline_area_Mkm2": 18.886345745815834,
+          "all_land_microbial_dSOC_Pg": 18.300396474620033,
+          "crop_only_microbial_dSOC_Pg": 8.90182076360991,
+          "acid_only_microbial_dSOC_Pg": -2.05021298584438
+        },
+        "low_eps_high": {
+          "slope": 0.015,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -1.5266803257367734,
+          "headline_area_Mkm2": 18.886345745815834,
+          "all_land_microbial_dSOC_Pg": 27.317129593839976,
+          "crop_only_microbial_dSOC_Pg": 13.287810007718223,
+          "acid_only_microbial_dSOC_Pg": -3.0603672388713847
+        },
+        "mid_eps_low": {
+          "slope": 0.03,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -1.0177868838245159,
+          "headline_area_Mkm2": 18.886345745815834,
+          "all_land_microbial_dSOC_Pg": 18.211419729226648,
+          "crop_only_microbial_dSOC_Pg": 8.858540005145482,
+          "acid_only_microbial_dSOC_Pg": -2.040244825914256
+        },
+        "mid_eps_mid": {
+          "slope": 0.03,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -2.045519105878917,
+          "headline_area_Mkm2": 18.886345745815834,
+          "all_land_microbial_dSOC_Pg": 36.600792949240066,
+          "crop_only_microbial_dSOC_Pg": 17.80364152721982,
+          "acid_only_microbial_dSOC_Pg": -4.10042597168876
+        },
+        "mid_eps_high": {
+          "slope": 0.03,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -3.0533606514735467,
+          "headline_area_Mkm2": 18.886345745815834,
+          "all_land_microbial_dSOC_Pg": 54.63425918767995,
+          "crop_only_microbial_dSOC_Pg": 26.575620015436446,
+          "acid_only_microbial_dSOC_Pg": -6.1207344777427695
+        },
+        "high_eps_low": {
+          "slope": 0.05,
+          "eps": 0.5,
+          "headline_microbial_dSOC_Pg": -1.6963114730408595,
+          "headline_area_Mkm2": 18.886345745815834,
+          "all_land_microbial_dSOC_Pg": 30.35236621537775,
+          "crop_only_microbial_dSOC_Pg": 14.764233341909138,
+          "acid_only_microbial_dSOC_Pg": -3.400408043190427
+        },
+        "high_eps_mid": {
+          "slope": 0.05,
+          "eps": 1.004885766552873,
+          "headline_microbial_dSOC_Pg": -3.4091985097981947,
+          "headline_area_Mkm2": 18.886345745815834,
+          "all_land_microbial_dSOC_Pg": 61.001321582066794,
+          "crop_only_microbial_dSOC_Pg": 29.6727358786997,
+          "acid_only_microbial_dSOC_Pg": -6.834043286147934
+        },
+        "high_eps_high": {
+          "slope": 0.05,
+          "eps": 1.5,
+          "headline_microbial_dSOC_Pg": -5.088934419122579,
+          "headline_area_Mkm2": 18.886345745815834,
+          "all_land_microbial_dSOC_Pg": 91.05709864613324,
+          "crop_only_microbial_dSOC_Pg": 44.29270002572742,
+          "acid_only_microbial_dSOC_Pg": -10.201224129571282
+        }
+      },
+      "hotspots_on_dual_headline": {
+        "India": {
+          "area_Mkm2": 3.0583728963815977,
+          "microbial_dSOC_Pg": -0.5783523037161717,
+          "chemical_SIC_loss_0_30_Pg": 0.448866365679997
+        },
+        "N_China_NCP": {
+          "area_Mkm2": 0.6136710424337295,
+          "microbial_dSOC_Pg": -0.04637931782107209,
+          "chemical_SIC_loss_0_30_Pg": 0.09021430518355257
+        },
+        "Europe": {
+          "area_Mkm2": 0.4043754260617335,
+          "microbial_dSOC_Pg": -0.029614132898349344,
+          "chemical_SIC_loss_0_30_Pg": 0.07254935670703459
+        },
+        "US_Midwest": {
+          "area_Mkm2": 0.029160680054286642,
+          "microbial_dSOC_Pg": -0.0022616050968309017,
+          "chemical_SIC_loss_0_30_Pg": 0.0018126705900943245
+        },
+        "SE_Asia": {
+          "area_Mkm2": 0.3995441103894065,
+          "microbial_dSOC_Pg": -0.030813988502075597,
+          "chemical_SIC_loss_0_30_Pg": 0.003406149338715607
+        }
+      },
+      "MAOC_POC_explanation": {
+        "spearman_dcue_dMA": -0.19309554710657473,
+        "spearman_dcue_dPO": -0.17634617059368635,
+        "spearman_dfung_dMA": 0.193284834919589,
+        "spearman_dfung_dPO": 0.17648106685785786,
+        "gap": "Parent dMA/dPO are climate+edaphic ensemble deltas, not N-acidification-only. Correlations with N-driven \u0394CUE/\u0394fung are associative, not causal attribution."
+      }
+    }
+  },
+  "headline_SSP585_crop_x_acid": {
+    "chemical_SIC_loss_0_30_Pg": 0.8854553652181932,
+    "chemical_SIC_loss_0_200_Pg": 6.064526794883858,
+    "microbial_dSOC_0_30_Pg_central": -2.045519105878917,
+    "microbial_dSOC_0_30_Pg_sens_low": -5.088934419122579,
+    "microbial_dSOC_0_30_Pg_sens_high": -0.5088934419122579,
+    "dcue_mean": -0.007345505740708317,
+    "dph_mean": -0.2415659317633146,
+    "dfung_prop_mean": 0.005640964979997899,
+    "parent_dMAOC_Pg": -4.043319204293805,
+    "parent_dPOC_Pg": -1.5071862422585103,
+    "dual_hit_microbial_dSOC_Pg": -1.596335573210118,
+    "dual_hit_chemical_SIC_loss_0_30_Pg": 0.8731688694680098,
+    "hotspots": {
+      "India": {
+        "area_Mkm2": 3.0583728963815977,
+        "microbial_dSOC_Pg": -0.5783523037161717,
+        "chemical_SIC_loss_0_30_Pg": 0.448866365679997
+      },
+      "N_China_NCP": {
+        "area_Mkm2": 0.6136710424337295,
+        "microbial_dSOC_Pg": -0.04637931782107209,
+        "chemical_SIC_loss_0_30_Pg": 0.09021430518355257
+      },
+      "Europe": {
+        "area_Mkm2": 0.4043754260617335,
+        "microbial_dSOC_Pg": -0.029614132898349344,
+        "chemical_SIC_loss_0_30_Pg": 0.07254935670703459
+      },
+      "US_Midwest": {
+        "area_Mkm2": 0.029160680054286642,
+        "microbial_dSOC_Pg": -0.0022616050968309017,
+        "chemical_SIC_loss_0_30_Pg": 0.0018126705900943245
+      },
+      "SE_Asia": {
+        "area_Mkm2": 0.3995441103894065,
+        "microbial_dSOC_Pg": -0.030813988502075597,
+        "chemical_SIC_loss_0_30_Pg": 0.003406149338715607
+      }
+    },
+    "MAOC_POC_explanation": {
+      "spearman_dcue_dMA": -0.19309554710657473,
+      "spearman_dcue_dPO": -0.17634617059368635,
+      "spearman_dfung_dMA": 0.193284834919589,
+      "spearman_dfung_dPO": 0.17648106685785786,
+      "gap": "Parent dMA/dPO are climate+edaphic ensemble deltas, not N-acidification-only. Correlations with N-driven \u0394CUE/\u0394fung are associative, not causal attribution."
+    },
+    "masks": {
+      "cropland_fr_gt_0.01_n": 276653,
+      "acidifying_n": 165893,
+      "headline_crop_x_acid_n": 62866,
+      "headline_area_Mkm2": 19.304975308944286,
+      "dual_hit_n": 46288,
+      "dual_hit_area_Mkm2": 13.929772342949267,
+      "dual_hit_land_SI_area_Mkm2": 16.660214724395757
+    }
+  }
+}
