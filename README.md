@@ -7,18 +7,18 @@ Code for a global study of nitrogen-fertilizer-driven soil acidification (2020�
 
 Both pathways are evaluated on one nitrogen-driven ΔpH field, ΔpH = −0.06 N_in + 0.11 (Huang et al. 2024, eq. 3), and headline losses are aggregated over the acidifying-cropland mask (crop fraction > 0.01 and ΔpH < 0). Cropland with ΔpH > 0 (low nitrogen input) is reported separately in the SI.
 
-**This repository contains analysis, figure and manuscript-build scripts plus small curated summary tables (locked headline numbers). It does not contain raw provider data, derived gridded fields or binary figure/Word files.** Figures (`figs/v30/`) and the manuscript Word files (`manuscript/NAcid_TwoPathways_{MainText,SI}_v31.docx`) are stored separately (locally and on Google Drive), not here.
+**This repository contains analysis, figure and manuscript-build scripts plus curated national and pH-class summary tables and locked headline numbers. It does not contain raw provider data, derived gridded rasters or binary figure/Word files.** Figures (`figs/v30/`) and the manuscript Word files (`manuscript/NAcid_TwoPathways_{MainText,SI}_v32.docx`) are stored separately (locally and on Google Drive), not here.
 
 ## Layout
 
 | Path | Contents |
 |------|----------|
-| `scripts/` | Analysis, figure and Word-build scripts, numbered by manuscript version (v01–v31). Final figure script: `scripts/65_v30_figures.py` (writes `figs/v30/`). Final Word builder: `scripts/67_build_word_v31.py` (v31 Data Availability update; figures unchanged from v30). `scripts/_lib/` holds the LaTeX→OMML equation helper (`omml.py`, pandoc-based, with cache) and the reference list (`refs_v14.py`). `scripts/align_to_10arcmin.py` resamples microbial rasters to the 10′ grid. |
+| `scripts/` | Analysis, figure and Word-build scripts, numbered by manuscript version (v01–v31). Final figure script: `scripts/65_v30_figures.py` (writes `figs/v30/`). Final Word builder: `scripts/68_build_word_v32.py` (v31 Data Availability update; figures unchanged from v30). `scripts/_lib/` holds the LaTeX→OMML equation helper (`omml.py`, pandoc-based, with cache) and the reference list (`refs_v14.py`). `scripts/align_to_10arcmin.py` resamples microbial rasters to the 10′ grid. |
 | `numbers_v24.json` | Locked headline numbers used by the v24–v31 figures and SI tables. |
 | `analysis-outputs/` | Compact summary JSONs from earlier diagnostics (numbers v02/v03, country top-15 v08, observational experiments v09, gap-fill v10, point inventory) and alignment metadata for the Tao 2023 CUE, Yu 2022 fungal-proportion and Patoine 2022 MBC layers. |
-| `tables/` | Small partial-slope and sensitivity tables (CSV + Markdown). |
+| `tables/` | Extended-data slope/sensitivity tables plus curated `countries_top15_by_ssp` and `pH_class_by_ssp` summaries (CSV/JSON). See `tables/README.md`. |
 | `audit_v22/` | Read-only audit of the ΔpH / crop-fraction basis (`01_audit_dph_fcrop.py`, `audit_v22_results.json`, notes in Chinese). |
-| `manuscript/source_v30/`, `manuscript/source_v31/` | Plain-text sources of the main text and SI (authoritative prose for the Word builders). v31 differs from v30 only in the Data Availability statement. |
+| `manuscript/source_v30/`, `manuscript/source_v31/`, `manuscript/source_v32/` | Plain-text sources of the main text and SI. v32 Data Availability cites this repo for code and national/pH-class summaries and omits any derived-grid deposit sentence. |
 | `manuscript/mathPr_settings_v17.xml` | `word/settings.xml` extracted from the v17 Word file; Word builders copy its `m:mathPr` (Cambria Math) into the generated documents. See *Rebuilding the Word files*. |
 | `requirements.txt` | Python packages used by the scripts. |
 
@@ -41,7 +41,7 @@ On another machine, edit these roots or symlink your data layout to match. Inter
 1. Align microbial layers to the 10′ grid: `scripts/align_to_10arcmin.py` (needs the raw Tao / Yu downloads and the soil_global land mask) → `data_aligned/`.
 2. Locked numbers on the corrected nitrogen-driven ΔpH basis: `scripts/41_v22_numbers.py`, `45_v22_headline_mask_numbers.py`, `47_v23_numbers.py`, `50_v24_numbers.py` → `numbers_v24.json`.
 3. Figures: `python scripts/65_v30_figures.py` → `figs/v30/` (5 main + 9 SI figures, PNG and PDF).
-4. Manuscript: `python scripts/67_build_word_v31.py` → `manuscript/NAcid_TwoPathways_MainText_v31.docx` and `…_SI_v31.docx`, with SI tables filled from `numbers_v24.json`.
+4. Manuscript: `python scripts/68_build_word_v32.py` → `manuscript/NAcid_TwoPathways_MainText_v32.docx` and `…_SI_v32.docx`, with SI tables filled from `numbers_v24.json`.
 
 Earlier numbered scripts document the version history of the analysis and figures and are kept for provenance.
 
@@ -68,7 +68,7 @@ The Word builders read `manuscript/DualHit_MainText_v17.docx` only to copy its `
 - Nitrogen fertilizer and cropland fractions: IMAGE 3.0 via the ISIMIP data portal.
 - Soil acidification and SIC ensemble fields: Huang et al. 2024, *Science*, as processed in the companion soil-carbon project.
 
-Derived gridded fields, national and pH-class summaries and observational diagnostics generated in this study will be deposited in a public repository upon publication.
+National and pH-class summary tables are in `tables/`. Derived gridded rasters produced in this study are not redistributed in this repository; obtain upstream soil, fertilizer and microbial products from the original providers listed above.
 
 ## Licence / citation
 
